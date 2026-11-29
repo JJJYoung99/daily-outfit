@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-01",
+ "weekday": "화",
+ "weather": {
+  "place": "서울",
+  "low": 3,
+  "high": 12,
+  "rain": 0,
+  "summary": "대체로 맑음",
+  "note": "최저 3°, 최고 12°예요. 일교차가 커서 겉옷을 챙기세요."
+ },
+ "tpo": {
+  "label": "근무",
+  "source": "오늘은 자동 백업 추천이에요. 근무 일정표에 없는 날이라 요일로 추정했어요."
+ },
+ "outfits": [
+  {
+   "pick": true,
+   "title": "POTTERY 화이트 스트라이프 셔츠 + K2 차콜 후드 패딩",
+   "why": "무채색 위주에 포인트 컬러는 하나까지만 쓰는 기준으로 날씨에 맞춰 골랐어요.",
+   "items": [
+    {
+     "id": "top-055",
+     "note": ""
+    },
+    {
+     "id": "outer-019",
+     "note": ""
+    },
+    {
+     "id": "bottom-010",
+     "note": ""
+    },
+    {
+     "id": "shoes-025",
+     "note": ""
+    },
+    {
+     "id": "acc-003",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "ART IF ACTS 라이트그레이 링거 긴팔 티 + PRADA 블랙 숏 패딩",
+   "why": "같은 기준의 다른 조합이에요.",
+   "items": [
+    {
+     "id": "top-048",
+     "note": ""
+    },
+    {
+     "id": "outer-007",
+     "note": ""
+    },
+    {
+     "id": "bottom-029",
+     "note": ""
+    },
+    {
+     "id": "shoes-027",
+     "note": ""
+    },
+    {
+     "id": "acc-002",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "refs": []
+}
