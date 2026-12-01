@@ -37,6 +37,12 @@ jobs:
         if: github.event_name == 'schedule'
         run: python scripts/fallback_pick.py
       - run: python scripts/build.py
+      - name: Character illustrations (Gemini)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CHARACTER_REF_B64: ${{ secrets.CHARACTER_REF_B64 }}
+        run: python scripts/illustrate.py && python scripts/build.py
       - name: Commit pages
         run: |
           git config user.name "daily-outfit-bot"

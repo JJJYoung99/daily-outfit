@@ -175,6 +175,7 @@ footer { font-size:12px; color:var(--muted); }
 .look { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:10px; align-items:center; }
 .avatar { background:#fff; border:1px solid #eeebe6; border-radius:12px; padding:8px 4px 2px; height:100%; display:flex; align-items:center; }
 .avatar svg { width:100%; height:auto; display:block; }
+.avatar .charimg { width:100%; height:auto; display:block; border-radius:8px; }
 @media (max-width:680px) { .outfit, .outfit.sub { grid-template-columns:minmax(0,1fr); } .outfit.main { padding:14px; } .sub figure { max-width:260px; } }
 """
 
@@ -256,7 +257,9 @@ def outfit_block(d, o, idx, prefix):
                       "items": [{"id": it["id"], "name": CLOSET[it["id"]]["name"],
                                  "part": CLOSET[it["id"]].get("acloset_cat") or PART[CLOSET[it["id"]]["cat"]]} for it in o["items"]]},
                      ensure_ascii=False)
-    char = avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}')
+    cimg = DOCS / "img" / "char" / f'{d["date"]}-{idx + 1}-{img_key(o)}.jpg'
+    char = (f'<img class="charimg" src="{prefix}img/char/{cimg.name}" alt="코디를 입은 캐릭터 일러스트" loading="lazy">' if cimg.exists()
+            else avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}'))
     return (f'<article class="outfit main" data-i="{idx}"{hidden}><figure class="look"><div class="avatar">{char}</div>'
             f'<img src="{prefix}img/{d["date"]}-{idx + 1}.jpg?v={img_key(o)}" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
             f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>'
