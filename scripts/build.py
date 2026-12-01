@@ -10,6 +10,7 @@ from PIL import Image
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from fallback_pick import pick as rule_pick  # noqa: E402
+import avatar  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DAYS, DOCS = ROOT / "days", ROOT / "docs"
@@ -171,6 +172,9 @@ section { display:flex; flex-direction:column; gap:10px; }
 .js .outfit[hidden] { display:none; }
 .badge.auto { background:transparent; color:var(--accent); border:1px solid var(--accent); }
 footer { font-size:12px; color:var(--muted); }
+.look { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:10px; align-items:center; }
+.avatar { background:linear-gradient(180deg,#efebe4,#f8f6f2); border-radius:12px; padding:10px 6px 4px; height:100%; display:flex; align-items:center; }
+.avatar svg { width:100%; height:auto; display:block; }
 @media (max-width:680px) { .outfit, .outfit.sub { grid-template-columns:minmax(0,1fr); } .outfit.main { padding:14px; } .sub figure { max-width:260px; } }
 """
 
@@ -252,7 +256,9 @@ def outfit_block(d, o, idx, prefix):
                       "items": [{"id": it["id"], "name": CLOSET[it["id"]]["name"],
                                  "part": CLOSET[it["id"]].get("acloset_cat") or PART[CLOSET[it["id"]]["cat"]]} for it in o["items"]]},
                      ensure_ascii=False)
-    return (f'<article class="outfit main" data-i="{idx}"{hidden}><figure><img src="{prefix}img/{d["date"]}-{idx + 1}.jpg?v={img_key(o)}" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
+    char = avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}')
+    return (f'<article class="outfit main" data-i="{idx}"{hidden}><figure class="look"><div class="avatar">{char}</div>'
+            f'<img src="{prefix}img/{d["date"]}-{idx + 1}.jpg?v={img_key(o)}" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
             f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>'
             f'<ul class="items">{rows}</ul><button type="button" class="save" data-fav="{e(fav)}">이 코디 저장</button></div></article>')
 
@@ -287,7 +293,7 @@ def render(d, history, prefix):
 <span class="chip rain">강수확률 <b>{w['rain']}%</b></span><span class="chip tpo">{e(d['tpo']['label'])}</span></div>
 <p class="note">{e(w.get('note'))} {e(d['tpo'].get('source'))}</p>
 {switch}<div id="outfits">{blocks}</div>{refs}{hist}
-<footer>사진은 Acloset에 등록한 내 옷이에요.</footer></div>
+<footer>사진은 Acloset에 등록한 내 옷이에요. 캐릭터는 옷의 종류·색·핏 정보로 그린 일러스트예요.</footer></div>
 <script>var PAGE_DATE="{d['date']}", IS_INDEX={"true" if not prefix else "false"}, DAYS={json.dumps(DAY_LIST)};{DAY_JS}</script><script>{JS}</script><script>{SAVE_JS}</script></body></html>"""
 
 

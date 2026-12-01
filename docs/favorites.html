@@ -70,6 +70,9 @@ section { display:flex; flex-direction:column; gap:10px; }
 .js .outfit[hidden] { display:none; }
 .badge.auto { background:transparent; color:var(--accent); border:1px solid var(--accent); }
 footer { font-size:12px; color:var(--muted); }
+.look { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:10px; align-items:center; }
+.avatar { background:linear-gradient(180deg,#efebe4,#f8f6f2); border-radius:12px; padding:10px 6px 4px; height:100%; display:flex; align-items:center; }
+.avatar svg { width:100%; height:auto; display:block; }
 @media (max-width:680px) { .outfit, .outfit.sub { grid-template-columns:minmax(0,1fr); } .outfit.main { padding:14px; } .sub figure { max-width:260px; } }
 </style></head><body><div class="wrap">
 <header><span class="eyebrow">마음에 들어서 저장한 코디</span><h1>저장한 코디</h1></header>
