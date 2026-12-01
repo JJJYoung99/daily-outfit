@@ -1,23 +1,24 @@
 #!/usr/bin/env python3
 """코디를 입은 내 캐릭터(전신 일러스트)를 SVG로 그린다.
 
+데일리 패션 툰 느낌: 흰 바탕, 3/4 각도로 걷는 포즈, 가늘고 살짝 흔들리는 손그림 선,
+플랫 컬러 + 옅은 그림자, 넉넉하게 떨어지는 옷과 밑단에 쌓이는 와이드 바지 주름.
 closet.json의 옷 정보(종류·색·이름·설명)를 읽어 겉옷/상의/바지/신발/가방을 레이어로 겹친다.
-선은 진한 갈색 잉크, 면은 플랫 컬러 + 한 단계 그림자로 웹툰 일러스트 느낌을 낸다.
 """
-import colorsys, re
+import colorsys
 
-INK = "#2b2522"
-SKIN, SKIN_SH = "#f2d5bf", "#e3b89c"
-HAIR = "#26211f"
-CX = 160  # 좌우 대칭 기준선
+INK = "#2a2421"
+SKIN, SKIN_SH = "#f6dcc8", "#e8bfa4"
+HAIR = "#1f1b1a"
+SW = 1.7  # 기본 선 굵기
 
-COL = {"black": "#232326", "white": "#f4f3ef", "gray": "#8f908e", "lightgray": "#cacbc8", "charcoal": "#424347",
-       "ivory": "#ede7d8", "cream": "#ebe1ca", "beige": "#d6c6a8", "brown": "#7a5640", "darkbrown": "#4d3a2e",
-       "camel": "#b98a5a", "taupe": "#8c7f72", "navy": "#283149", "khaki": "#9b9070", "olive": "#6c6a47",
-       "darkgreen": "#33493c", "greengray": "#6f786f", "bluegray": "#6d7c8b", "lightblue": "#aac2da",
-       "blue": "#56729c", "skyblue": "#93bfe0", "indigo": "#2f3c5b", "silver": "#c3c5c4", "red": "#a63a34"}
-WORDS = [("오트밀", "#cdc1ad"), ("실버그레이", "#b8bab7"), ("그레이브라운", "#57483d"), ("딥그린", "#4c5a51"),
-         ("멜란지", None), ("워시드 블랙", "#3a3a3d"), ("물 빠진 블랙", "#3a3a3d")]
+COL = {"black": "#26262a", "white": "#f7f6f2", "gray": "#8f908e", "lightgray": "#cdcecb", "charcoal": "#45464a",
+       "ivory": "#efe9db", "cream": "#ece2cb", "beige": "#d8c8aa", "brown": "#7c5842", "darkbrown": "#4f3c30",
+       "camel": "#bb8c5c", "taupe": "#8e8174", "navy": "#2a334b", "khaki": "#9d9272", "olive": "#6e6c49",
+       "darkgreen": "#354b3e", "greengray": "#717a71", "bluegray": "#6f7e8d", "lightblue": "#acc4dc",
+       "blue": "#58749e", "skyblue": "#95c1e2", "indigo": "#313e5d", "silver": "#c5c7c6", "red": "#a83c36"}
+WORDS = [("오트밀", "#cfc3af"), ("실버그레이", "#babcb9"), ("그레이브라운", "#594a3f"), ("딥그린", "#4e5c53"),
+         ("워시드 블랙", "#3c3c3f"), ("물 빠진 블랙", "#3c3c3f")]
 
 
 # ---------- 작은 도구들 ----------
@@ -40,41 +41,17 @@ def lum(h):
     return 0.3 * r + 0.59 * g + 0.11 * b
 
 
-def mirror(d):
-    """경로를 좌우 반전한다. 대문자(절대좌표)는 x→2·CX−x, 소문자(상대좌표)는 x→−x."""
-    out, cmd = [], "M"
-    for tok in re.findall(r"[A-Za-z]|-?\d+(?:\.\d+)?,-?\d+(?:\.\d+)?|-?\d+(?:\.\d+)?", d):
-        if tok.isalpha():
-            cmd = tok
-            out.append(tok)
-        elif "," in tok:
-            x, y = tok.split(",")
-            x = 2 * CX - float(x) if cmd.isupper() else -float(x)
-            out.append(f"{x:g},{y}")
-        else:
-            out.append(tok)
-    return " ".join(out)
+def det(c, k=.62):
+    """옷 위 주름선 색: 밝은 옷은 진하게, 어두운 옷은 밝게."""
+    return shade(c, k) if lum(c) > .28 else shade(c, 1.4)
 
 
-def det(c, k=.6):
-    """옷 위 주름·디테일 선 색: 밝은 옷은 진하게, 어두운 옷은 밝게."""
-    return shade(c, k) if lum(c) > .28 else shade(c, 2.1)
-
-
-def P(d, fill, sw=2.2, extra=""):
+def P(d, fill, sw=SW, extra=""):
     return f'<path d="{d}" fill="{fill}" stroke="{INK}" stroke-width="{sw}" stroke-linejoin="round" stroke-linecap="round" {extra}/>'
 
 
-def L(d, color=INK, sw=1.5, op=1.0):
+def L(d, color=INK, sw=1.3, op=1.0):
     return f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round" opacity="{op}"/>'
-
-
-def both(d, fill, **k):
-    return P(d, fill, **k) + P(mirror(d), fill, **k)
-
-
-def both_l(d, *a, **k):
-    return L(d, *a, **k) + L(mirror(d), *a, **k)
 
 
 def color_of(it):
@@ -82,7 +59,7 @@ def color_of(it):
     if it.get("hex"):
         return it["hex"]
     for w, h in WORDS:
-        if w in txt and h:
+        if w in txt:
             return h
     return COL.get(it.get("color"), "#8f908e")
 
@@ -107,29 +84,25 @@ class Pen:
     def pat(self, kind, base, vertical=True):
         pid = f"{self.uid}-{kind}-{len(self.defs)}"
         ln = "#ffffff" if lum(base) < 0.45 else "#000000"
-        op = 0.28 if lum(base) < 0.45 else 0.16
+        op = 0.26 if lum(base) < 0.45 else 0.15
         if kind == "pin":
-            body = f'<line x1="4" y1="0" x2="4" y2="9" stroke="{ln}" stroke-opacity="{op + .1}" stroke-width=".8"/>'
-            w, h = 9, 9
+            body, w, h = f'<line x1="4" y1="0" x2="4" y2="9" stroke="{ln}" stroke-opacity="{op + .1}" stroke-width=".7"/>', 8, 9
         elif kind == "stripe":
-            body = (f'<rect x="0" y="0" width="{"3" if vertical else "10"}" height="{"10" if vertical else "3"}" fill="{ln}" fill-opacity="{op}"/>')
-            w, h = (7, 10) if vertical else (10, 9)
+            body = f'<rect x="0" y="0" width="{"3" if vertical else "10"}" height="{"10" if vertical else "3"}" fill="{ln}" fill-opacity="{op}"/>'
+            w, h = (7, 10) if vertical else (10, 8)
         elif kind == "check":
-            body = (f'<rect width="14" height="5" fill="{ln}" fill-opacity="{op * .8}"/><rect width="5" height="14" fill="{ln}" fill-opacity="{op * .8}"/>'
-                    f'<line x1="0" y1="10" x2="14" y2="10" stroke="{ln}" stroke-opacity="{op}" stroke-width=".7"/>')
-            w, h = 14, 14
+            body = (f'<rect width="13" height="4" fill="{ln}" fill-opacity="{op * .8}"/><rect width="4" height="13" fill="{ln}" fill-opacity="{op * .8}"/>'
+                    f'<line x1="0" y1="9" x2="13" y2="9" stroke="{ln}" stroke-opacity="{op}" stroke-width=".6"/>')
+            w, h = 13, 13
         elif kind == "herring":
-            body = f'<path d="M0,0 L4,4 L0,8 M4,0 L8,4 L4,8" fill="none" stroke="{ln}" stroke-opacity="{op}" stroke-width=".7"/>'
-            w, h = 8, 8
+            body, w, h = f'<path d="M0,0 L4,4 L0,8 M4,0 L8,4 L4,8" fill="none" stroke="{ln}" stroke-opacity="{op}" stroke-width=".6"/>', 8, 8
         elif kind == "quilt":
-            body = f'<path d="M0,10 L10,0 L20,10 L10,20Z" fill="none" stroke="{ln}" stroke-opacity="{op + .1}" stroke-width="1"/>'
-            w, h = 20, 20
+            body, w, h = f'<path d="M0,9 L9,0 L18,9 L9,18Z" fill="none" stroke="{ln}" stroke-opacity="{op + .1}" stroke-width=".9"/>', 18, 18
         elif kind == "rib":
-            body = f'<line x1="2" y1="0" x2="2" y2="6" stroke="{ln}" stroke-opacity="{op * .8}" stroke-width="1"/>'
-            w, h = 5, 6
+            body, w, h = f'<line x1="2" y1="0" x2="2" y2="6" stroke="{ln}" stroke-opacity="{op * .8}" stroke-width=".9"/>', 4.5, 6
         elif kind == "nordic":
             body = (f'<path d="M3,6 L6,3 L9,6 L6,9Z" fill="{ln}" fill-opacity="{op + .1}"/>'
-                    f'<circle cx="0" cy="0" r="1.2" fill="{ln}" fill-opacity="{op + .1}"/>')
+                    f'<circle cx="0" cy="0" r="1.1" fill="{ln}" fill-opacity="{op + .1}"/>')
             w, h = 12, 12
         else:
             return None
@@ -141,7 +114,7 @@ class Pen:
         self.defs.append(f'<clipPath id="{cid}"><path d="{d}"/></clipPath>')
         return cid
 
-    def cloth(self, d, base, pattern=None, vertical=True, sw=2.2):
+    def cloth(self, d, base, pattern=None, vertical=True, sw=SW):
         """옷 면: 바탕색 → (무늬) → 테두리."""
         s = f'<path d="{d}" fill="{base}"/>'
         if pattern:
@@ -151,9 +124,13 @@ class Pen:
         s += f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="{sw}" stroke-linejoin="round"/>'
         self.out.append(s)
 
-    def shadow(self, clip_d, d, op=0.14, color="#000"):
+    def shadow(self, clip_d, d, op=0.13, color="#000"):
         cid = self.clip(clip_d)
         self.out.append(f'<g clip-path="url(#{cid})"><path d="{d}" fill="{color}" opacity="{op}"/></g>')
+
+    def ribbed(self, d, c):
+        rid = self.pat("rib", c)
+        self.out.append(P(d, c, sw=1.4) + f'<path d="{d}" fill="url(#{rid})"/>')
 
     def add(self, *s):
         self.out.extend(s)
@@ -167,7 +144,7 @@ def top_spec(it):
             "polo" if (sub == "polo" or "폴로" in t) else "shirt" if sub == "shirt" else "hood" if sub == "hoodie" else
             "henley" if "헨리" in t else "crew")
     short = it.get("sleeve") == "s" or "반팔" in t
-    hem = {"shirt": 356, "tee": 338, "longsleeve": 340, "tank": 338}.get(sub, 346)
+    hem = {"shirt": 356, "tee": 340, "longsleeve": 342, "tank": 338}.get(sub, 348)
     return dict(neck=neck, short=short, hem=hem, sub=sub, rib=sub in ("knit", "sweat", "hoodie"),
                 pattern=pattern_of(it), color=color_of(it), knit=sub == "knit")
 
@@ -185,11 +162,11 @@ def outer_spec(it):
             kind = "nocollar"
     if sub == "parka" and "롱" in t:
         kind = "longpad"
-    hem = {"coat": 512, "longpad": 562, "parka": 432, "blazer": 376, "shirtjk": 368, "leather": 352, "shearling": 356,
-           "blouson": 334, "puffer": 334, "cardigan": 368, "knitzip": 352, "hoodiezip": 352, "windbreaker": 356,
-           "vest": 352, "nocollar": 362}.get(kind, 360)
+    hem = {"coat": 500, "longpad": 548, "parka": 430, "blazer": 378, "shirtjk": 370, "leather": 356, "shearling": 360,
+           "blouson": 338, "puffer": 340, "cardigan": 370, "knitzip": 356, "hoodiezip": 356, "windbreaker": 360,
+           "vest": 354, "nocollar": 366}.get(kind, 362)
     if kind == "coat" and "싱글" not in t and "롱" not in t and "발마칸" not in t and "더블" not in t:
-        hem = 470
+        hem = 462
     return dict(kind=kind, hem=hem, color=color_of(it), pattern=pattern_of(it), closed=bool(it.get("no_inner")),
                 hood=kind in ("parka", "longpad", "hoodiezip", "windbreaker") or "후드" in t,
                 sheen="레더" in t and "스웨이드" not in t)
@@ -214,255 +191,337 @@ def shoe_spec(it):
     return dict(kind=kind, color=color_of(it), suede="스웨이드" in t)
 
 
-# ---------- 부위별 그리기 ----------
-def draw_shoes(pen, s, lc, rc):
+# ---------- 포즈(3/4 각도, 오른쪽으로 걷는 중) ----------
+# 앞다리(화면 오른쪽, 먼 쪽)는 앞으로 디딘 발, 뒷다리(화면 왼쪽, 가까운 쪽)는 뒤꿈치를 든 발.
+FAR_FOOT, NEAR_FOOT = (236, 606), (100, 594)
+
+
+def draw_shoes(pen, s):
     c, k = s["color"], s["kind"]
-    sole = "#efeeea" if k in ("chunky", "sneaker", "sport", "slipon") else shade(c, .55) if lum(c) > .3 else "#1a1a1c"
-    if k in ("chunky",):
-        up = "M-44,0 C-46,-22 -30,-34 -6,-34 C18,-34 38,-24 46,-6 L46,0Z"
-        so = "M-48,-2 L50,-2 C54,8 50,20 40,22 L-40,22 C-50,20 -52,8 -48,-2Z"
-        det = [L("M-30,-24 C-14,-30 10,-30 28,-18", shade(c, 1.35), 2.4), L("M-34,-12 L34,-14", shade(c, .75), 1.2),
-               L("M-20,-30 L-8,-14 M-6,-32 L6,-14 M8,-30 L18,-14", INK, 1.2, .7), L("M-46,8 L48,8 M-44,15 L44,15", "#b9b8b2", 1.1)]
+    sole = "#f1f0ec" if k in ("chunky", "sneaker", "sport", "slipon") else shade(c, .5) if lum(c) > .3 else "#18181a"
+    if k == "chunky":
+        up = "M-34,-6 L-35,-27 C-26,-34 -10,-33 2,-28 C18,-23 34,-17 42,-7Z"
+        so = "M-39,-9 L44,-9 C48,-1 46,9 38,11 L-35,11 C-41,9 -43,-1 -39,-9Z"
+        dl = [L("M-26,-22 C-10,-27 10,-24 30,-13", shade(c, 1.35), 2.2), L("M-30,-14 C-6,-17 16,-14 36,-9", shade(c, .72), 1.1),
+              L("M-10,-29 L-2,-16 M2,-27 L9,-15", INK, 1, .6), L("M-38,-1 L45,-1 M-36,5 L44,5", "#b8b7b1", 1)]
     elif k in ("sneaker", "sport", "slipon"):
-        up = "M-38,0 C-40,-18 -26,-26 -4,-26 C18,-26 34,-18 40,-4 L40,0Z"
-        so = "M-41,-1 L43,-1 C45,6 42,11 36,12 L-35,12 C-42,11 -44,6 -41,-1Z"
-        det = [L("M-18,-24 L-10,-10 M-6,-25 L2,-10 M6,-24 L12,-11", INK, 1.2, .6)] if k != "slipon" else [L("M-24,-20 C-8,-24 10,-22 24,-14", shade(c, .7), 1.3)]
-        if s["suede"]:
-            det.append(L("M-30,-6 L36,-6", shade(c, .8), 1))
+        up = "M-32,-4 L-33,-21 C-24,-27 -10,-25 0,-21 C14,-17 28,-12 37,-4Z"
+        so = "M-35,-6 L39,-6 C42,-1 40,4 35,5 L-32,5 C-37,4 -38,-1 -35,-6Z"
+        dl = ([L("M-6,-22 L0,-12 M3,-20 L8,-11", INK, 1, .6), L("M-24,-12 C-6,-14 12,-11 28,-6", shade(c, .75), 1)]
+              if k != "slipon" else [L("M-20,-16 C-4,-18 12,-14 26,-8", shade(c, .7), 1.1)])
     elif k == "boots":
-        up = "M-34,0 C-36,-18 -24,-26 -2,-26 C20,-26 34,-14 40,0Z"
-        so = "M-36,-1 L42,-1 C44,5 42,8 36,9 L-32,9 C-38,8 -38,4 -36,-1Z"
-        det = [L("M-20,-18 C-6,-22 10,-20 22,-12", shade(c, 1.6), 1.6, .7)]
+        up = "M-30,-4 L-30,-34 L2,-34 L4,-20 C18,-17 32,-12 38,-4Z"
+        so = "M-33,-6 L40,-6 C42,-1 41,3 36,4 L-31,4 C-35,3 -35,-1 -33,-6Z"
+        dl = [L("M-8,-30 L-6,-10", shade(c, 1.5), 1.2, .7), L("M6,-18 C18,-15 28,-10 34,-6", shade(c, 1.6), 1.4, .6)]
     else:  # loafer, derby, oxford, sandal
-        up = "M-34,0 C-36,-16 -22,-22 0,-22 C22,-22 36,-12 42,0Z"
-        so = "M-36,-1 L44,-1 C45,4 43,6 38,7 L-32,7 C-37,6 -38,3 -36,-1Z"
-        det = [L("M-20,-16 C-6,-20 12,-18 26,-10", shade(c, 1.6), 1.6, .6)]
+        up = "M-31,-3 L-31,-16 C-20,-20 -2,-19 12,-15 C25,-12 33,-8 38,-3Z"
+        so = "M-33,-4 L40,-4 C41,0 40,3 36,3 L-31,3 C-34,3 -34,0 -33,-4Z"
+        dl = [L("M0,-17 C14,-14 26,-10 34,-6", shade(c, 1.6), 1.4, .55)]
         if k == "loafer":
-            det.append(L("M-12,-14 L18,-12", INK, 1.3, .8))
+            dl.append(L("M4,-15 C10,-12 16,-11 22,-11", INK, 1.1, .8))
         elif k in ("derby", "oxford"):
-            det.append(L("M-8,-20 L-2,-10 M2,-20 L8,-10", INK, 1.2, .8))
-    for cx, flip in ((lc, -1), (rc, 1)):
-        g = f'<g transform="translate({cx},{622}) scale({flip * 1.12},1.12) rotate(6)">'
-        g += P(up, c, 2) + P(so, sole, 2) + "".join(det) + "</g>"
-        pen.add(g)
+            dl.append(L("M0,-17 L6,-10 M5,-17 L11,-10", INK, 1, .8))
+    for (x, y), rot in ((FAR_FOOT, 0), (NEAR_FOOT, 21)):
+        pen.add(f'<g transform="translate({x},{y}) rotate({rot})">' + P(up, c) + P(so, sole) + "".join(dl) + "</g>")
 
 
-PANT_HEM = {"wide": (68, 152), "straight": (82, 151), "tapered": (98, 150)}
+# 바지: 핏별 밑단 폭(먼 다리 바깥·안쪽 x, 가까운 다리 바깥·안쪽 x)
+PANT = {"wide": dict(fo=256, fi=200, no=64, ni=130), "straight": dict(fo=250, fi=208, no=72, ni=124),
+        "tapered": dict(fo=246, fi=214, no=78, ni=118)}
 
 
 def draw_pants(pen, b, lift=0):
-    lo, li = PANT_HEM[b["fit"]]
-    hy = 470 if b["short"] else (596 if b["fit"] != "tapered" else 588) - lift
-    if b["short"]:
-        lo, li = 84, 150
-    ro, ri = 2 * CX - lo, 2 * CX - li
-    d = (f"M94,298 L226,298 C234,330 238,362 240,400 L{ro},{hy} Q{(ro + ri) / 2:g},{hy + 6} {ri},{hy} L164,396 Q160,388 156,396 "
-         f"L{li},{hy} Q{(lo + li) / 2:g},{hy + 6} {lo},{hy} L80,400 C82,362 86,330 94,298Z")
+    g = PANT[b["fit"]]
     c = b["color"]
-    pen.cloth(d, c, b["pattern"])
+    k = det(c)
+    if b["short"]:  # 반바지: 무릎 위 + 다리
+        pen.add(P("M188,420 C198,470 212,530 226,594 L246,594 C236,530 226,470 220,420Z", SKIN),
+                P("M110,420 C104,480 98,530 92,584 L112,588 C120,530 128,480 136,420Z", SKIN))
+        far = "M164,300 L214,296 C220,340 226,390 228,432 Q206,440 184,432 C182,400 176,370 166,346Z"
+        near = "M104,298 L172,300 C172,330 166,370 154,404 L150,430 Q122,438 100,428 C100,380 100,340 104,298Z"
+        for d in (far, near):
+            pen.cloth(d, c, b["pattern"])
+        pen.add(L("M190,404 q12,6 26,2", k, 1.1, .7), L("M112,402 q14,6 30,2", k, 1.1, .7))
+        return
+    fy, ny = 600 - lift, 586 - lift
+    if b["fit"] == "tapered":
+        fy, ny = fy - 8, ny - 8
+    fo, fi, no, ni = g["fo"], g["fi"], g["no"], g["ni"]
+    # 먼 다리(앞으로 디딘 다리)
+    far = (f"M160,302 L214,296 C224,370 238,470 {fo},{fy - 4} Q{fo - 10},{fy + 4} {(fo + fi) / 2:g},{fy} "
+           f"Q{fi + 8},{fy + 5} {fi},{fy - 2} C{fi - 6},{fy - 90} 184,420 168,360Z")
+    # 가까운 다리(뒤로 뻗은 다리)
+    near = (f"M104,296 L172,300 C174,346 164,392 152,430 C{ni + 12},{ny - 110} {ni + 2},{ny - 50} {ni},{ny} "
+            f"Q{ni - 12},{ny + 6} {(no + ni) / 2:g},{ny + 1} Q{no + 10},{ny + 6} {no},{ny - 4} C{no + 6},{ny - 120} 92,390 104,296Z")
+    pen.cloth(far, c, b["pattern"])
+    pen.shadow(far, f"M150,300 L230,300 L{fo + 10},{fy + 10} L{fi - 10},{fy + 10}Z", op=.10)
+    pen.shadow(far, f"M168,330 C184,420 {fi - 4},{fy - 90} {fi - 2},{fy + 8} L{fi + 14},{fy + 8} C{fi + 8},{fy - 90} 196,420 180,330Z", op=.12)
+    pen.cloth(near, c, b["pattern"])
+    pen.shadow(near, f"M150,300 L180,300 C176,360 162,410 {ni + 6},{ny - 40} L{ni + 8},{ny + 10} L{ni - 16},{ny + 10} C{ni - 6},{ny - 80} 150,380 150,300Z", op=.12)
     if b["denim"]:  # 허벅지 워싱
-        pen.shadow(d, "M100,380 C110,360 140,370 146,420 C146,470 120,480 104,450Z M220,380 C210,360 180,370 174,420 C174,470 200,480 216,450Z",
-                   op=0.16 if lum(c) < .5 else .12, color="#fff")
-    # 안쪽 다리·무릎 아래 그림자
-    pen.shadow(d, f"M156,396 L{li},{hy + 8} L{li - 22},{hy + 8} L148,404Z M164,396 L{ri},{hy + 8} L{ri + 22},{hy + 8} L172,404Z", op=.16)
-    pen.shadow(d, f"M{ro - 26},{hy + 8} L{ro},{hy + 8} L240,400 L232,400Z", op=.12)
-    if b["slacks"] or b["tuck"]:
-        mid_l, mid_r = (lo + li) / 2, (ro + ri) / 2
-        pen.add(L(f"M120,350 L{mid_l:g},{hy - 2}", shade(c, 1.35) if lum(c) < .5 else shade(c, .8), 1.4, .9),
-                L(f"M200,350 L{mid_r:g},{hy - 2}", shade(c, 1.35) if lum(c) < .5 else shade(c, .8), 1.4, .9))
-    if b["denim"]:
+        wc = "#fff"
+        pen.shadow(near, "M106,330 C120,316 142,330 140,380 C138,420 116,430 104,404Z", op=.09 if lum(c) < .5 else .07, color=wc)
+        pen.shadow(far, "M196,340 C210,330 222,350 224,392 C224,430 208,436 198,410Z", op=.08 if lum(c) < .5 else .06, color=wc)
         st = "#c9a36a" if lum(c) > .2 else "#6b6b6b"
-        pen.add(L(f"M{lo + 3},{hy - 8} Q{(lo + li) / 2:g},{hy - 2} {li - 3},{hy - 8}", st, 1, .8),
-                L(f"M{ro - 3},{hy - 8} Q{(ro + ri) / 2:g},{hy - 2} {ri + 3},{hy - 8}", st, 1, .8))
-    if not b["short"]:  # 밑단 주름(브레이크)과 무릎 주름
-        k = shade(c, .6) if lum(c) > .25 else shade(c, 1.8)
-        pen.add(L(f"M{lo + 10},{hy - 26} q10,8 22,4", k, 1.4, .8), L(f"M{ro - 10},{hy - 30} q-10,8 -22,4", k, 1.4, .8),
-                L(f"M{lo + 18},{hy - 10} q8,-6 18,-2", k, 1.2, .7), L(f"M{ro - 16},{hy - 12} q-8,-6 -18,-2", k, 1.2, .7),
-                L("M108,480 q10,6 20,2", k, 1.2, .6), L("M212,486 q-10,6 -20,2", k, 1.2, .6))
+        pen.add(L(f"M{fi + 4},{fy - 9} Q{(fo + fi) / 2:g},{fy - 4} {fo - 4},{fy - 12}", st, .9, .8),
+                L(f"M{no + 4},{ny - 12} Q{(no + ni) / 2:g},{ny - 5} {ni - 3},{ny - 8}", st, .9, .8))
+    if b["slacks"] or b["tuck"]:  # 다림질 선
+        cl = shade(c, 1.35) if lum(c) < .5 else shade(c, .8)
+        pen.add(L(f"M194,320 C202,400 214,480 {(fo + fi) / 2 + 2:g},{fy - 4}", cl, 1.2, .9),
+                L(f"M134,318 C126,400 112,480 {(no + ni) / 2 + 2:g},{ny - 3}", cl, 1.2, .9))
+    if b["tuck"]:
+        pen.add(L("M140,300 q2,10 0,18 M196,298 q2,10 0,18", k, 1.1, .8))
+    # 주름: 무릎·사타구니 당김, 밑단에 쌓이는 주름(와이드일수록 많이)
+    pen.add(L("M170,338 q-12,22 -10,44", k, 1.1, .7), L("M176,344 q16,18 22,40", k, 1.1, .6),
+            L(f"M{fi + 6},{fy - 120} q12,8 26,2", k, 1.1, .7), L(f"M{ni + 4},{ny - 130} q-14,6 -30,0", k, 1.1, .7))
+    if b["fit"] != "tapered":
+        pen.add(L(f"M{fi + 2},{fy - 40} q10,10 22,2 q8,-6 18,4", k, 1.1, .8),
+                L(f"M{fi + 6},{fy - 20} q12,-8 24,0", k, 1, .7),
+                L(f"M{no + 4},{ny - 46} q12,10 24,2 q8,-6 20,2", k, 1.1, .8),
+                L(f"M{no + 8},{ny - 22} q10,-8 22,0", k, 1, .7))
+    if b["fit"] == "wide":
+        pen.add(L(f"M{fi + 10},{fy - 72} q10,6 22,0", k, 1, .6), L(f"M{no + 14},{ny - 80} q10,6 24,-2", k, 1, .6))
     if b["nylon"]:
-        pen.add(L("M104,420 q6,30 2,60 M216,420 q-6,30 -2,60", "#fff", 2, .25))
-    if b["short"]:  # 반바지면 종아리
-        pen.add(both("M92,470 L98,596 L130,596 L146,470Z", SKIN, sw=2))
-    return lo, li, ro, ri, hy
+        pen.add(L("M200,360 q10,60 18,130 M118,350 q-8,60 -18,120", "#fff", 2, .22))
 
 
-SLEEVE_L = "M84,138 C70,148 62,196 60,250 L54,340 L84,344 L92,256 C96,214 100,190 104,180Z"
-SLEEVE_S = "M84,138 C70,148 64,188 62,224 L94,228 L102,180Z"
-ARM_SKIN = "M63,222 L57,340 L84,344 L93,226Z"
+# 소매: 가까운 팔(화면 왼쪽, 몸 앞)과 먼 팔(화면 오른쪽, 몸 뒤)
+NEAR_SL = "M100,142 C86,148 79,180 78,222 C77,262 74,302 70,338 L100,344 C103,304 107,264 111,228 C113,200 116,178 118,160Z"
+FAR_SL = "M204,138 C220,144 228,178 230,222 C232,264 236,298 242,324 L216,330 C212,300 206,264 203,228Z"
+NEAR_SS = "M100,142 C88,148 82,176 80,212 L109,218 C111,196 115,178 118,160Z"
+FAR_SS = "M204,138 C218,144 224,170 228,206 L204,212 C204,190 203,170 202,156Z"
+NEAR_ARM = "M82,210 C80,258 76,300 72,338 L98,342 C101,302 105,262 108,216Z"
+FAR_ARM = "M206,206 C210,256 216,296 222,326 L240,322 C236,296 232,256 228,204Z"
+NEAR_HAND = "M72,334 C64,350 68,368 84,371 C97,372 102,360 100,342Z"
+FAR_HAND = "M218,320 C214,336 220,348 233,348 C243,346 246,334 242,318Z"
+NEAR_OSL = "M96,140 C80,147 70,182 69,226 C67,268 64,306 60,346 L102,352 C105,308 109,268 113,230 C115,202 118,178 120,158Z"
+FAR_OSL = "M206,136 C224,142 234,178 236,224 C238,266 242,300 248,330 L214,336 C210,304 204,266 201,228Z"
+NEAR_OSL_BIG = "M94,138 C72,146 62,184 60,228 C58,270 56,308 54,350 L104,356 C107,310 111,270 115,232 C117,204 120,180 122,156Z"
+FAR_OSL_BIG = "M206,134 C228,140 240,178 242,224 C244,266 248,300 254,332 L212,340 C208,306 202,268 200,228Z"
 
 
-def torso(hem):
-    return f"M82,136 Q112,120 146,116 L174,116 Q208,120 238,136 C241,200 240,262 238,{hem} Q160,{hem + 7} 82,{hem} C80,262 79,200 82,136Z"
+def body_path(hem, l=100, r=214, top=124):
+    """3/4 각도 몸통(어깨가 넓은 체형). 가운데 앞선은 x≈168."""
+    return (f"M{l},142 C{l + 16},{top + 6} 138,{top} 152,{top} L174,{top} C190,{top + 2} {r - 8},{top + 8} {r},140 "
+            f"C{r + 6},200 {r + 6},260 {r + 2},{hem} Q{(l + r) / 2 + 10:g},{hem + 7} {l + 2},{hem} C{l - 4},260 {l - 4},200 {l},142Z")
+
+
+def sleeve_folds(pen, c, near_d=True):
+    k = det(c)
+    pen.add(L("M84,226 q8,5 18,1 M82,244 q6,4 14,1", k, 1.1, .75), L("M212,224 q8,4 16,0 M214,242 q6,3 12,0", k, 1.1, .6))
 
 
 def draw_top(pen, tp, sleeves=True):
     c, hem = tp["color"], tp["hem"]
-    if sleeves:
-        if tp["short"]:
-            pen.add(both(ARM_SKIN, SKIN, sw=2))
-            pen.add(both(SLEEVE_S, c))
-        else:
-            for d in (SLEEVE_L, mirror(SLEEVE_L)):
-                pen.cloth(d, c, tp["pattern"] if tp["pattern"] in ("check", "stripe", "pin") else None, vertical=tp["sub"] == "shirt")
-            if tp["rib"]:
-                pen.add(both_l("M56,330 L84,334", INK, 1.4, .7))
-            if tp["sub"] == "shirt":
-                pen.add(both_l("M56,328 L85,333", INK, 1.3, .7))
-    d = torso(hem)
+    vertical_pat = tp["pattern"] if tp["pattern"] in ("check", "stripe", "pin") else None
+    d = body_path(hem)
+    pen.cloth(d, c, vertical_pat, vertical=tp["sub"] == "shirt")
+    pen.shadow(d, f"M196,130 C210,200 214,280 210,{hem + 8} L230,{hem + 8} L230,130Z", op=.12)
+    pen.shadow(d, "M100,150 Q150,170 214,150 L214,138 Q150,158 100,138Z", op=.06)
     pt = tp["pattern"]
-    pen.cloth(d, c, pt if pt in ("check", "stripe", "pin") else None, vertical=tp["sub"] == "shirt")
     if pt == "ringer":
-        pen.add(L("M142,120 Q160,134 178,120", shade(c, .35), 4))
+        pen.add(L("M150,126 Q164,138 178,126", shade(c, .35), 3.5))
     if pt == "graphic":
-        pen.add(f'<rect x="138" y="170" width="44" height="30" rx="3" fill="{shade(c, .55) if lum(c) > .5 else shade(c, 2.2)}" opacity=".55"/>')
-    if pt == "cable" or tp["knit"]:
-        if pt == "cable":
-            for x in (122, 198):
-                pen.add(L(f"M{x},140 " + " ".join(f"q6,7 0,14 q-6,7 0,14" for _ in range(7)), shade(c, 1.6) if lum(c) < .4 else shade(c, .75), 1.6, .8))
+        pen.add(f'<rect x="150" y="176" width="40" height="28" rx="3" fill="{shade(c, .55) if lum(c) > .5 else shade(c, 2.2)}" opacity=".55" transform="skewY(-3)"/>')
+    if pt == "cable":
+        for x in (138, 192):
+            pen.add(L(f"M{x},148 " + " ".join("q5,7 0,14 q-5,7 0,14" for _ in range(6)), shade(c, 1.6) if lum(c) < .4 else shade(c, .75), 1.4, .8))
+    k = det(c)
+    pen.add(L(f"M120,{hem - 30} q12,8 28,4", k, 1, .6), L(f"M182,{hem - 26} q10,6 22,2", k, 1, .55))
     if tp["rib"]:
-        pen.add(L(f"M84,{hem - 11} Q160,{hem - 5} 236,{hem - 11}", INK, 1.3, .7))
-        rid = pen.pat("rib", c)
-        pen.add(f'<path d="M83,{hem - 11} Q160,{hem - 5} 237,{hem - 11} L238,{hem} Q160,{hem + 7} 82,{hem}Z" fill="url(#{rid})"/>')
-    # 몸통 옆 그림자
-    pen.shadow(d, f"M214,130 C226,200 230,280 226,{hem + 8} L246,{hem + 8} L246,130Z", op=.12)
-    pen.shadow(d, "M100,150 Q160,176 220,150 L220,140 Q160,160 100,140Z", op=.06)
+        pen.ribbed(f"M101,{hem - 12} Q160,{hem - 5} 215,{hem - 12} L216,{hem} Q170,{hem + 7} 102,{hem}Z", c)
+    if tp["sub"] == "shirt":  # 셔츠는 앞만 살짝 넣은 듯 밑단 곡선
+        pen.add(L(f"M104,{hem - 2} Q140,{hem + 10} 170,{hem - 6}", INK, 1, .5))
     n = tp["neck"]
     if n == "mock":
-        pen.add(P("M143,98 L177,98 L179,124 Q160,130 141,124Z", c))
-        rid = pen.pat("rib", c)
-        pen.add(f'<path d="M143,98 L177,98 L179,124 Q160,130 141,124Z" fill="url(#{rid})"/>', L("M142,108 Q160,112 178,108", INK, 1, .5))
+        pen.ribbed("M148,104 L174,104 L177,128 Q162,134 147,128Z", c)
     elif n == "v":
-        pen.add(P("M144,117 L160,170 L176,117 Q160,124 144,117Z", SKIN), L("M140,117 L160,176 L180,117", shade(c, .6) if lum(c) > .3 else shade(c, 1.8), 3, .9))
+        pen.add(P("M151,123 L170,168 L181,123 Q166,130 151,123Z", SKIN), L("M148,123 L170,174 L184,123", det(c, .7), 2.6, .9))
     elif n in ("polo", "shirt"):
-        pen.add(P("M146,114 L134,146 L160,132Z", c), P(mirror("M146,114 L134,146 L160,132Z"), c))
-        end = hem - 4 if n == "shirt" else 176
-        pen.add(L(f"M160,132 L160,{end}", INK, 1.3, .7))
-        for y in range(146, end, 30 if n == "shirt" else 22):
-            pen.add(f'<circle cx="164" cy="{y}" r="2" fill="{shade(c, .6) if lum(c) > .4 else "#ddd"}" opacity=".9"/>')
+        pen.add(P("M152,118 L142,146 L167,136Z", c), P("M180,118 L190,142 L167,136Z", c))
+        end = hem - 4 if n == "shirt" else 178
+        pen.add(L(f"M168,136 L171,{end}", INK, 1.1, .7))
+        for y in range(150, end, 30 if n == "shirt" else 20):
+            pen.add(f'<circle cx="{173 + (y - 150) * .012:.1f}" cy="{y}" r="1.8" fill="{shade(c, .6) if lum(c) > .4 else "#ddd"}"/>')
     elif n == "halfzip":
-        pen.add(P("M141,100 L179,100 L181,126 Q160,132 139,126Z", c), L("M160,100 L160,196", "#bbb", 2), L("M160,100 L160,196", INK, .8))
+        pen.add(P("M147,104 L176,104 L179,128 Q162,134 145,128Z", c), L("M164,106 L168,198", "#b8b8b8", 1.8), L("M164,106 L168,198", INK, .7))
     elif n == "hood":
-        pen.add(P("M126,130 Q160,154 194,130 Q198,112 180,108 Q160,126 140,108 Q122,112 126,130Z", shade(c, .9)),
-                both_l("M152,140 L149,196", "#eee", 2, .9))
+        pen.add(P("M130,134 Q150,156 194,138 Q200,118 184,112 Q166,130 148,114 Q128,118 130,134Z", shade(c, .9)),
+                L("M160,144 L158,196 M176,142 L178,192", "#eee", 1.8, .9))
     elif n == "henley":
-        pen.add(L("M142,118 Q160,130 178,118", INK, 2), L("M160,128 L160,170", INK, 1.2, .7))
+        pen.add(L("M150,124 Q163,136 178,124", INK, 1.8), L("M166,132 L168,170", INK, 1.1, .7))
     else:
-        pen.add(P("M142,116 Q160,132 178,116 Q160,124 142,116Z", shade(c, .85) if lum(c) > .3 else shade(c, 1.4), sw=1.8))
+        pen.add(P("M149,123 Q163,138 179,123 Q164,131 149,123Z", shade(c, .85) if lum(c) > .3 else shade(c, 1.4), sw=1.5))
 
 
-OUT_SLEEVE = "M80,136 C64,150 56,200 54,256 L48,346 L88,352 L94,262 C98,222 102,196 106,182Z"
-OUT_SLEEVE_BIG = "M78,134 C56,150 48,200 46,256 L42,348 L92,354 L98,262 C102,222 104,196 108,180Z"
+def draw_top_sleeve(pen, tp, which):
+    c = tp["color"]
+    vp = tp["pattern"] if tp["pattern"] in ("check", "stripe", "pin") else None
+    if tp["short"]:
+        pen.add(P(NEAR_ARM if which == "near" else FAR_ARM, SKIN))
+        pen.cloth(NEAR_SS if which == "near" else FAR_SS, c, vp, vertical=tp["sub"] == "shirt")
+        return
+    d = NEAR_SL if which == "near" else FAR_SL
+    pen.cloth(d, c, vp, vertical=tp["sub"] == "shirt")
+    k = det(c)
+    if which == "near":
+        pen.add(L("M84,226 q8,5 18,1 M82,246 q6,4 14,1", k, 1.1, .75))
+        if tp["rib"] or tp["sub"] == "shirt":
+            pen.add(L("M72,326 L101,331", INK, 1.1, .7))
+    else:
+        pen.add(L("M212,226 q8,4 16,0", k, 1.1, .6))
+        if tp["rib"] or tp["sub"] == "shirt":
+            pen.add(L("M216,316 L240,312", INK, 1.1, .6))
+
+
+def outer_geom(o):
+    k, hem = o["kind"], o["hem"]
+    big = k in ("puffer", "parka", "longpad", "shearling")
+    long_ = hem > 420
+    nx = 78 if long_ else 90 if big else 94  # 가까운 쪽 밑단 x
+    fx = 234 if long_ else 228 if big else 224  # 먼 쪽 밑단 x
+    if o["closed"]:
+        ox0 = ox1 = 168
+    elif k in ("puffer", "longpad", "parka"):
+        ox0, ox1 = 156, 182
+    else:
+        ox0, ox1 = 150, 186
+    return big, nx, fx, ox0, ox1
+
+
+def draw_outer_sleeve(pen, o, which):
+    c, k = o["color"], o["kind"]
+    if k == "vest":
+        return
+    big = k in ("puffer", "parka", "longpad", "shearling")
+    pt = o["pattern"] if o["pattern"] in ("pin", "check", "herring", "quilt", "nordic") else None
+    d = (NEAR_OSL_BIG if big else NEAR_OSL) if which == "near" else (FAR_OSL_BIG if big else FAR_OSL)
+    pen.cloth(d, c, pt)
+    kk = det(c)
+    if which == "near":
+        pen.shadow(d, "M104,170 L122,160 L104,360 L90,360Z", op=.12)
+        pen.add(L("M66,336 L102,342" if not big else "M56,338 L104,344", kk, 1.2, .9),
+                L("M76,228 q10,6 22,1 M74,250 q8,5 18,1", kk, 1.2, .8))
+        if big:
+            pen.add(L("M66,200 q22,8 50,2 M60,262 q24,8 52,2 M57,312 q24,7 50,2", kk, 1.2, .8))
+    else:
+        pen.add(L("M218,324 L246,318" if not big else "M214,330 L252,322", kk, 1.2, .8), L("M212,230 q10,4 20,0", kk, 1.1, .6))
+        if big:
+            pen.add(L("M204,196 q18,4 34,-2 M206,256 q18,4 36,-2 M210,306 q18,4 38,-2", kk, 1.2, .8))
 
 
 def draw_outer(pen, o):
     c, k, hem = o["color"], o["kind"], o["hem"]
     pt = o["pattern"] if o["pattern"] in ("pin", "check", "herring", "quilt", "nordic") else None
-    big = k in ("puffer", "parka", "longpad", "shearling")
-    if k != "vest":
-        sl = OUT_SLEEVE_BIG if big else OUT_SLEEVE
-        for d in (sl, mirror(sl)):
-            pen.cloth(d, c, pt)
-            pen.shadow(d, "M84,180 L98,182 L92,352 L76,352Z" if d == sl else mirror("M84,180 L98,182 L92,352 L76,352Z"), op=.14)
-        cuff = "M46,334 L90,340" if big else "M50,334 L88,339"
-        pen.add(both_l(cuff, det(c), 1.4, .9), both_l("M58,250 q8,5 16,0", det(c), 1.3, .7), both_l("M62,268 q6,4 12,1", det(c), 1.2, .6))
-        if big:
-            pen.add(both_l("M52,200 q22,6 46,0 M48,250 q24,6 48,0 M46,300 q24,6 50,0", det(c), 1.3, .8))
-    flare = {"coat": 66, "longpad": 64, "parka": 68, "blazer": 78, "puffer": 74, "shearling": 74}.get(k, 80)
+    big, nx, fx, ox0, ox1 = outer_geom(o)
+    sl, sr = (94, 220) if big else (96, 218)
+    near = (f"M{sl},142 C{sl + 18},128 138,120 152,118 L{ox0},170 L{ox0 - 2},{hem} Q{(ox0 + nx) / 2:g},{hem + 6} {nx},{hem} "
+            f"C{nx + 2},{(hem + 230) / 2:g} {sl - 5},230 {sl},142Z")
+    far = (f"M174,118 C192,120 {sr - 8},128 {sr},140 C{sr + 6},220 {fx},{(hem + 260) / 2:g} {fx},{hem - 3} "
+           f"Q{(fx + ox1) / 2:g},{hem + 4} {ox1 + 2},{hem} L{ox1 - 2},166Z")
     if o["closed"]:
-        gx0 = gx1 = 160
-    else:
-        gx0, gx1 = (148, 140) if k not in ("puffer", "longpad", "parka") else (152, 146)
-    left = (f"M80,134 Q108,118 146,114 L{gx0},150 L{gx1},{hem} Q{(gx1 + flare) / 2:g},{hem + 5} {flare},{hem} "
-            f"C{flare + 4},{(hem + 200) / 2:g} 78,230 80,134Z")
-    if big:
-        left = (f"M76,132 Q106,116 146,112 L{gx0},150 L{gx1},{hem} Q{(gx1 + flare) / 2:g},{hem + 6} {flare - 4},{hem} "
-                f"C{flare - 8},{(hem + 200) / 2:g} 70,230 76,132Z")
-    for d in (left, mirror(left)):
-        pen.cloth(d, c, pt)
-    pen.shadow(mirror(left), f"M206,130 C222,220 226,300 224,{hem + 8} L250,{hem + 8} L250,130Z", op=.13)
-    pen.shadow(left, f"M{gx0 - 14},150 L{gx0},150 L{gx1},{hem + 8} L{gx1 - 12},{hem + 8}Z", op=.12)
+        pen.cloth(body_path(hem, sl, sr, 118), c, pt)
+    pen.cloth(far, c, pt)
+    pen.shadow(far, f"M{sr - 14},130 C{sr - 4},220 {fx - 8},300 {fx - 8},{hem + 8} L260,{hem + 8} L260,130Z", op=.13)
+    pen.cloth(near, c, pt)
+    pen.shadow(near, f"M{ox0 - 14},150 L{ox0},150 L{ox0 - 2},{hem + 8} L{ox0 - 14},{hem + 8}Z", op=.1)
+    kk = det(c)
+    # 열어 입은 겉옷이 떨어지며 생기는 세로 주름
+    pen.add(L(f"M{ox0 - 18},{hem - 60} q-4,30 -2,{min(56, hem - 300)}", kk, 1.1, .6),
+            L(f"M{ox1 + 14},{hem - 70} q4,30 2,{min(64, hem - 300)}", kk, 1.1, .55))
     if o["sheen"]:
-        pen.add(both_l(f"M104,170 C100,220 100,270 104,{hem - 30}", "#fff", 3, .18), both_l("M66,200 C62,240 60,280 58,320", "#fff", 2.4, .16))
+        pen.add(L(f"M116,176 C112,220 112,270 116,{hem - 30}", "#fff", 2.6, .18), L(f"M200,170 C206,220 208,270 208,{hem - 30}", "#fff", 2, .12))
     # 칼라·라펠
     if k in ("blazer", "coat", "leather", "shearling"):
-        end = 236 if k == "blazer" else 214 if k == "coat" else 190
-        lap = f"M146,114 L{gx0},150 L{gx0 - 3},{end} L126,172 L134,150 L120,130Z"
-        lc = shade(c, .82) if k != "shearling" else "#e9dcc4"
-        pen.add(both(lap, lc), both_l("M134,150 L122,152", INK, 1.6))
+        end = 238 if k == "blazer" else 214 if k == "coat" else 190
+        lc = shade(c, .84) if k != "shearling" else "#ebdec6"
+        pen.add(P(f"M152,118 L{ox0},170 L{ox0 - 1},{end} L134,182 L141,156 L128,138Z", lc),
+                P(f"M174,118 L{ox1 - 2},164 L{ox1 - 1},{end - 8} L200,174 L194,152 L202,134Z", lc),
+                L("M141,156 L130,160 M194,152 L203,154", INK, 1.3))
         if k == "leather":
-            pen.add(f'<circle cx="128" cy="160" r="2.3" fill="#9a9a9a"/>', f'<circle cx="192" cy="160" r="2.3" fill="#9a9a9a"/>')
+            pen.add('<circle cx="136" cy="168" r="2" fill="#9a9a9a"/><circle cx="196" cy="166" r="2" fill="#9a9a9a"/>')
     elif k in ("shirtjk", "blouson") and not o["hood"]:
-        pen.add(both("M144,112 L126,150 L152,140Z", shade(c, .9)))
+        pen.add(P("M150,116 L132,150 L156,142Z", shade(c, .9)), P("M176,116 L198,146 L180,140Z", shade(c, .9)))
     elif k == "nocollar":
-        pen.add(both_l("M146,114 L150,150", INK, 1.6))
+        pen.add(L(f"M152,118 L{ox0},160 M174,118 L{ox1 - 2},158", INK, 1.4))
     elif k in ("cardigan", "knitzip"):
-        rid = pen.pat("rib", c)
-        band = f"M146,114 L{gx0},150 L{gx1},{hem} L{gx1 - 10},{hem} L{gx0 - 10},152 L138,118Z"
-        pen.add(both(band, c, sw=1.6), f'<path d="{band}" fill="url(#{rid})"/><path d="{mirror(band)}" fill="url(#{rid})"/>')
+        if not o["closed"]:
+            pen.ribbed(f"M152,118 L{ox0},170 L{ox0 - 2},{hem} L{ox0 - 11},{hem} L{ox0 - 9},172 L144,120Z", c)
+            pen.ribbed(f"M174,118 L{ox1 - 2},166 L{ox1 + 2},{hem} L{ox1 + 11},{hem - 1} L{ox1 + 7},166 L182,120Z", c)
         if k == "cardigan":
-            ys = range(176, hem - 10, 34)
-            for y in ys:
-                pen.add(f'<circle cx="{164 if o["closed"] else gx0 + 4 if False else 2 * CX - gx1 + 6}" cy="{y}" r="2.6" fill="{shade(c, .55) if lum(c) > .3 else "#bbb"}"/>')
+            for y in range(178, hem - 10, 32):
+                bx = 170 if o["closed"] else ox1 + 6
+                pen.add(f'<circle cx="{bx}" cy="{y}" r="2.3" fill="{shade(c, .55) if lum(c) > .3 else "#bbb"}"/>')
         if k == "knitzip":
-            pen.add(P("M134,108 L148,104 L150,132 L138,132Z", c, sw=1.6), P(mirror("M134,108 L148,104 L150,132 L138,132Z"), c, sw=1.6))
+            pen.add(P("M142,108 L156,104 L158,132 L146,132Z", c, sw=1.4), P("M176,104 L190,108 L186,132 L176,132Z", c, sw=1.4))
+    if o["closed"]:  # 단추 잠근 가디건: 브이넥 + 앞선
+        pen.add(P("M152,118 L168,172 L180,118 Q166,126 152,118Z", SKIN), L("M148,118 L168,178 L184,118", shade(c, .8), 2.6),
+                L(f"M168,178 L170,{hem}", INK, 1.1, .7))
     if k in ("puffer", "longpad", "parka"):
-        for y in range(176, hem - 10, 40):
-            pen.add(L(f"M{flare},{y} Q{(flare + gx1) / 2:g},{y + 8} {gx1 + 4},{y}", det(c), 1.4, .85),
-                    L(mirror(f"M{flare},{y} Q{(flare + gx1) / 2:g},{y + 8} {gx1 + 4},{y}"), det(c), 1.4, .85))
-    if k in ("blouson", "puffer", "knitzip", "hoodiezip", "cardigan"):
-        rid = pen.pat("rib", c)
-        band = f"M{flare + 2},{hem - 13} L{gx1},{hem - 13} L{gx1},{hem} L{flare},{hem}Z"
-        pen.add(both(band, shade(c, .92), sw=1.6), f'<path d="{band}" fill="url(#{rid})"/><path d="{mirror(band)}" fill="url(#{rid})"/>')
-    if k in ("hoodiezip", "knitzip", "windbreaker", "parka", "longpad", "puffer", "leather", "blouson"):
-        pen.add(both_l(f"M{gx0 - 3},154 L{gx1 - 3},{hem - 2}", "#9fa3a3", 1.6, .9))
+        for y in range(180, hem - 10, 40):
+            pen.add(L(f"M{nx + 4},{y} Q{(nx + ox0) / 2:g},{y + 8} {ox0},{y + 2}", kk, 1.3, .85),
+                    L(f"M{ox1},{y + 2} Q{(ox1 + fx) / 2:g},{y + 6} {fx - 6},{y - 2}", kk, 1.3, .85))
+    if k in ("blouson", "puffer", "knitzip", "hoodiezip", "cardigan") and not o["closed"]:
+        pen.ribbed(f"M{nx + 2},{hem - 13} L{ox0 - 2},{hem - 13} L{ox0 - 2},{hem} Q{(ox0 + nx) / 2:g},{hem + 6} {nx},{hem}Z", shade(c, .94))
+        pen.ribbed(f"M{ox1 + 2},{hem - 13} L{fx - 1},{hem - 16} L{fx},{hem - 3} Q{(fx + ox1) / 2:g},{hem + 4} {ox1 + 2},{hem}Z", shade(c, .94))
+    if k in ("hoodiezip", "knitzip", "windbreaker", "parka", "longpad", "puffer", "leather", "blouson") and not o["closed"]:
+        pen.add(L(f"M{ox0 - 3},172 L{ox0 - 5},{hem - 2}", "#a3a6a6", 1.4, .9), L(f"M{ox1 + 1},168 L{ox1 + 3},{hem - 2}", "#a3a6a6", 1.4, .8))
     if k in ("coat", "blazer", "parka", "longpad", "shirtjk", "nocollar"):  # 주머니
         py = min(hem - 70, 420)
-        pen.add(both_l(f"M94,{py} L132,{py + 3}", det(c, .5), 1.6, .9))
+        pen.add(L(f"M102,{py} L{ox0 - 16},{py + 4}", det(c, .5), 1.4, .9), L(f"M{ox1 + 12},{py + 2} L{fx - 10},{py - 2}", det(c, .5), 1.4, .8))
     if k == "shirtjk":
-        pen.add(both_l("M100,176 L132,178 L132,206 L100,204Z", det(c, .5), 1.3, .8))
-    if o["hood"] and k != "windbreaker":
-        pen.add(P("M118,132 Q122,104 146,106 Q160,124 174,106 Q198,104 202,132 Q160,152 118,132Z", shade(c, .9)))
-    elif o["hood"]:
-        pen.add(P("M122,130 Q126,108 146,108 Q160,122 174,108 Q194,108 198,130 Q160,146 122,130Z", shade(c, .9)))
+        pen.add(L("M110,180 L140,183 L139,208 L110,206Z", det(c, .5), 1.2, .8), L("M192,180 L212,178 L213,202 L193,204Z", det(c, .5), 1.2, .7))
+    if o["hood"]:
+        pen.add(P("M124,136 Q122,108 144,104 Q164,128 188,106 Q208,110 206,138 Q166,154 124,136Z", shade(c, .9)))
 
 
-HAND = "M54,344 C46,360 50,384 64,388 C76,390 84,378 86,350Z"
-
-
-def draw_bag(pen, it):
+def draw_bag(pen, it, stage):
+    """stage='back': 몸 뒤(백팩 본체), 'front': 몸 앞(끈·가방)."""
     t = it["name"] + " " + it.get("desc", "")
     c = color_of(it)
     if "백팩" in t:
-        pen.add(both("M112,128 C104,180 100,240 102,300 L114,300 C114,240 116,180 124,130Z", shade(c, 1.15)),
-                both("M100,292 L116,292 L116,304 L100,304Z", "#555", sw=1.4))
+        if stage == "back":
+            pen.add(P("M100,146 C72,156 64,220 70,286 C74,300 90,302 104,298Z", c), L("M78,200 C76,240 78,270 84,290", det(c), 1.1, .7))
+        else:
+            pen.add(P("M110,136 C104,180 102,236 106,292 L118,292 C116,236 118,180 124,134Z", shade(c, 1.15)),
+                    P("M104,286 L120,286 L120,298 L104,298Z", "#555", sw=1.2))
     elif any(k in t for k in ("크로스", "메신저")):
-        pen.add(L("M222,128 L96,318", INK, 7), L("M222,128 L96,318", shade(c, 1.4), 4.2))
-        pen.add(P("M70,312 L136,312 L138,366 Q104,372 70,366Z", c), P("M70,312 L136,312 L136,336 L70,336Z", shade(c, 1.12), sw=1.8),
-                f'<rect x="98" y="328" width="12" height="4" rx="1" fill="#888"/>')
-    else:  # 숄더·호보백
-        pen.add(L("M224,130 C246,180 250,240 246,300", INK, 7), L("M224,130 C246,180 250,240 246,300", shade(c, 1.3), 4))
-        pen.add(P("M218,298 C214,330 222,364 250,366 C282,366 286,330 280,298 Q250,290 218,298Z", c),
-                L("M226,312 C230,340 240,352 256,354", shade(c, 1.8), 1.6, .5))
+        if stage == "front":
+            pen.add(L("M206,132 L120,300", INK, 6), L("M206,132 L120,300", shade(c, 1.4), 3.6))
+            pen.add(P("M96,296 L152,300 L150,346 Q122,352 96,342Z", c), P("M96,296 L152,300 L151,322 L96,318Z", shade(c, 1.12), sw=1.5),
+                    '<rect x="118" y="312" width="11" height="3.5" rx="1" fill="#888"/>')
+    elif stage == "front":  # 숄더·호보백 (가까운 어깨에)
+        pen.add(L("M118,140 C102,190 96,240 96,288", INK, 6), L("M118,140 C102,190 96,240 96,288", shade(c, 1.3), 3.6))
+        pen.add(P("M70,288 C64,320 74,352 102,354 C132,352 138,320 128,288 Q98,280 70,288Z", c),
+                L("M78,304 C82,330 92,342 108,344", shade(c, 1.8), 1.4, .5))
+
+
+def draw_neck(pen):
+    pen.add(P("M150,100 L151,128 Q162,134 173,128 L172,104Z", SKIN),
+            f'<path d="M151,104 Q164,122 172,106 L172,116 Q162,130 151,116Z" fill="{SKIN_SH}"/>')
 
 
 def draw_head(pen):
-    pen.add(P("M147,92 L173,92 L175,122 Q160,130 145,122Z", SKIN, sw=2),
-            f'<path d="M147,100 Q160,116 173,100 L173,110 Q160,124 147,110Z" fill="{SKIN_SH}"/>')
-
-
-def draw_face(pen):
-    pen.add('<g transform="translate(160,104) scale(1.13) translate(-160,-104)">')
-    pen.add(both("M131,64 C120,58 118,80 132,84Z", SKIN, sw=2))
-    pen.add(P("M130,58 C130,92 142,110 160,112 C178,110 190,92 190,58 C190,34 178,24 160,24 C142,24 130,34 130,58Z", SKIN))
-    pen.add(f'<path d="M130,58 C132,54 150,58 160,54 C172,58 186,52 190,58 L190,66 C176,62 146,66 130,66Z" fill="{SKIN_SH}" opacity=".7"/>')
-    pen.add(P("M124,68 C116,30 136,12 162,12 C190,12 206,30 198,68 C196,58 193,50 189,46 C184,58 172,60 160,58 "
-              "C148,59 140,55 134,47 C130,53 127,60 124,68Z", HAIR))
-    pen.add(L("M150,58 Q151,46 156,38 M172,58 Q170,48 166,40 M140,52 Q142,40 148,32", "#4a413d", 1.4, .9),
-            L("M150,22 Q166,16 182,26", "#5a514c", 2, .6))
-    pen.add(f'<ellipse cx="148" cy="76" rx="2.6" ry="3.6" fill="{INK}"/><ellipse cx="172" cy="76" rx="2.6" ry="3.6" fill="{INK}"/>',
-            L("M141,66 q6,-2.5 12,-0.5 M167,65.5 q6,-2 12,0.5", INK, 1.9),
-            L("M160,82 q2,5 -1.5,7", "#b98a72", 1.4), L("M154,98 q6,2.5 12,0", "#9a5f4e", 1.7),
-            f'<ellipse cx="139" cy="88" rx="6" ry="3" fill="#f0a493" opacity=".25"/><ellipse cx="181" cy="88" rx="6" ry="3" fill="#f0a493" opacity=".25"/>', "</g>")
+    """3/4 각도로 오른쪽을 보는 얼굴: 검은 앞머리, 점 눈, 작은 입."""
+    # 뒷머리(귀 뒤로 떨어지는 부분)
+    pen.add(P("M133,92 C124,76 124,48 142,30 C150,24 158,22 166,22 L152,92Z", HAIR))
+    # 얼굴
+    pen.add(P("M132,72 C130,42 148,26 168,26 C190,27 202,44 200,70 C199,92 190,108 174,113 C158,117 140,108 134,92 C133,86 132,80 132,72Z", SKIN))
+    pen.add(f'<path d="M134,84 C140,104 156,114 172,113 C160,112 146,104 140,88Z" fill="{SKIN_SH}" opacity=".6"/>')
+    # 귀
+    pen.add(P("M138,78 C126,72 124,96 138,98", SKIN), L("M135,84 q-5,3 -1,8", "#c99a80", 1.1))
+    # 앞머리·윗머리
+    pen.add(P("M131,78 C125,46 140,21 166,20 C190,20 207,35 205,58 C205,66 203,72 199,77 "
+              "C198,70 196,66 193,63 C192,68 190,71 186,73 C186,66 184,62 181,60 C179,66 175,69 170,71 "
+              "C171,64 170,60 168,57 C165,63 160,67 154,69 C156,63 156,60 155,58 C151,63 146,67 141,70 "
+              "C142,66 142,63 141,61 C137,66 134,71 131,78Z", HAIR))
+    pen.add(L("M150,36 Q166,27 186,32", "#4a4340", 1.6, .6), L("M160,44 Q164,52 162,60 M176,42 Q180,50 178,58", "#3a3431", 1.1, .8))
+    # 눈·눈썹·코·입·볼
+    pen.add(f'<ellipse cx="163" cy="82" rx="2.4" ry="3.6" fill="{INK}"/><ellipse cx="186" cy="81" rx="2.2" ry="3.4" fill="{INK}"/>',
+            '<circle cx="163.8" cy="80.6" r=".8" fill="#fff"/><circle cx="186.7" cy="79.7" r=".7" fill="#fff"/>',
+            L("M157,72 q6,-2 11,0 M181,71 q5,-1.5 9,.5", INK, 1.6),
+            L("M193,88 q2,3 -1,5", "#c79a82", 1.1), L("M176,101 q4,1.6 8,-.6", "#9a5f4e", 1.5),
+            '<ellipse cx="157" cy="94" rx="5.5" ry="2.6" fill="#f0a493" opacity=".3"/><ellipse cx="192" cy="93" rx="4.5" ry="2.4" fill="#f0a493" opacity=".3"/>')
 
 
 def svg(items, uid="a"):
@@ -476,39 +535,55 @@ def svg(items, uid="a"):
     if tops:  # 겹쳐 입으면 바깥쪽(티셔츠가 아닌 옷)을 그린다
         visible_top = sorted(tops, key=lambda i: (i["sub"] in ("tee", "tank"), -i.get("warmth", 1)))[0]
     outer = by.get("outer", [None])[0]
-    bags = [i for i in by.get("acc", []) if i.get("sub") == "bag"]
-    pen.add('<ellipse cx="160" cy="642" rx="104" ry="9" fill="#000" opacity=".08"/>')
     o = outer_spec(outer) if outer else None
-    if o and o["hood"]:
-        pen.add(P("M116,140 Q108,96 160,92 Q212,96 204,140Z", shade(o["color"], .8)))
+    if o and o["kind"] == "vest":
+        o["closed"] = False
+    tp = top_spec(visible_top) if visible_top else (
+        dict(neck="crew", short=False, hem=342, sub="tee", rib=False, pattern=None, color="#f4f3ef", knit=False) if not (o and o["closed"]) else None)
+    sleeves_from_outer = bool(o and o["kind"] != "vest")
+    bags = [i for i in by.get("acc", []) if i.get("sub") == "bag"]
     b = bottom_spec(by["bottom"][0]) if by.get("bottom") else dict(fit="wide", short=False, denim=False, slacks=False, tuck=False,
                                                                        color="#333", pattern=None, nylon=False)
-    lo, li = PANT_HEM[b["fit"]]
+
+    pen.add('<ellipse cx="166" cy="614" rx="100" ry="6" fill="#000" opacity=".07"/>',
+            L("M92,616 q40,4 80,0 q30,-2 60,2", "#c9c4bc", 1.2, .8))
+    for bg in bags[:1]:
+        draw_bag(pen, bg, "back")
+    if o and o["hood"]:
+        pen.add(P("M128,140 Q118,100 164,96 Q210,100 202,140Z", shade(o["color"], .8)))
+    # 먼 팔(몸 뒤)
+    pen.add(P(FAR_HAND, SKIN))
+    if sleeves_from_outer:
+        draw_outer_sleeve(pen, o, "far")
+    elif tp:
+        draw_top_sleeve(pen, tp, "far")
+    # 신발 → 바지
     lift = 0
     if by.get("shoes"):
         sh = shoe_spec(by["shoes"][0])
-        lift = 10 if sh["kind"] == "chunky" else 0  # 볼륨 있는 신발은 밑단이 덜 덮게
-        draw_shoes(pen, sh, (lo + li) / 2 - 2, 2 * CX - (lo + li) / 2 + 2)
+        lift = 8 if sh["kind"] == "chunky" else 0  # 볼륨 있는 신발은 밑단이 덜 덮게
+        draw_shoes(pen, sh)
     draw_pants(pen, b, lift)
-    draw_head(pen)
-    if visible_top:
-        draw_top(pen, top_spec(visible_top), sleeves=not o or o["kind"] == "vest")
-    elif o and not o["closed"]:
-        draw_top(pen, dict(neck="crew", short=False, hem=340, sub="tee", rib=False, pattern=None, color="#f4f3ef", knit=False))
+    draw_neck(pen)
+    if tp:
+        draw_top(pen, tp)
     if o:
-        if o["closed"] and not visible_top:
-            pen.add(P(torso(o["hem"]), o["color"]))
         draw_outer(pen, o)
-        if o["closed"] and not visible_top:
-            pen.add(P("M144,114 L160,176 L176,114 Q160,122 144,114Z", SKIN), L("M140,114 L160,182 L180,114", shade(o["color"], .8), 3))
-    for hd in (HAND, mirror(HAND)):
-        pen.add(P(hd, SKIN, sw=2))
-    pen.add(both_l("M60,368 q6,4 14,2", "#c99a80", 1.2))
+    # 가까운 팔(몸 앞)
+    pen.add(P(NEAR_HAND, SKIN), L("M78,352 q5,3 12,1", "#c99a80", 1))
+    if sleeves_from_outer:
+        draw_outer_sleeve(pen, o, "near")
+    elif tp:
+        draw_top_sleeve(pen, tp, "near")
+    elif o:  # 조끼만 입은 경우
+        draw_top_sleeve(pen, dict(short=False, color=o["color"], pattern=None, sub="tee", rib=False), "near")
     for bg in bags[:1]:
-        draw_bag(pen, bg)
-    draw_face(pen)
-    return (f'<svg viewBox="0 -16 320 676" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="코디를 입은 캐릭터">'
-            f'<defs>{"".join(pen.defs)}</defs>{"".join(pen.out)}</svg>')
+        draw_bag(pen, bg, "front")
+    draw_head(pen)
+    filt = (f'<filter id="{uid}-hand" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" '
+            f'baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>')
+    return (f'<svg viewBox="34 4 256 624" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="코디를 입은 캐릭터">'
+            f'<defs>{filt}{"".join(pen.defs)}</defs><g filter="url(#{uid}-hand)">{"".join(pen.out)}</g></svg>')
 
 
 if __name__ == "__main__":
