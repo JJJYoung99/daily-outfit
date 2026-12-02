@@ -1553,9 +1553,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "그레이워시 와이드 데님",
+  "desc": "그레이워시 와이드 데님. 밑위가 길어 어색함(사용자 확인)",
   "brand": "노이어",
-  "acloset_cat": "청바지"
+  "acloset_cat": "청바지",
+  "low_priority": true
  },
  {
   "id": "bottom-005",
@@ -1700,9 +1701,10 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 스트레이트 데님",
+  "desc": "블랙 스트레이트 데님. 골반 쪽이 타이트함(사용자 확인)",
   "brand": "JUNNE",
-  "acloset_cat": "청바지"
+  "acloset_cat": "청바지",
+  "low_priority": true
  },
  {
   "id": "bottom-016",
@@ -1912,9 +1914,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "그레이워시 와이드 데님 (2)",
+  "desc": "그레이워시 와이드 데님 (2). 밑위가 길어 어색함(사용자 확인)",
   "brand": "노이어",
-  "acloset_cat": "청바지"
+  "acloset_cat": "청바지",
+  "low_priority": true
  },
  {
   "id": "bottom-032",
