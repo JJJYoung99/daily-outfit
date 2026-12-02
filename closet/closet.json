@@ -418,7 +418,8 @@
   "desc": "그레이 멜란지 크루넥 니트",
   "brand": "ZARA",
   "acloset_cat": "니트",
-  "casual_only": true
+  "casual_only": true,
+  "low_priority": true
  },
  {
   "id": "top-032",
@@ -2139,7 +2140,8 @@
   "desc": "블랙 밴딩 테이퍼드 슬랙스",
   "brand": "ZARA",
   "acloset_cat": "정장바지",
-  "season": "summer"
+  "season": "summer",
+  "low_priority": true
  },
  {
   "id": "bottom-049",
@@ -2786,7 +2788,8 @@
   "warmth": 2,
   "desc": "블랙 레더 오버핏 재킷",
   "brand": "ZARA",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "low_priority": true
  },
  {
   "id": "outer-041",
