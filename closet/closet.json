@@ -200,7 +200,8 @@
   "warmth": 2,
   "desc": "차콜 NYC 후디",
   "brand": "",
-  "acloset_cat": "후드"
+  "acloset_cat": "후드",
+  "low_priority": true
  },
  {
   "id": "top-016",
