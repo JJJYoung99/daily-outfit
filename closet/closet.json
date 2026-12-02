@@ -1581,7 +1581,8 @@
   "warmth": 2,
   "desc": "브라운 투턱 벌룬 팬츠",
   "brand": "시도",
-  "acloset_cat": "정장바지"
+  "acloset_cat": "정장바지",
+  "low_priority": true
  },
  {
   "id": "bottom-007",
@@ -1594,7 +1595,8 @@
   "warmth": 2,
   "desc": "그레이 기운이 도는 다크브라운 투턱 슬랙스",
   "brand": "블랭크룸",
-  "acloset_cat": "정장바지"
+  "acloset_cat": "정장바지",
+  "low_priority": true
  },
  {
   "id": "bottom-008",
@@ -1754,7 +1756,8 @@
   "warmth": 2,
   "desc": "차콜 투턱 벌룬 슬랙스",
   "brand": "어나더 오피스",
-  "acloset_cat": "정장바지"
+  "acloset_cat": "정장바지",
+  "low_priority": true
  },
  {
   "id": "bottom-020",
@@ -1767,7 +1770,8 @@
   "warmth": 2,
   "desc": "네이비 투턱 와이드 슬랙스",
   "brand": "노이어",
-  "acloset_cat": "정장바지"
+  "acloset_cat": "정장바지",
+  "low_priority": true
  },
  {
   "id": "bottom-021",
@@ -2017,7 +2021,8 @@
   "warmth": 2,
   "desc": "블랙 투턱 벌룬 데님",
   "brand": "ART IF ACTS",
-  "acloset_cat": "청바지"
+  "acloset_cat": "청바지",
+  "low_priority": true
  },
  {
   "id": "bottom-040",
@@ -2031,7 +2036,8 @@
   "desc": "차콜 투턱 슬랙스",
   "brand": "블랭크룸",
   "acloset_cat": "정장바지",
-  "season": "summer"
+  "season": "summer",
+  "low_priority": true
  },
  {
   "id": "bottom-041",
@@ -2072,7 +2078,8 @@
   "desc": "그레이 핀스트라이프 투턱 슬랙스",
   "brand": "BEGIN 2.0.2",
   "acloset_cat": "정장바지",
-  "season": "summer"
+  "season": "summer",
+  "low_priority": true
  },
  {
   "id": "bottom-044",
@@ -2210,7 +2217,8 @@
   "warmth": 2,
   "desc": "다크네이비 투턱 와이드 슬랙스",
   "brand": "쿠어",
-  "acloset_cat": "정장바지"
+  "acloset_cat": "정장바지",
+  "low_priority": true
  },
  {
   "id": "bottom-054",
@@ -2223,7 +2231,8 @@
   "warmth": 2,
   "desc": "라이트베이지 투턱 치노",
   "brand": "쿠어",
-  "acloset_cat": "긴바지"
+  "acloset_cat": "긴바지",
+  "low_priority": true
  },
  {
   "id": "bottom-055",
@@ -2236,7 +2245,8 @@
   "warmth": 2,
   "desc": "다크브라운 투턱 벌룬 슬랙스",
   "brand": "쿠어",
-  "acloset_cat": "정장바지"
+  "acloset_cat": "정장바지",
+  "low_priority": true
  },
  {
   "id": "bottom-056",
@@ -3533,7 +3543,8 @@
   "warmth": 2,
   "desc": "차콜 핀스트라이프 투턱 와이드 슬랙스 (Slacks Product. 72)",
   "brand": "ADER ERROR",
-  "acloset_cat": "정장바지"
+  "acloset_cat": "정장바지",
+  "low_priority": true
  },
  {
   "id": "top-115",
