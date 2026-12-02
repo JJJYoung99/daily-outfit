@@ -2446,7 +2446,8 @@
   "warmth": 1,
   "desc": "그레이 나일론 재킷",
   "brand": "HDEX",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "exclude": "sport"
  },
  {
   "id": "outer-015",
@@ -2498,7 +2499,8 @@
   "warmth": 1,
   "desc": "차콜 나일론 트랙 재킷",
   "brand": "HDEX",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "exclude": "sport"
  },
  {
   "id": "outer-019",
