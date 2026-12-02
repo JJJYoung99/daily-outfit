@@ -1674,9 +1674,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "다크브라운 와이드 치노",
+  "desc": "다크브라운 와이드 치노. 투턱 주름이 있어 골반 쪽이 떠 보임(사용자 확인)",
   "brand": "쿠어",
-  "acloset_cat": "긴바지"
+  "acloset_cat": "긴바지",
+  "low_priority": true
  },
  {
   "id": "bottom-014",
@@ -1969,9 +1970,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "다크브라운 나일론 와이드 팬츠",
+  "desc": "다크브라운 나일론 와이드 팬츠. 투턱 주름이 있어 골반 쪽이 떠 보임(사용자 확인)",
   "brand": "INSPECTOR",
-  "acloset_cat": "긴바지"
+  "acloset_cat": "긴바지",
+  "low_priority": true
  },
  {
   "id": "bottom-036",
