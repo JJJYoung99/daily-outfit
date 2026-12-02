@@ -2641,13 +2641,13 @@
  {
   "id": "outer-028",
   "cat": "outer",
-  "name": "TIME HOMME 차콜 재킷",
+  "name": "TIME HOMME 블랙 숏 코트",
   "sub": "jacket",
-  "color": "charcoal",
+  "color": "black",
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "차콜 울 셔츠 재킷",
+  "desc": "블랙 울 숏 코트(셔츠 재킷 형태). 색은 차콜이 아니라 블랙(사용자 확인)",
   "brand": "TIME HOMME",
   "acloset_cat": "재킷"
  },
@@ -2793,10 +2793,9 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 레더 봄버. 발렌시아가 청키 스니커즈와 안 어울림(사용자 확인)",
+  "desc": "블랙 레더 봄버",
   "brand": "RECTO",
-  "acloset_cat": "재킷",
-  "low_priority": true
+  "acloset_cat": "재킷"
  },
  {
   "id": "outer-040",
