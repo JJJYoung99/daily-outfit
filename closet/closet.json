@@ -652,9 +652,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "라이트그레이 긴팔티",
+  "desc": "라이트그레이 긴팔티. 목이 넓어 댄디·크롭 느낌의 재킷(스웨이드 등)과 안 어울림(사용자 확인)",
   "brand": "AAA",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "low_priority": true
  },
  {
   "id": "top-050",
@@ -2659,7 +2660,8 @@
   "warmth": 2,
   "desc": "블랙 스웨이드 라이더 재킷",
   "brand": "TONYWACK",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "exclude": "on_hold"
  },
  {
   "id": "outer-031",
@@ -2672,7 +2674,8 @@
   "warmth": 2,
   "desc": "블랙 스웨이드 트러커 재킷",
   "brand": "NOIR LARMES",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "exclude": "on_hold"
  },
  {
   "id": "outer-032",
@@ -2685,7 +2688,8 @@
   "warmth": 2,
   "desc": "블랙 스웨이드 집업 블루종",
   "brand": "TONYWACK",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "exclude": "on_hold"
  },
  {
   "id": "outer-033",
