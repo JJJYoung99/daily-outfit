@@ -7,67 +7,107 @@
   "high": 10,
   "rain": 100,
   "summary": "비",
-  "note": "최저 3°, 최고 10°예요. 비 소식이 있어 가죽이나 고무 밑창 신발로 골랐어요."
+  "note": "최저 3°, 최고 10°에 하루 종일 비가 와요. 패딩으로 보온하고 방수되는 가죽 신발·가방으로 골랐어요."
  },
  "tpo": {
   "label": "휴일 외출",
-  "source": "오늘은 자동 백업 추천이에요. 근무 일정표를 보고 정했어요."
+  "source": "근무 일정표 기간 안인데 근무일이 아니라 휴일로 봤어요. 캘린더는 확인하지 못했어요."
  },
  "outfits": [
   {
    "pick": true,
-   "title": "DRAW FIT 그레이 하프집 니트 + PRADA 블랙 숏 패딩",
-   "why": "무채색 위주에 포인트 컬러는 하나까지만 쓰는 기준으로 날씨에 맞춰 골랐어요.",
+   "title": "POLO RALPH LAUREN 블랙 후드 + TIME HOMME 블랙 숏 패딩",
+   "why": "블랙·그레이·아이보리만 쓴 모노톤이에요. 질감 다른 후드와 패딩을 겹치고, 비가 오니 가죽 스니커즈와 가방으로 맞췄어요.",
    "items": [
     {
-     "id": "top-026",
-     "note": ""
+     "id": "top-024",
+     "note": "아직 안 입은 후드로 패딩 안에 편하게 받쳐요"
     },
     {
-     "id": "outer-007",
-     "note": ""
+     "id": "outer-022",
+     "note": "비 오는 추위에 숏 패딩"
     },
     {
-     "id": "bottom-010",
-     "note": ""
+     "id": "bottom-030",
+     "note": "EEC 그레이 청바지로 톤을 가볍게"
     },
     {
      "id": "shoes-023",
-     "note": ""
+     "note": "가죽이라 비에 괜찮아요"
     },
     {
-     "id": "acc-003",
-     "note": ""
+     "id": "acc-002",
+     "note": "YOUTH 블랙 백팩, 비 와도 부담 없어요"
     }
    ]
   },
   {
    "pick": false,
-   "title": "포터리 라이트블루 셔츠 + DISCOVERY 블랙 롱 패딩",
-   "why": "같은 기준의 다른 조합이에요.",
+   "title": "POLO RALPH LAUREN 라이트그레이 후드 + DISCOVERY 블랙 롱 패딩",
+   "why": "더 춥게 느껴지면 허벅지까지 덮는 롱 패딩 버전이에요. 블랙과 그레이만 썼어요.",
    "items": [
     {
-     "id": "top-003",
-     "note": ""
+     "id": "top-023",
+     "note": "라이트그레이 후드"
     },
     {
      "id": "outer-020",
-     "note": ""
+     "note": "롱 패딩으로 비바람 대비"
     },
     {
-     "id": "bottom-030",
-     "note": ""
+     "id": "bottom-021",
+     "note": "ART IF ACTS 블랙 벌룬 청바지"
     },
     {
      "id": "shoes-022",
-     "note": ""
+     "note": "DR. MARTENS 가죽 구두, 방수에 강해요"
     },
     {
      "id": "acc-001",
-     "note": ""
+     "note": "생로랑 블랙 나일론 크로스백"
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "더니트컴퍼니 크림 모크넥 + K2 차콜 후드 패딩",
+   "why": "크림 하나만 포인트로 둔 부드러운 조합이에요. 모크넥이 목을 따뜻하게 해줘요.",
+   "items": [
+    {
+     "id": "top-114",
+     "note": "캐시미어 모크넥 니트"
+    },
+    {
+     "id": "outer-019",
+     "note": "차콜 후드 패딩"
+    },
+    {
+     "id": "bottom-027",
+     "note": "SONGZIO 블랙 와이드 긴바지"
+    },
+    {
+     "id": "shoes-012",
+     "note": "ADIDAS 화이트 스니커즈"
+    },
+    {
+     "id": "acc-003",
+     "note": "르메르 블랙 호보 숄더백"
     }
    ]
   }
  ],
- "refs": []
+ "refs": [
+  {
+   "label": "MR PORTER · Styling Out The Cold",
+   "url": "https://www.mrporter.com/en-pl/journal/fashion/styling-out-the-cold-697956"
+  },
+  {
+   "label": "ASOS · rainy day outfits",
+   "url": "https://www.asos.com/men/fashion-feed/2025_10_27-mon/rainy-day-outfits"
+  },
+  {
+   "label": "Sanvt · monochrome outfits for men",
+   "url": "https://sanvt.com/blogs/journal/monochrome-outfits-for-men"
+  }
+ ]
 }
