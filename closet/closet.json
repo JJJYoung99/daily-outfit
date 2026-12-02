@@ -2793,9 +2793,10 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 레더 봄버",
+  "desc": "블랙 레더 봄버. 발렌시아가 청키 스니커즈와 안 어울림(사용자 확인)",
   "brand": "RECTO",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "low_priority": true
  },
  {
   "id": "outer-040",
