@@ -2610,7 +2610,8 @@
   "warmth": 3,
   "desc": "블랙 싱글 롱코트",
   "brand": "IN SILENCE",
-  "acloset_cat": "코트"
+  "acloset_cat": "코트",
+  "low_priority": true
  },
  {
   "id": "outer-026",
@@ -3314,7 +3315,8 @@
   "desc": "블랙 윙팁 더비",
   "brand": "STCO",
   "acloset_cat": "구두",
-  "work_low": true
+  "work_low": true,
+  "exclude": "on_hold"
  },
  {
   "id": "shoes-017",
