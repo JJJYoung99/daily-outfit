@@ -1,0 +1,11 @@
+{"date":"2026-12-05","weekday":"토",
+ "weather":{"place":"서울","summary":"하루 종일 많은 비","low":6,"high":10,"rain":90,"note":"종일 비가 오고 돌풍이 불 수 있어 우산을 꼭 챙기세요. 바지 밑단이 젖기 쉬우니 짧게 떨어지는 바지와 방수되는 신발이 좋습니다."},
+ "tpo":{"label":"휴일 외출","source":"근무 일정표에 없는 날이라 토요일 휴일 외출로 추정했다."},
+ "outfits":[
+  {"pick":true,"title":"MASION MARGIELA 네이비 퀼팅 코트 + 더니트컴퍼니 블랙 캐시미어 모크넥 니트","why":"네이비 퀼팅 코트를 유일한 포인트 컬러로 두고 안은 블랙 모크넥, 블랙 청바지로 이어 정리한 모던 룩입니다. 퀼팅 코트는 바람과 찬 비를 막아 주고, 가죽 스니커즈는 젖어도 괜찮습니다.",
+   "items":[{"id":"top-116","note":"얇지만 따뜻한 블랙 캐시미어 모크넥, 코트 안 이너"},{"id":"outer-021","note":"네이비 퀼팅 코트, 이 코디의 유일한 포인트 컬러"},{"id":"bottom-036","note":"블랙 커브드 청바지로 코트와 톤을 맞춘다"},{"id":"shoes-012","note":"비에 강한 화이트 레더 스니커즈로 가볍게"},{"id":"acc-002","note":"백팩이라 우산을 들어도 두 손이 편하다"}]},
+  {"pick":false,"title":"K2 차콜 후드 패딩 + JUUN.J 블랙 스트라이프 긴팔 티","why":"비바람 부는 날 가장 든든한 후드 패딩에 스트라이프 티로 결을 준 차콜·블랙 조합입니다. 후드가 있어 우산 없이 잠깐 걸을 때도 좋습니다.",
+   "items":[{"id":"top-046","note":"블랙 스트라이프 긴팔 티, 패딩 안에서 깔끔하게"},{"id":"outer-019","note":"차콜 후드 패딩, 방한과 후드까지"},{"id":"bottom-027","note":"블랙 와이드 팬츠, 밑단이 젖지 않게 신발 위로 올려 입는다"},{"id":"shoes-023","note":"아이보리 레더 스니커즈로 어두운 룩에 밝은 포인트"},{"id":"acc-002","note":"백팩으로 짐을 넣는다"}]},
+  {"pick":false,"title":"ADER ERROR 차콜 니트 집업 + WAVINESS 그레이 스트라이프 셔츠","why":"실내 이동이 많은 날 가볍게 입는 그레이 톤 레이어드입니다. 첼시 부츠로 비 오는 날도 단정하게 마무리하고 낮에 기온이 오르면 집업만 열면 됩니다.",
+   "items":[{"id":"top-054","note":"그레이 스트라이프 셔츠, 니트 집업 안에 받쳐 입는다"},{"id":"outer-044","note":"차콜 니트 집업, 쌀쌀하면 단추를 끝까지 올린다"},{"id":"bottom-021","note":"블랙 벌룬 청바지로 실루엣에 볼륨을"},{"id":"shoes-024","note":"블랙 첼시 부츠, 젖어도 괜찮은 가죽"},{"id":"acc-001","note":"생로랑 크로스백으로 가볍게"}]}],
+ "refs":[{"label":"Mr Porter · Styling Out The Cold","url":"https://www.mrporter.com/en-ro/journal/fashion/styling-out-the-cold-697956"},{"label":"The Vou · Nineteen Black Monochrome Outfit Ideas for Men","url":"https://thevou.com/blog/black-monochrome-outfit-ideas-men"},{"label":"뉴스핌 · [내일날씨] 전국 강하고 많은 비","url":"https://www.newspim.com/news/view/20261204000599"}]}
