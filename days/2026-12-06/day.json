@@ -3,67 +3,111 @@
  "weekday": "일",
  "weather": {
   "place": "서울",
-  "low": 9,
-  "high": 10,
-  "rain": 100,
-  "summary": "이슬비",
-  "note": "최저 9°, 최고 10°예요. 비 소식이 있어 가죽이나 고무 밑창 신발로 골랐어요."
+  "summary": "흐리고 많은 비(돌풍·천둥 가능)",
+  "low": 10,
+  "high": 15,
+  "rain": 90,
+  "note": "아침 10°, 낮 15°로 포근하지만 하루 종일 많은 비가 와요. 가볍게 걸칠 니트·재킷에 비에 강한 신발과 방수 백팩을 챙기세요."
  },
  "tpo": {
   "label": "휴일 외출",
-  "source": "오늘은 자동 백업 추천이에요. 근무 일정표에 없는 날이라 요일로 추정했어요."
+  "source": "근무 일정표에 없는 날이라 일요일(휴일)로 추정했다."
  },
  "outfits": [
   {
    "pick": true,
-   "title": "RECTO 그레이 가디건 + siiido 브라운 커브드 청바지",
-   "why": "무채색 위주에 포인트 컬러는 하나까지만 쓰는 기준으로 날씨에 맞춰 골랐어요.",
+   "title": "ART IF ACTS 차콜 웨스턴 셔츠 + ADER ERROR 차콜 니트 집업 + siiido 블랙 커브드 청바지",
+   "why": "차콜·블랙만 쓴 톤온톤 모노 코디라 포인트 컬러 없이도 단정해요. 12월 남자 미니멀 코디 가이드에서 같은 계열 색을 질감만 달리 겹치는 레이어드가 공통으로 나오는데, 셔츠 위 니트 집업은 10~15°에 벗고 입기도 쉬워요. 비가 많아 밑창이 안정적인 화이트 스니커즈로 마무리했어요.",
    "items": [
     {
-     "id": "outer-058",
-     "note": ""
+     "id": "top-063",
+     "note": "차콜 셔츠를 안에 받쳐 니트 집업과 결을 나눠요"
     },
     {
-     "id": "bottom-037",
-     "note": ""
+     "id": "outer-044",
+     "note": "니트 집업은 열어서 입으면 실내에서 덥지 않아요"
+    },
+    {
+     "id": "bottom-036",
+     "note": "블랙 커브드 핏으로 하체 라인을 깔끔하게"
     },
     {
      "id": "shoes-012",
-     "note": ""
+     "note": "비 오는 날도 괜찮은 rain_ok 스니커즈"
     },
     {
      "id": "acc-002",
-     "note": ""
+     "note": "방수되는 블랙 백팩"
     }
    ]
   },
   {
    "pick": false,
-   "title": "siiido 차콜 폴로 카라 티 + 폴로 랄프 로렌 블랙 후드 집업",
-   "why": "같은 기준의 다른 조합이에요.",
+   "title": "ART IF ACTS 라이트그레이 링거 긴팔 티 + NOIR LARMES 블랙 레더 재킷 + siiido 생지 차콜 커브드 청바지",
+   "why": "그레이·블랙·차콜 모노에 가죽 재킷을 더해 분위기를 한 단계 올린 조합이에요. 가죽은 비에 닦아내기 쉽고 바람도 막아줘요.",
    "items": [
     {
-     "id": "top-051",
-     "note": ""
+     "id": "top-048",
+     "note": "라이트그레이로 어두운 아우터와 대비"
     },
     {
-     "id": "outer-002",
-     "note": ""
+     "id": "outer-038",
+     "note": "레더 재킷으로 돌풍 대비"
     },
     {
-     "id": "bottom-010",
-     "note": ""
+     "id": "bottom-022",
+     "note": "생지 차콜 청바지"
     },
     {
      "id": "shoes-015",
-     "note": ""
+     "note": "화이트 레더라 물에 강해요"
+    },
+    {
+     "id": "acc-001",
+     "note": "크로스백으로 손을 비워요"
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "siiido 차콜 폴로 카라 티 + TONYWACK 그레이 가디건 + 쿠어 아이보리 와이드 긴바지",
+   "why": "차콜·그레이에 아이보리 하의를 더해 부드럽게 밝힌 조합이에요. 포인트 컬러 없이 무채색 톤 차이만 써서 편안한 휴일 분위기를 내요.",
+   "items": [
+    {
+     "id": "top-051",
+     "note": "폴로 카라가 가디건 안에서 깔끔해요"
+    },
+    {
+     "id": "outer-056",
+     "note": "그레이 가디건 단추는 열어서"
+    },
+    {
+     "id": "bottom-003",
+     "note": "바지 밑단이 젖지 않게 길이 확인"
+    },
+    {
+     "id": "shoes-023",
+     "note": "아이보리 레더 스니커즈"
     },
     {
      "id": "acc-002",
-     "note": ""
+     "note": "방수 백팩"
     }
    ]
   }
  ],
- "refs": []
+ "refs": [
+  {
+   "label": "YouTube · 쉽게 따라할 수 있는 깔끔한 겨울 남자 기본 코트 코디 (미니멀)",
+   "url": "https://www.youtube.com/watch?v=jUGGwF0xPBo"
+  },
+  {
+   "label": "YouTube · 그냥 이거 봐!! 남자 겨울 코디 15가지",
+   "url": "https://www.youtube.com/watch?v=-INDGQpt2PA"
+  },
+  {
+   "label": "yours minimally · 15 Minimalist Winter Outfits for Men",
+   "url": "https://yoursminimally.com/minimalist-winter-outfits-for-men/"
+  }
+ ]
 }
