@@ -44,7 +44,8 @@ def describe(o):
             hint = " (tapered fit)" if "테이퍼드" in t else " (straight fit)" if "스트레이트" in t else " (relaxed wide fit, hem slightly covering the shoes)"
         if c["cat"] == "outer":
             hint = " (worn open)"
-        lines.append(f"- {PART[c['cat']]}: {c['name']}, color {c.get('color', '')}{hint}")
+        detail = f"; details: {c['detail']}" if c.get("detail") else ""
+        lines.append(f"- {PART[c['cat']]}: {c['name']}, color {c.get('color', '')}{hint}{detail}")
     return "\n".join(lines)
 
 
@@ -53,7 +54,8 @@ Draw the SAME character as image 1 (same face, black hair with bangs, gentle clo
 clean thin line art with flat colors and soft cel shading, Korean daily-fashion webtoon illustration) wearing exactly the clothes from image 2:
 {items}
 Rules: full body from head to shoes, walking pose in 3/4 view, plain pure white background, the character centered with a little margin.
-Match each garment's color, material, length and fit to the photos. Outerwear worn open, top untucked.
+Match each garment's color, material, length and fit to the photos, and copy its construction exactly
+(collar type, quilting/seam pattern, pockets, zip, hem) - never replace it with a generic version of that garment. Outerwear worn open, top untucked.
 Only clothes listed above; no extra items. No text, letters, logos, signature or watermark."""
 
 
