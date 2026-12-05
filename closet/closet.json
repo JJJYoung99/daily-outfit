@@ -2532,7 +2532,8 @@
   "warmth": 3,
   "desc": "차콜 후드 다운 파카",
   "brand": "K2",
-  "acloset_cat": "패딩"
+  "acloset_cat": "패딩",
+  "low_priority": true
  },
  {
   "id": "outer-020",
