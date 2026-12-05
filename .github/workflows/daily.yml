@@ -51,7 +51,8 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Build outfit page $(TZ=Asia/Seoul date -d tomorrow +%F)"
           for i in 1 2 3; do
-            git pull --rebase -X theirs origin main && git push origin HEAD:main && break
+            # rebuild after rebase so pages match the newest day.json (a newer push may have changed it)
+            git pull --rebase -X theirs origin main && python scripts/build.py && git add docs && { git diff --cached --quiet || git commit -q --amend --no-edit; } && git push origin HEAD:main && break
             sleep 5
           done
           git diff --quiet HEAD origin/main || exit 1
