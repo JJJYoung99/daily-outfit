@@ -22,7 +22,7 @@ h2 { font-size:15px; margin:0; color:var(--muted); font-weight:500; letter-spaci
 .chip.tpo { background:var(--accent-soft); border-color:transparent; color:var(--accent); font-weight:500; }
 .note { margin:0; color:var(--muted); max-width:65ch; }
 .outfit { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start; }
-.outfit.main { grid-template-columns:minmax(0,3fr) minmax(0,2fr); background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; }
+.outfit.main { grid-template-columns:minmax(0,1fr); background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; }
 .outfit.sub { grid-template-columns:minmax(0,220px) minmax(0,1fr); padding:0 4px; }
 figure { margin:0; }
 .outfit img { width:100%; aspect-ratio:1100/1300; object-fit:contain; border-radius:12px; background:#fff; display:block; }
@@ -70,10 +70,10 @@ section { display:flex; flex-direction:column; gap:10px; }
 .js .outfit[hidden] { display:none; }
 .badge.auto { background:transparent; color:var(--accent); border:1px solid var(--accent); }
 footer { font-size:12px; color:var(--muted); }
-.look { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:10px; align-items:center; }
+.look { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); max-width:100%; gap:10px; align-items:center; }
 .avatar { background:#fff; border:1px solid #eeebe6; border-radius:12px; padding:8px 4px 2px; height:100%; display:flex; align-items:center; }
 .avatar svg { width:100%; height:auto; display:block; }
-.avatar .charimg { width:100%; height:auto; aspect-ratio:auto; max-height:440px; object-fit:contain; display:block; border-radius:8px; }  /* 세로 그림이 콜라주 비율에 눌려 작아지지 않게 */
+.avatar .charimg { width:100%; height:auto; aspect-ratio:auto; max-height:560px; object-fit:contain; display:block; border-radius:8px; }  /* 세로 그림이 콜라주 비율에 눌려 작아지지 않게 */
 @media (max-width:680px) { .outfit, .outfit.main, .outfit.sub { grid-template-columns:minmax(0,1fr); } .look { grid-template-columns:minmax(0,1fr) minmax(0,1fr); } .outfit.main { padding:14px; } .sub figure { max-width:260px; } }
 </style></head><body><div class="wrap">
 <header><span class="eyebrow">ACLOSET 옷장 기반 · 매일 저녁 8시 업데이트</span><h1>11월 15일 (일) 코디</h1></header>
