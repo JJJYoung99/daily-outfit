@@ -18,6 +18,7 @@ ITEMS = ROOT / "closet" / "items"
 CLOSET = {c["id"]: c for c in json.loads((ROOT / "closet" / "closet.json").read_text(encoding="utf-8"))}
 PART = {"top": "상의", "bottom": "하의", "outer": "아우터", "shoes": "신발", "acc": "가방·액세서리"}
 W, H = 800, 2100
+COLLAGE_V = 2  # 콜라주 배치를 바꾸면 올린다(같은 파일 이름이라 브라우저 캐시를 피하려고)
 TOTAL = 6  # 추천 + 대안 + 옷장 자동 조합을 합쳐 "다른 코디" 버튼으로 넘겨볼 개수
 WEEK = "월화수목금토일"
 
@@ -286,7 +287,7 @@ def outfit_block(d, o, idx, prefix):
     char = (f'<img class="charimg" src="{prefix}img/char/{cimg.name}" alt="코디를 입은 캐릭터 일러스트" loading="lazy">' if cimg.exists()
             else avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}'))
     return (f'<article class="outfit main" data-i="{idx}"{hidden}><figure class="look"><div class="avatar">{char}</div>'
-            f'<img src="{prefix}img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
+            f'<img src="{prefix}img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg?v={COLLAGE_V}" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
             f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>'
             f'<ul class="items">{rows}</ul><button type="button" class="save" data-fav="{e(fav)}">이 코디 저장</button></div></article>')
 
@@ -305,7 +306,7 @@ def render(d, history, prefix):
     hist = ""
     if history:
         hist = '<section><h2>지난 코디</h2><div class="strip">' + "".join(
-            f'<a href="{prefix}archive/{h["date"]}.html"><img src="{prefix}img/{h["date"]}-1-{img_key(all_outfits(h)[0])}.jpg" alt="" loading="lazy">'
+            f'<a href="{prefix}archive/{h["date"]}.html"><img src="{prefix}img/{h["date"]}-1-{img_key(all_outfits(h)[0])}.jpg?v={COLLAGE_V}" alt="" loading="lazy">'
             f'<span>{e(fmt_date(h["date"], h["weekday"]))}<br>{e(next((o for o in h["outfits"] if o.get("pick")), h["outfits"][0])["title"])}</span></a>'
             for h in history) + "</div></section>"
     return f"""<!doctype html>
