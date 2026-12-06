@@ -222,7 +222,7 @@ DAY_JS = r"""
   var n=new Date(), p=function(x){ return (x<10?'0':'')+x; };
   var today=n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate());
   var t=new Date(n.getTime()+864e5), tom=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());
-  var root=IS_INDEX?'':'../', latest=DAYS[0], nav=document.getElementById('daynav');
+  var root=IS_INDEX?'':'../', latest=(function(){var f=DAYS.filter(function(d){return d>today;});return f.length?f[f.length-1]:DAYS[0];})(), nav=document.getElementById('daynav');
   function url(d){ return d===latest ? root+'?day=next' : root+'archive/'+d+'.html'; }
   function label(d){ return (+d.slice(5,7))+'월 '+(+d.slice(8,10))+'일'; }
   var has=function(d){ return DAYS.indexOf(d)>=0; };
@@ -514,7 +514,12 @@ def build():
     DAY_LIST[:] = [d["date"] for d in days[:30]]
     for i, d in enumerate(days[:30]):
         (DOCS / "archive" / f"{d['date']}.html").write_text(render(d, [], "../"), encoding="utf-8")
-    (DOCS / "index.html").write_text(render(days[0], days[1:13], ""), encoding="utf-8")
+    # 첫 화면: 오늘(KST) 이후 가장 가까운 날(내일 코디). 더 먼 날짜를 미리 넣어도 첫 화면이 밀리지 않게 한다.
+    import datetime as _dt
+    _today = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).strftime("%Y-%m-%d")
+    _future = [d for d in days if d["date"] > _today]
+    _front = _future[-1] if _future else days[0]
+    (DOCS / "index.html").write_text(render(_front, [d for d in days if d is not _front][:12], ""), encoding="utf-8")
     build_style()
     build_favorites()
     (DOCS / ".nojekyll").write_text("")
