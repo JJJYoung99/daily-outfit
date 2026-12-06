@@ -2263,13 +2263,13 @@
  {
   "id": "bottom-056",
   "cat": "bottom",
-  "name": "쿠어 차콜 와이드 긴바지",
+  "name": "쿠어 차콜 밴딩 긴바지",
   "sub": "pants",
   "color": "charcoal",
   "formal": 1,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "차콜 밴딩 와이드 팬츠 (얇은 여름용)",
+  "desc": "차콜 밴딩 팬츠 — 와이드 아님, 얇은 여름용(사용자 확인 12/7)",
   "brand": "쿠어",
   "acloset_cat": "긴바지",
   "season": "summer"
