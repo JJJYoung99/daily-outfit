@@ -49,13 +49,19 @@ def describe(o):
     return "\n".join(lines)
 
 
-PROMPT = """Image 1 is my character reference. Image 2 is a collage of the clothes I will wear.
-Draw the SAME character as image 1 (same face, black hair with bangs, gentle closed-mouth smile, broad shoulders and solid build, same art style:
-clean thin line art with flat colors and soft cel shading, Korean daily-fashion webtoon illustration) wearing exactly the clothes from image 2:
+PROMPT = """Image 1 is my character reference: use it ONLY for identity (face shape, black hair, broad shoulders and solid build).
+Image 2 is a collage of the clothes I will wear.
+Art style (2026-12-06, user asked to follow the Korean fashion-reel illustration look): semi-realistic Korean fashion illustration,
+tall elongated model proportions (about 8.5 heads), long legs, broad shoulders, cool calm expression with a slight closed-mouth smile,
+black slightly wavy textured hair with a soft fringe falling over the forehead, sharp jawline, refined painterly shading on fabric
+(visible folds, drape and material texture: leather sheen, knit texture, denim fade), soft gray floor shadow, no thick outlines.
+Draw this character wearing exactly the clothes from image 2:
 {items}
-Rules: full body from head to shoes, walking pose in 3/4 view, plain pure white background, the character centered with a little margin.
+Rules: full body from head to shoes, relaxed standing or walking fashion pose (hands in pockets or holding a bag is fine),
+plain pure white background, the character centered with a little margin.
 Match each garment's color, material, length and fit to the photos, and copy its construction exactly
-(collar type, quilting/seam pattern, pockets, zip, hem) - never replace it with a generic version of that garment. Outerwear worn open, top untucked.
+(collar type, quilting/seam pattern, pockets, zip, hem) - never replace it with a generic version of that garment.
+Show the fit: boxy relaxed tops, wide trousers whose hems pile slightly on the shoes. Outerwear worn open, top untucked.
 Only clothes listed above; no extra items. No text, letters, logos, signature or watermark."""
 
 
