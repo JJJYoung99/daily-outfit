@@ -90,7 +90,7 @@ footer { font-size:12px; color:var(--muted); }
   var n=new Date(), p=function(x){ return (x<10?'0':'')+x; };
   var today=n.getFullYear()+'-'+p(n.getMonth()+1)+'-'+p(n.getDate());
   var t=new Date(n.getTime()+864e5), tom=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());
-  var root=IS_INDEX?'':'../', latest=DAYS[0], nav=document.getElementById('daynav');
+  var root=IS_INDEX?'':'../', latest=(function(){var f=DAYS.filter(function(d){return d>today;});return f.length?f[f.length-1]:DAYS[0];})(), nav=document.getElementById('daynav');
   function url(d){ return d===latest ? root+'?day=next' : root+'archive/'+d+'.html'; }
   function label(d){ return (+d.slice(5,7))+'월 '+(+d.slice(8,10))+'일'; }
   var has=function(d){ return DAYS.indexOf(d)>=0; };
