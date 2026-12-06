@@ -38,7 +38,9 @@ def compose(item_ids, out_path):
     for i in item_ids:
         by[CLOSET[i]["cat"]].append(Image.open(ITEMS / f"{i}.jpg").convert("RGB"))
     c = Image.new("RGB", (W, H), "white")
-    tops, outer = by["top"][:2], by["outer"][:1]
+    # 아우터가 2개(가디건·니트 집업 + 블레이저·코트)면 마지막 아우터를 큰 칸에, 앞의 것은 상의 칸에 넣는다
+    outer = by["outer"][-1:]
+    tops = (by["top"] + by["outer"][:-1])[-2:] if len(by["outer"]) > 1 else by["top"][:2]
     if outer:
         top_boxes = [(40, 40, 520, 600)] if len(tops) == 1 else [(20, 40, 300, 560), (290, 80, 560, 600)]
         paste_fit(c, outer[0], (560, 30, 1080, 780))
