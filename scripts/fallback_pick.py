@@ -70,6 +70,9 @@ def pick(w, weekday, seed, formal=None, avoid=()):
         subs = {i["sub"] for i in combo}
         if "knit" in subs and subs & {"cardigan", "knitzip"}:  # 니트 이너 + 니트 가디건/집업 조합은 쓰지 않는다
             continue
+        # 핏이 붙는 아우터(no_layer_inside) 안에는 얇은 티만: 니트·후드·맨투맨·셔츠를 넣지 않는다
+        if outers and combo[1].get("no_layer_inside") and combo[0]["cat"] == "top" and combo[0]["sub"] in ("knit", "hoodie", "sweat", "shirt"):
+            continue
         tiers = {tier(i) for i in combo}
         if (len(accents(combo)) <= 1 and max(i["formal"] for i in combo) - min(i["formal"] for i in combo) <= 1
                 and tiers & {"premium", "designer"} and tiers != {"basic"}):
