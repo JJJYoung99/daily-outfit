@@ -268,7 +268,8 @@
   "warmth": 3,
   "desc": "블랙 케이블 니트",
   "brand": "TONYWACK",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "no_layer_inside": true
  },
  {
   "id": "top-021",
@@ -294,7 +295,8 @@
   "warmth": 2,
   "desc": "올리브 니트 가디건",
   "brand": "TONYWACK",
-  "acloset_cat": "가디건"
+  "acloset_cat": "가디건",
+  "no_layer_inside": true
  },
  {
   "id": "top-023",
@@ -760,7 +762,8 @@
   "warmth": 1,
   "desc": "라이트블루 셔츠",
   "brand": "노이어",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "no_layer_inside": true
  },
  {
   "id": "top-058",
@@ -773,7 +776,8 @@
   "warmth": 1,
   "desc": "블루 셔츠",
   "brand": "노이어",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "no_layer_inside": true
  },
  {
   "id": "top-059",
@@ -878,7 +882,8 @@
   "warmth": 1,
   "desc": "그레이 포켓 셔츠",
   "brand": "노이어",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "no_layer_inside": true
  },
  {
   "id": "top-067",
@@ -1463,7 +1468,8 @@
   "warmth": 1,
   "desc": "차콜 셔츠 (2)",
   "brand": "노이어",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "no_layer_inside": true
  },
  {
   "id": "top-112",
@@ -1476,7 +1482,8 @@
   "warmth": 1,
   "desc": "차콜블루 셔츠",
   "brand": "노이어",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "no_layer_inside": true
  },
  {
   "id": "top-113",
@@ -2666,7 +2673,8 @@
   "warmth": 3,
   "desc": "브라운 무스탕 재킷",
   "brand": "NOIR LARMES",
-  "acloset_cat": "무스탕"
+  "acloset_cat": "무스탕",
+  "no_layer_inside": true
  },
  {
   "id": "outer-030",
@@ -2680,7 +2688,8 @@
   "desc": "블랙 스웨이드 라이더 재킷",
   "brand": "TONYWACK",
   "acloset_cat": "재킷",
-  "exclude": "on_hold"
+  "exclude": "on_hold",
+  "no_layer_inside": true
  },
  {
   "id": "outer-031",
@@ -2694,7 +2703,8 @@
   "desc": "블랙 스웨이드 트러커 재킷",
   "brand": "NOIR LARMES",
   "acloset_cat": "재킷",
-  "exclude": "on_hold"
+  "exclude": "on_hold",
+  "no_layer_inside": true
  },
  {
   "id": "outer-032",
@@ -2708,7 +2718,8 @@
   "desc": "블랙 스웨이드 집업 블루종",
   "brand": "TONYWACK",
   "acloset_cat": "재킷",
-  "exclude": "on_hold"
+  "exclude": "on_hold",
+  "no_layer_inside": true
  },
  {
   "id": "outer-033",
@@ -2722,7 +2733,8 @@
   "desc": "브라운 글렌체크 블레이저",
   "brand": "TONYWACK",
   "acloset_cat": "블레이저",
-  "no_work": true
+  "no_work": true,
+  "no_layer_inside": true
  },
  {
   "id": "outer-034",
@@ -2736,7 +2748,8 @@
   "desc": "그레이 글렌체크 블레이저",
   "brand": "TONYWACK",
   "acloset_cat": "블레이저",
-  "no_work": true
+  "no_work": true,
+  "no_layer_inside": true
  },
  {
   "id": "outer-035",
@@ -2790,7 +2803,8 @@
   "warmth": 2,
   "desc": "블랙 레더 블루종",
   "brand": "NOIR LARMES",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "no_layer_inside": true
  },
  {
   "id": "outer-039",
@@ -3026,7 +3040,8 @@
   "warmth": 2,
   "desc": "그레이 라운드 가디건",
   "brand": "TONYWACK",
-  "acloset_cat": "가디건"
+  "acloset_cat": "가디건",
+  "no_layer_inside": true
  },
  {
   "id": "outer-057",
@@ -3066,7 +3081,8 @@
   "warmth": 2,
   "desc": "네이비 노르딕 니트 집업",
   "brand": "TONYWACK",
-  "acloset_cat": "니트 집업"
+  "acloset_cat": "니트 집업",
+  "no_layer_inside": true
  },
  {
   "id": "outer-060",
