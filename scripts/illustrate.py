@@ -152,9 +152,12 @@ def main():
         d = json.loads(f.read_text(encoding="utf-8"))
         if (only and d["date"] not in only) or (not only and d["date"] < today):
             continue
-        for idx, o in enumerate(d.get("outfits", [])[:MAX_PER_DAY]):
+        # build.py와 같은 순서(추천 먼저)로 세고, 같은 구성 키의 코디 사진만 참고한다.
+        # (예전에는 날짜-번호.jpg를 써서, 사진이 아직 옛 코디일 때 엉뚱한 옷을 그린 적이 있다)
+        outs = sorted(d.get("outfits", []), key=lambda o: not o.get("pick"))
+        for idx, o in enumerate(outs[:MAX_PER_DAY]):
             dst = char_path(d["date"], idx, o)
-            collage = DOCS / "img" / f"{d['date']}-{idx + 1}.jpg"
+            collage = DOCS / "img" / f"{d['date']}-{idx + 1}-{img_key(o)}.jpg"
             if dst.exists() or not collage.exists():
                 continue
             print(f"illustrate {dst.name}")
