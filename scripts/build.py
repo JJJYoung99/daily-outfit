@@ -17,7 +17,7 @@ DAYS, DOCS = ROOT / "days", ROOT / "docs"
 ITEMS = ROOT / "closet" / "items"
 CLOSET = {c["id"]: c for c in json.loads((ROOT / "closet" / "closet.json").read_text(encoding="utf-8"))}
 PART = {"top": "상의", "bottom": "하의", "outer": "아우터", "shoes": "신발", "acc": "가방·액세서리"}
-W, H = 1100, 1300
+W, H = 800, 2100
 TOTAL = 6  # 추천 + 대안 + 옷장 자동 조합을 합쳐 "다른 코디" 버튼으로 넘겨볼 개수
 WEEK = "월화수목금토일"
 
@@ -34,30 +34,52 @@ def paste_fit(canvas, img, box):
 
 
 def compose(item_ids, out_path):
+    """옷을 세로로 한 줄씩 쌓는다: 아우터·상의·하의는 크게, 신발·가방은 맨 아래 한 줄에 작게."""
     by = {"top": [], "bottom": [], "outer": [], "shoes": [], "acc": []}
     for i in item_ids:
         by[CLOSET[i]["cat"]].append(Image.open(ITEMS / f"{i}.jpg").convert("RGB"))
     c = Image.new("RGB", (W, H), "white")
-    # 아우터가 2개(가디건·니트 집업 + 블레이저·코트)면 마지막 아우터를 큰 칸에, 앞의 것은 상의 칸에 넣는다
+    # 아우터가 2개(가디건·니트 집업 + 블레이저·코트)면 마지막 아우터를 아우터 칸에, 앞의 것은 상의 칸에 넣는다
     outer = by["outer"][-1:]
     tops = (by["top"] + by["outer"][:-1])[-2:] if len(by["outer"]) > 1 else by["top"][:2]
+    small = by["shoes"][:1] + by["acc"][:2]
+    rows = []  # (가중치, 그리는 함수)
     if outer:
-        top_boxes = [(40, 40, 520, 600)] if len(tops) == 1 else [(20, 40, 300, 560), (290, 80, 560, 600)]
-        paste_fit(c, outer[0], (560, 30, 1080, 780))
-        acc_boxes = [(600, 790, 820, 950), (840, 790, 1060, 950)]
-        shoe_box = (620, 960, 1060, 1260)
-    else:
-        top_boxes = [(300, 30, 800, 600)] if len(tops) == 1 else [(60, 40, 520, 600), (560, 40, 1040, 600)]
-        acc_boxes = [(600, 640, 820, 860), (840, 640, 1060, 860)]
-        shoe_box = (600, 900, 1060, 1260)
-    for img, box in zip(tops, top_boxes):
-        paste_fit(c, img, box)
+        rows.append((3.0, "outer"))
+    if tops:
+        rows.append((2.6, "top"))
     if by["bottom"]:
-        paste_fit(c, by["bottom"][0], (60, 620, 520, 1270))
-    if by["shoes"]:
-        paste_fit(c, by["shoes"][0], shoe_box)
-    for img, box in zip(by["acc"][:2], acc_boxes):
-        paste_fit(c, img, box)
+        rows.append((3.2, "bottom"))
+    if small:
+        rows.append((1.2, "small"))
+    pad = 20
+    avail = H - pad * (len(rows) + 1)
+    y = pad
+    tot = sum(w for w, _ in rows) or 1
+    for w, kind in rows:
+        h = int(avail * w / tot)
+        if kind == "outer":
+            paste_fit(c, outer[0], (pad, y, W - pad, y + h))
+        elif kind == "top":
+            if len(tops) == 1:
+                paste_fit(c, tops[0], (pad, y, W - pad, y + h))
+            else:
+                paste_fit(c, tops[0], (pad, y, W // 2, y + h))
+                paste_fit(c, tops[1], (W // 2, y, W - pad, y + h))
+        elif kind == "bottom":
+            paste_fit(c, by["bottom"][0], (pad, y, W - pad, y + h))
+        else:
+            # 신발은 넓게, 가방·액세서리는 정사각형 칸
+            n = len(small)
+            widths = [0.46] + [0.27] * (n - 1) if by["shoes"] else [1 / n] * n
+            if by["shoes"] and n == 1:
+                widths = [1.0]
+            x = pad
+            for img, fr in zip(small, widths):
+                bw = int((W - pad * 2) * fr)
+                paste_fit(c, img, (x, y, x + bw - 10, y + h))
+                x += bw
+        y += h + pad
     out_path.parent.mkdir(parents=True, exist_ok=True)
     c.save(out_path, quality=85, optimize=True)
 
@@ -130,7 +152,7 @@ h2 { font-size:15px; margin:0; color:var(--muted); font-weight:500; letter-spaci
 .outfit.main { grid-template-columns:minmax(0,1fr); background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; }
 .outfit.sub { grid-template-columns:minmax(0,220px) minmax(0,1fr); padding:0 4px; }
 figure { margin:0; }
-.outfit img { width:100%; aspect-ratio:1100/1300; object-fit:contain; border-radius:12px; background:#fff; display:block; }
+.outfit img { width:100%; aspect-ratio:800/2100; object-fit:contain; border-radius:12px; background:#fff; display:block; }
 .desc { display:flex; flex-direction:column; gap:12px; min-width:0; }
 .otitle { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
 h3 { margin:0; font-size:20px; line-height:1.3; }
@@ -157,7 +179,7 @@ section { display:flex; flex-direction:column; gap:10px; }
 .refs a:hover, .refs a:focus-visible { border-color:var(--accent); color:var(--accent); }
 .strip { display:grid; grid-template-columns:repeat(auto-fill,minmax(120px,1fr)); gap:12px; }
 .strip a { text-decoration:none; }
-.strip img { width:100%; aspect-ratio:1100/1300; object-fit:contain; border-radius:10px; background:#fff; display:block; }
+.strip img { width:100%; aspect-ratio:800/2100; object-fit:contain; border-radius:10px; background:#fff; display:block; }
 .strip span { display:block; font-size:12px; color:var(--muted); margin-top:6px; line-height:1.4; }
 .navlink { display:inline-flex; align-items:center; gap:6px; padding:10px 16px; border-radius:999px; background:var(--surface); border:1px solid var(--line); text-decoration:none; font-weight:500; width:fit-content; }
 .navlink:hover, .navlink:focus-visible { border-color:var(--accent); color:var(--accent); }
@@ -175,8 +197,8 @@ section { display:flex; flex-direction:column; gap:10px; }
 .js .outfit[hidden] { display:none; }
 .badge.auto { background:transparent; color:var(--accent); border:1px solid var(--accent); }
 footer { font-size:12px; color:var(--muted); }
-.look { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); max-width:100%; gap:10px; align-items:center; }
-.avatar { background:#fff; border:1px solid #eeebe6; border-radius:12px; padding:8px 4px 2px; height:100%; display:flex; align-items:center; }
+.look { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,5fr); gap:10px; align-items:start; }
+.avatar { position:sticky; top:12px; background:#fff; border:1px solid #eeebe6; border-radius:12px; padding:8px 4px 2px; display:flex; align-items:center; }
 .avatar svg { width:100%; height:auto; display:block; }
 .avatar .charimg { width:100%; height:auto; aspect-ratio:auto; max-height:560px; object-fit:contain; display:block; border-radius:8px; }  /* 세로 그림이 콜라주 비율에 눌려 작아지지 않게 */
 @media (max-width:680px) { .outfit, .outfit.main, .outfit.sub { grid-template-columns:minmax(0,1fr); } .look { grid-template-columns:minmax(0,1fr) minmax(0,1fr); } .outfit.main { padding:14px; } .sub figure { max-width:260px; } }
@@ -500,7 +522,7 @@ def build():
             # 파일 이름에 구성 키를 넣는다: 휴대폰에 남은 옛 페이지가 새 사진을 불러와 제목·그림과 어긋나는 일을 막는다
             key = img_key(o)
             p = DOCS / "img" / f"{d['date']}-{i + 1}-{key}.jpg"
-            if not p.exists():
+            if True:  # 레이아웃을 바꿔도 예전 날짜까지 새 배치로 다시 그린다(키 = 파일 이름은 그대로)
                 compose([it["id"] for it in o["items"]], p)
             manifest[f"{d['date']}-{i + 1}.jpg"] = key
     mf.write_text(json.dumps(manifest, indent=0, sort_keys=True), encoding="utf-8")
