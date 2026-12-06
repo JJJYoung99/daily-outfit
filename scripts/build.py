@@ -80,7 +80,8 @@ def all_outfits(d):
     formal = round(sum(i["formal"] for i in pick_items) / len(pick_items))
     seen = {frozenset(it["id"] for it in o["items"]) for o in outs}
     avoid = {it["id"] for o in outs for it in o["items"] if CLOSET[it["id"]]["cat"] in ("top", "outer")}
-    wd = WEEK.index(d["weekday"]) if d.get("weekday") in WEEK else 0
+    # 근무/휴일은 요일이 아니라 tpo로 판단한다(주말 근무가 흔함): 근무면 0(평일 취급), 아니면 6
+    wd = 0 if d.get("tpo", {}).get("label", "").startswith("근무") else 6
     seed = int(d["date"].replace("-", ""))
     tries = 0
     while len(outs) < TOTAL and tries < 30:
@@ -255,7 +256,7 @@ def outfit_block(d, o, idx, prefix):
              '<span class="badge auto">옷장 자동 조합</span>' if o.get("auto") else '<span class="badge alt">대안</span>')
     hidden = " hidden" if idx else ""
     fav = json.dumps({"id": f'{d["date"]}-{idx + 1}', "when": fmt_date(d["date"], d["weekday"]), "title": o["title"], "why": o["why"],
-                      "img": f'img/{d["date"]}-{idx + 1}.jpg?v={img_key(o)}',
+                      "img": f'img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg',
                       "items": [{"id": it["id"], "name": CLOSET[it["id"]]["name"],
                                  "part": CLOSET[it["id"]].get("acloset_cat") or PART[CLOSET[it["id"]]["cat"]]} for it in o["items"]]},
                      ensure_ascii=False)
@@ -263,7 +264,7 @@ def outfit_block(d, o, idx, prefix):
     char = (f'<img class="charimg" src="{prefix}img/char/{cimg.name}" alt="코디를 입은 캐릭터 일러스트" loading="lazy">' if cimg.exists()
             else avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}'))
     return (f'<article class="outfit main" data-i="{idx}"{hidden}><figure class="look"><div class="avatar">{char}</div>'
-            f'<img src="{prefix}img/{d["date"]}-{idx + 1}.jpg?v={img_key(o)}" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
+            f'<img src="{prefix}img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
             f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>'
             f'<ul class="items">{rows}</ul><button type="button" class="save" data-fav="{e(fav)}">이 코디 저장</button></div></article>')
 
@@ -282,7 +283,7 @@ def render(d, history, prefix):
     hist = ""
     if history:
         hist = '<section><h2>지난 코디</h2><div class="strip">' + "".join(
-            f'<a href="{prefix}archive/{h["date"]}.html"><img src="{prefix}img/{h["date"]}-1.jpg" alt="" loading="lazy">'
+            f'<a href="{prefix}archive/{h["date"]}.html"><img src="{prefix}img/{h["date"]}-1-{img_key(all_outfits(h)[0])}.jpg" alt="" loading="lazy">'
             f'<span>{e(fmt_date(h["date"], h["weekday"]))}<br>{e(next((o for o in h["outfits"] if o.get("pick")), h["outfits"][0])["title"])}</span></a>'
             for h in history) + "</div></section>"
     return f"""<!doctype html>
@@ -496,11 +497,12 @@ def build():
     manifest = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else {}
     for d in days[:30]:
         for i, o in enumerate(all_outfits(d)):
-            p = DOCS / "img" / f"{d['date']}-{i + 1}.jpg"
+            # 파일 이름에 구성 키를 넣는다: 휴대폰에 남은 옛 페이지가 새 사진을 불러와 제목·그림과 어긋나는 일을 막는다
             key = img_key(o)
-            if not p.exists() or manifest.get(p.name) != key:  # 구성이 바뀐 코디만 다시 그린다
+            p = DOCS / "img" / f"{d['date']}-{i + 1}-{key}.jpg"
+            if not p.exists():
                 compose([it["id"] for it in o["items"]], p)
-            manifest[p.name] = key
+            manifest[f"{d['date']}-{i + 1}.jpg"] = key
     mf.write_text(json.dumps(manifest, indent=0, sort_keys=True), encoding="utf-8")
     (DOCS / "items").mkdir(parents=True, exist_ok=True)
     for d in days[:30]:

@@ -2639,7 +2639,8 @@
   "warmth": 2,
   "desc": "블랙 핀스트라이프 오버핏 블레이저",
   "brand": "SYSTEM HOMME",
-  "acloset_cat": "블레이저"
+  "acloset_cat": "블레이저",
+  "no_work": true
  },
  {
   "id": "outer-028",
@@ -2720,7 +2721,8 @@
   "warmth": 2,
   "desc": "브라운 글렌체크 블레이저",
   "brand": "TONYWACK",
-  "acloset_cat": "블레이저"
+  "acloset_cat": "블레이저",
+  "no_work": true
  },
  {
   "id": "outer-034",
@@ -2733,7 +2735,8 @@
   "warmth": 2,
   "desc": "그레이 글렌체크 블레이저",
   "brand": "TONYWACK",
-  "acloset_cat": "블레이저"
+  "acloset_cat": "블레이저",
+  "no_work": true
  },
  {
   "id": "outer-035",
@@ -2746,7 +2749,8 @@
   "warmth": 2,
   "desc": "블랙 싱글 블레이저",
   "brand": "IN SILENCE",
-  "acloset_cat": "블레이저"
+  "acloset_cat": "블레이저",
+  "no_work": true
  },
  {
   "id": "outer-036",
@@ -2759,7 +2763,8 @@
   "warmth": 2,
   "desc": "토프 블레이저. 어깨선이 많이 떨어지는 드롭숄더, 찰랑하게 떨어지는 드레이프 핏",
   "brand": "BEAMS JAPAN",
-  "acloset_cat": "블레이저"
+  "acloset_cat": "블레이저",
+  "no_work": true
  },
  {
   "id": "outer-037",
@@ -3167,7 +3172,8 @@
   "desc": "블랙 스웨이드 데저트 슈즈",
   "brand": "클락스 오리지널스",
   "acloset_cat": "구두",
-  "work_low": true
+  "work_low": true,
+  "no_work": true
  },
  {
   "id": "shoes-005",
@@ -3179,7 +3185,8 @@
   "rain_ok": true,
   "desc": "블랙 레더 페니 로퍼",
   "brand": "로스트가든",
-  "acloset_cat": "로퍼"
+  "acloset_cat": "로퍼",
+  "no_work": true
  },
  {
   "id": "shoes-006",
@@ -3318,7 +3325,8 @@
   "brand": "STCO",
   "acloset_cat": "구두",
   "work_low": true,
-  "exclude": "on_hold"
+  "exclude": "on_hold",
+  "no_work": true
  },
  {
   "id": "shoes-017",
@@ -3331,7 +3339,8 @@
   "desc": "블랙 캡토 옥스퍼드 (Loake)",
   "brand": "Loake",
   "acloset_cat": "구두",
-  "work_low": true
+  "work_low": true,
+  "no_work": true
  },
  {
   "id": "shoes-018",
@@ -3343,7 +3352,8 @@
   "rain_ok": true,
   "desc": "블랙 페니 로퍼 (Haruta)",
   "brand": "HARUTA",
-  "acloset_cat": "로퍼"
+  "acloset_cat": "로퍼",
+  "no_work": true
  },
  {
   "id": "shoes-019",
@@ -3394,7 +3404,8 @@
   "desc": "블랙 레더 더비",
   "brand": "DR. MARTENS",
   "acloset_cat": "구두",
-  "work_low": true
+  "work_low": true,
+  "no_work": true
  },
  {
   "id": "shoes-023",
@@ -3418,7 +3429,8 @@
   "rain_ok": true,
   "desc": "블랙 첼시 부츠",
   "brand": "ROMANTIC MOVE",
-  "acloset_cat": "부츠"
+  "acloset_cat": "부츠",
+  "no_work": true
  },
  {
   "id": "shoes-025",
