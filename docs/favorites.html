@@ -78,6 +78,26 @@ footer { font-size:12px; color:var(--muted); }
 .avatar { background:#fff; border-radius:12px; overflow:hidden; display:flex; align-items:center; }
 .avatar svg { width:100%; height:auto; display:block; }
 .avatar .charimg { width:100%; height:auto; aspect-ratio:375/1000; object-fit:contain; display:block; border-radius:0; }
+/* 룩북 보드: 왼쪽 캐릭터 크게, 오른쪽 세로 칸에 옷(종류 · 누끼 · 설명) */
+.board { margin:0; container-type:inline-size; display:grid; grid-template-columns:minmax(0,57fr) minmax(0,43fr); grid-template-rows:auto 1fr;
+  background:#ecebe8; color:#2b2926; border-radius:12px; overflow:hidden; padding:4cqw 3cqw 3cqw 4cqw; column-gap:1cqw; }
+.board .bhead { grid-column:1/-1; display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:-6cqw; position:relative; z-index:1; }
+.board .lk { display:flex; flex-direction:column; gap:1.2cqw; }
+.board .lkn { font-family:"Helvetica Neue",Arial,sans-serif; font-weight:300; font-size:7cqw; letter-spacing:.04em; line-height:1; }
+.board .dash { width:5cqw; height:1px; background:#2b2926; }
+.board .kw { font-family:"Helvetica Neue",Arial,sans-serif; font-size:max(8px,1.7cqw); letter-spacing:.22em; line-height:2; }
+.board .sws { display:flex; gap:1.6cqw; }
+.board .swatch { display:flex; flex-direction:column; align-items:center; background:#fff; padding:.8cqw .8cqw .5cqw; box-shadow:0 1px 4px rgba(0,0,0,.12); }
+.board .swatch i { display:block; width:9cqw; height:8cqw; }
+.board .swatch em { font-style:normal; font-weight:700; font-size:max(8px,1.7cqw); padding-top:.4cqw; }
+.board .bchar { align-self:end; padding-top:5cqw; }
+.outfit .board .bchar img, .board .bchar svg { width:100%; height:auto; aspect-ratio:375/1000; object-fit:contain; display:block; background:transparent; border-radius:0; mix-blend-mode:multiply; }
+.board .bitems { list-style:none; margin:0; padding:14cqw 0 0; display:flex; flex-direction:column; justify-content:space-around; gap:2cqw; }
+.board .bitems li { display:flex; flex-direction:column; align-items:center; text-align:center; gap:.8cqw; }
+.board .bl { font-family:"Courier New",ui-monospace,monospace; font-weight:700; font-size:max(10px,2.6cqw); }
+.outfit .board .bitems img { width:auto; max-width:30cqw; aspect-ratio:auto; object-fit:contain; background:transparent; border-radius:0; filter:drop-shadow(0 .6cqw .8cqw rgba(40,30,20,.18)); }
+.board .bc { font-size:max(10px,1.9cqw); line-height:1.5; font-weight:500; max-width:38cqw; }
+.board .bc small { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:max(9px,1.7cqw); font-weight:400; color:#5f5a54; }
 @media (max-width:680px) { .outfit, .outfit.main, .outfit.sub { grid-template-columns:minmax(0,1fr); } .outfit.main { padding:10px; } .sub figure { max-width:260px; } }
 </style></head><body><div class="wrap">
 <header><span class="eyebrow">마음에 들어서 저장한 코디</span><h1>저장한 코디</h1></header>
