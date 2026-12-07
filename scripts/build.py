@@ -530,6 +530,11 @@ SHOP_CSS = """
 .wishlooks .flat img { width:100%; aspect-ratio:800/1300; display:block; }
 .wishlooks ul.items li { grid-template-columns:40px 1fr; }
 .wishlooks .thumb { width:40px; height:40px; }
+.refh { margin:20px 0 8px; font-size:1rem; }
+.igrefs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; align-items:start; }
+.igrefs figure { margin:0; } .igrefs figcaption { font-size:.85rem; color:var(--muted); margin-top:4px; }
+.igrefs .instagram-media { min-width:0 !important; width:100% !important; margin:0 !important; }
+@media (max-width:680px) { .igrefs { grid-template-columns:minmax(0,1fr); } }
 .newtag { display:inline-block; font-size:.7rem; padding:1px 6px; border-radius:999px; background:var(--accent-soft); color:var(--accent); margin-right:4px; }
 @media (max-width:680px) { .wish { grid-template-columns:minmax(0,120px) minmax(0,1fr); gap:12px; } .wishlooks { grid-template-columns:minmax(0,1fr); } }
 """
@@ -572,7 +577,12 @@ def build_shop():
                      f'<div><span class="eyebrow">{e(w["brand"])} · {e(w["shop"])}</span><h2>{e(w["name"])}</h2>'
                      f'<p class="price">{e(w["price"])}</p><p>{e(w["why"])}</p>'
                      f'<a class="buy" href="{e(w["url"])}" target="_blank" rel="noopener">상품 페이지 열기 →</a></div></div>'
-                     f'<div class="wishlooks">{looks}</div></section>')
+                     + (f'<h3 class="refh">참고 계정에서 이렇게 입었어요</h3><div class="igrefs">' + "".join(
+                         f'<figure><blockquote class="instagram-media" data-instgrm-permalink="{e(r["url"])}" data-instgrm-version="14">'
+                         f'<a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["label"])}</a></blockquote>'
+                         f'<figcaption>{e(r["label"])}</figcaption></figure>' for r in w.get("refs", [])) + "</div>" if w.get("refs") else "")
+                     + '<h3 class="refh">내 옷장 옷과 섞으면</h3>'
+                     + f'<div class="wishlooks">{looks}</div></section>')
     page = f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>살 만한 옷</title>
@@ -582,7 +592,8 @@ def build_shop():
 <header><span class="eyebrow">참고 계정·레퍼런스에 자주 나오는데 옷장에 없는 것</span><h1>살 만한 옷 · 그 옷으로 만든 코디</h1>
 <p class="note">각 옷마다 지금 옷장 옷과 섞은 코디 두 벌을 같이 보여줘요. 가격은 각 사이트 표시 기준이고 사이즈·재고는 사이트에서 확인하세요.</p></header>
 {sections}
-<footer>상품 사진은 각 브랜드 공식몰 사진이에요.</footer></div></body></html>"""
+<footer>상품 사진은 각 브랜드 공식몰·판매처 사진이고, 참고 룩은 인스타그램 공식 임베드로 원 게시물을 보여줘요.</footer></div>
+<script async src="https://www.instagram.com/embed.js"></script></body></html>"""
     (DOCS / "shop.html").write_text(page, encoding="utf-8")
 
 

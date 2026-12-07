@@ -34,6 +34,12 @@
      "acc-003"
     ]
    }
+  ],
+  "refs": [
+   {
+    "url": "https://www.instagram.com/p/DeL1dKYTRXa/",
+    "label": "@whtwilludo_o · 캐주얼한 하객룩 5가지 — 세 번째 룩(네이비 카라 니트 + 브라운 투턱 + 블랙 로퍼)"
+   }
   ]
  },
  {
@@ -69,6 +75,16 @@
      "shoes-022",
      "acc-001"
     ]
+   }
+  ],
+  "refs": [
+   {
+    "url": "https://www.instagram.com/p/DSmhSh_klzs/",
+    "label": "@whtwilludo_o · LOOK 모음 — 브라운 크루넥 니트 + 베이지 커브드"
+   },
+   {
+    "url": "https://www.instagram.com/p/DeL1dKYTRXa/",
+    "label": "@whtwilludo_o · 하객룩 5가지 — 네 번째 룩(브라운 니트 + 블랙 투턱 와이드)"
    }
   ]
  },
@@ -110,41 +126,53 @@
      "acc-003"
     ]
    }
+  ],
+  "refs": [
+   {
+    "url": "https://www.instagram.com/p/Df1-nzstKa4/",
+    "label": "@shop_mildmarket · 영하 코디 — 블랙 맥코트 + 머플러 룩"
+   }
   ]
  },
  {
   "id": "wish-4",
-  "cat": "outer",
-  "sub": "cardigan",
-  "color": "charcoal",
-  "name": "쿠어 케이블 크롭 집업 가디건 차콜그레이",
-  "brand": "COOR",
-  "acloset_cat": "케이블 가디건",
-  "price": "198,000원 (정가 220,000원)",
-  "shop": "쿠어",
-  "url": "https://coor.kr/product/detail.html?product_no=3440",
-  "why": "참고 계정 하객룩 L2·L5(그레이 케이블 니트 + 셔츠 깃)를 만들 옷이에요. 지금 그레이 니트는 전부 민짜라 '소재 결' 포인트가 안 나요. 짧은 기장이라 와이드 바지와 비율이 좋아요. 다만 혼용률에 울이 적게 표기돼 있어 피부에 맞는지 매장에서 만져 보고 사세요.",
+  "cat": "top",
+  "sub": "knit",
+  "color": "gray",
+  "name": "폴로 랄프 로렌 케이블 니트 울 코튼 하프집 스웨터 그레이",
+  "brand": "POLO RALPH LAUREN",
+  "acloset_cat": "케이블 하프집 니트",
+  "price": "249,000원~ (무신사, 옵션·할인에 따라 다름)",
+  "shop": "무신사",
+  "url": "https://www.musinsa.com/products/3039161",
+  "why": "참고 계정 하객룩 다섯 번째 룩(그레이 케이블 하프집 + 하늘색 셔츠 깃 + 생지 데님 + 로퍼) 그대로예요. 크롭이 아닌 기본 기장에 오래 입는 클래식 디자인이라 유행을 덜 타고, 울·코튼 혼방이라 순모보다 덜 따가워요. 가슴에 작은 포니 자수가 있어요. 지금 그레이 니트는 전부 민짜라 '소재 결' 포인트를 만들 옷이 없어요.",
+  "refs": [
+   {
+    "url": "https://www.instagram.com/p/DeL1dKYTRXa/",
+    "label": "@whtwilludo_o · 하객룩 5가지 — 다섯 번째 룩(그레이 케이블 하프집 + 하늘색 셔츠)"
+   }
+  ],
   "looks": [
    {
-    "title": "LOOK 2 재현 — 케이블 가디건 + 흰 셔츠 + 블랙 와이드 + 로퍼",
-    "why": "케이블 가디건 앞을 열고 안에 흰 셔츠, 블랙 와이드와 로퍼. 추우면 위에 블랙 발마칸을 걸쳐요.",
+    "title": "LOOK 5 재현 — 케이블 하프집 + 하늘색 셔츠 + 생지 데님 + 로퍼",
+    "why": "하프집 목 위로 하늘색 셔츠 깃만 살짝 빼요. 생지 차콜 커브드 데님과 블랙 로퍼로 단정하면서 캐주얼하게.",
     "items": [
      "wish-4",
-     "top-010",
-     "bottom-027",
+     "top-003",
+     "bottom-022",
      "shoes-005",
      "acc-003"
     ]
    },
    {
-    "title": "LOOK 5 재현 — 케이블 가디건 + 하늘색 셔츠 + 생지 데님",
-    "why": "하늘색 셔츠 깃을 빼고, 생지 차콜 커브드 데님과 블랙 더비로 캐주얼하게. 겉에는 그레이 싱글 코트.",
+    "title": "겨울 코트 룩 — 블랙 발마칸 + 케이블 하프집 + 블랙 와이드",
+    "why": "블랙 코트·바지·더비 사이에 그레이 케이블 니트 하나로 결을 줘요. 색은 쓰지 않고 소재로 포인트.",
     "items": [
      "wish-4",
-     "top-003",
-     "bottom-022",
+     "outer-026",
+     "bottom-027",
      "shoes-022",
-     "acc-001"
+     "acc-003"
     ]
    }
   ]
