@@ -5,7 +5,7 @@ day.json outfits list item ids from closet/closet.json; this script composes eac
 image from closet/items/<id>.jpg and writes docs/index.html + docs/archive/<date>.html.
 """
 import hashlib
-import html, json, pathlib, sys
+import datetime as dt, html, json, pathlib, sys
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -627,6 +627,10 @@ def build_shop():
         src = ROOT / "shop" / "items" / f'{w["id"]}.jpg'
         CLOSET[w["id"]] = dict(w, formal=2, _img=src, _wish=True)
         (DOCS / "shop" / f'{w["id"]}.jpg').write_bytes(src.read_bytes())
+    bad = [(w["id"], i) for w in wl for l in w["looks"] for i in l["items"]
+           if CLOSET.get(i, {}).get("season") == "summer" and dt.date.today().month not in (5, 6, 7, 8, 9)]
+    if bad:
+        raise SystemExit(f"쇼핑 코디에 여름 전용 옷이 들어 있어요: {bad}")
     sections = ""
     for w in wl:
         looks = ""
