@@ -29,3 +29,17 @@
 | vaidoh.gun | https://www.instagram.com/vaidoh.gun/ | 실착. 브라운·올리브 한 색+차콜·블랙 하의, 회색 머플러, 큰 가죽 토트 | 2026-12-08 |
 | jinwoobaee | https://www.instagram.com/jinwoobaee/ | 실착. 블랙 롱코트+블랙 이너+블랙 와이드 롱 실루엣, 셔츠+타이 격식 버전 | 2026-12-08 |
 | dou_beu | https://www.instagram.com/dou_beu/ | 실착, 적합도 중간. 그레이 더블 피코트·브라운 체크 재킷+큰 블랙 가죽 가방. 데님·스트릿 컷은 제외 | 2026-12-08 |
+
+### 트렌디·프레피·고급·포인트 방향으로 추가 (2026-12-08)
+자세한 공식은 `style/preppy_luxe_study.md`에 있어요.
+
+| 계정 | 링크 | 왜 비슷한지 | 학습일 |
+|---|---|---|---|
+| happy_guy_fashion (해피가이정호) | https://www.instagram.com/happy_guy_fashion/ | 울 숏코트 + 셔츠·V넥 + 퍼플·다크블루 포인트 + 인디고 와이드 데님 + 브라운 로퍼·체리레드 구두. "베이직 + 소재·핏 + 컬러 포인트"를 그대로 말함 | 2026-12-08 |
+
+## 참고 유튜브 채널
+| 채널 | 링크 | 무엇을 참고 | 학습일 |
+|---|---|---|---|
+| 해피가이정호 | https://www.youtube.com/@happy_guy_jungho | 영상마다 LOOK별 착장(브랜드·색) 목록이 설명란에 있음. 어른미·세련된 겨울 코디 | 2026-12-08 |
+| 호수 | https://www.youtube.com/@hosu | 코트·니트·구두 고르는 기준(소재 혼용률, 칼라 두께, 핏) | 2026-12-08 |
+| 오늘의 주우재 | https://www.youtube.com/@todaysjoowoojae | 데님 재킷·가죽 재킷·아메카지 아이템 비교. 트렌디 축 | 2026-12-08 |
