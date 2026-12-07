@@ -2981,16 +2981,16 @@
  {
   "id": "outer-051",
   "cat": "outer",
-  "name": "JUUN.J 차콜 나일론 재킷",
+  "name": "JUUN.J 블랙 나일론 재킷",
   "sub": "jacket",
-  "color": "charcoal",
+  "color": "black",
   "formal": 2,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "차콜 나일론 카라 집업 재킷(사용자 확인 12/8: 해링턴 아니고 나일론 자켓). 핏 정보 미확인",
+  "desc": "블랙 나일론 카라 집업 재킷. 완전 오버핏(사용자 확인 12/8) — 니트·셔츠 레이어드 OK. 해링턴 아님",
   "brand": "JUUN.J",
   "acloset_cat": "재킷",
-  "detail": "charcoal nylon zip-up jacket with shirt collar, light and thin"
+  "detail": "black nylon zip-up jacket with shirt collar, fully oversized boxy fit with dropped shoulders"
  },
  {
   "id": "outer-052",
