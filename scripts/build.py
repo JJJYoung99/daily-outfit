@@ -145,6 +145,9 @@ def flat_labels(item_ids):
     for iid, im, x, y, x0, x1 in flat_layout(item_ids):
         it = CLOSET[iid]
         top = (y + im.height) / H + 0.004
+        if x1 - x0 < 0.22:  # 반지처럼 작은 칸은 이름표가 세로로 줄바꿈되지 않게 넓힌다(오른쪽 끝 넘지 않게)
+            x1 = min(0.995, (x0 + x1) / 2 + 0.11)
+            x0 = x1 - 0.22
         tags += (f'<span class="ftag" style="top:{top * 100:.1f}%;left:{x0 * 100:.1f}%;width:{(x1 - x0) * 100:.1f}%">'
                  f'<b>{e(it.get("brand") or "")}</b>{e(it.get("acloset_cat") or PART[it["cat"]])}</span>')
     return tags
