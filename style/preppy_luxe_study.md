@@ -264,3 +264,44 @@
 3. **소재가 2종 이상** 섞였나요? 예: 울 + 데님 + 가죽, 트위드 + 니트
 4. 하의를 블랙 슬랙스로만 고정하지 않았나요? 주 2~3회는 **인디고·스모키 블루 와이드 데님**으로 바꿔요(공식 4).
 5. 크림·화이트 와이드 + 단색 블루종 조합은 피해요. 사용자가 "너무 기본적"이라고 한 패턴이에요.
+
+---
+
+## 6. 아이템별 등장 횟수: 카라(폴로) 니트 vs 크루넥 컬러 니트
+
+이번에 본 범위를 다시 세었어요.
+- 지정 7곳: 게시물 약 45개, 코디 약 70개
+- 핀터레스트: 공개 ideas 3페이지, 보인 핀 약 20개
+
+"컬러 니트"는 블랙·화이트·그레이·차콜·아이보리·오트밀을 뺀 색만 셌어요.
+"아우터"는 코트·재킷·블루종을 위에 입은 경우이고, 셔츠 카라만 보이는 경우는 "단독"으로 쳤어요.
+
+### 카라(폴로) 니트, 긴팔
+
+| 출처 | 횟수 | 색 | 아우터? | 링크 |
+|---|---|---|---|---|
+| 지정 7곳 | **1** | 딥퍼플(가지색) | 단독. 네이비 와이드 + 블랙 가죽 백 | [shop_mildmarket Dgj0IT2khxq](https://www.instagram.com/shop_mildmarket/p/Dgj0IT2khxq/) FORMULA 03 |
+| 핀터레스트 | **0** | | | 카라는 셔츠 카라 + 카디건으로만 나옴 |
+| (참고) 지난번 비슷한 계정 11곳 | 2 | 올리브, 라이트그레이(카라 니트 카디건) | 둘 다 단독 | [lookple DgpHuDSky-0](https://www.instagram.com/lookple.archive/p/DgpHuDSky-0/), [d_och_ DgKGKhICZ69](https://www.instagram.com/d_och_/p/DgKGKhICZ69/) |
+| (참고) 유튜브 3채널 | 0 | | | 해피가이정호는 크루·V넥·하이넥만 씀 |
+
+지정 7곳과 핀을 합쳐 **1회**예요. 근거가 약해요. 이미 있는 차콜 폴로 니트(top-030)로 충분해요.
+
+### 크루넥 컬러 니트
+
+| 출처 | 횟수 | 색 (횟수) | 아우터? | 링크 |
+|---|---|---|---|---|
+| owncolor.kr | **4** (+1 애매) | 버건디 3, 레드 1 (+토마토 레드 이너 1, 니트인지 셔츠인지 불분명) | **4회 모두 롱코트 안**. 2회는 체크 머플러를 같이 둠 | [DgXZ91XEonx](https://www.instagram.com/owncolor.kr/p/DgXZ91XEonx/) 1번, [DgPA_FdkoO2](https://www.instagram.com/owncolor.kr/p/DgPA_FdkoO2/) 2번, [DgMSUsiD93b](https://www.instagram.com/owncolor.kr/p/DgMSUsiD93b/) 3번, [Df6Oan0jy1k](https://www.instagram.com/owncolor.kr/p/Df6Oan0jy1k/) 2번, (애매) [DfwUKDJEny1](https://www.instagram.com/owncolor.kr/p/DfwUKDJEny1/) |
+| shop_mildmarket | **1** | 네이비(와플) | 단독. 화이트 티 밑단을 보임 | [Df9KZteGqD8](https://www.instagram.com/shop_mildmarket/p/Df9KZteGqD8/) |
+| 나머지 5곳 | 0 | 크루넥은 그레이·블랙뿐 | | whtwilludo_o [DgpWRWyEyl7](https://www.instagram.com/whtwilludo_o/p/DgpWRWyEyl7/) 등 |
+| 핀터레스트 | **7** | 버건디 2, 딥그린 2, 레드(케이블) 1, 네이비 1, 네이비 페어아일 1 | **7회 모두 단독**. 5회는 셔츠 카라, 2회는 타탄 머플러와 함께 | [preppy-christmas-outfit-men](https://www.pinterest.com/ideas/preppy-christmas-outfit-men/901469985983/) |
+| (참고) 유튜브 해피가이정호 | 4 | 라이트브라운 3, 다크블루 1 | 4회 모두 숏코트·블루종 안 | [F27TrhnqcHY](https://www.youtube.com/watch?v=F27TrhnqcHY) LOOK2·3·4·7 |
+
+지정 7곳과 핀을 합쳐 **12회**예요.
+- 색은 버건디·레드가 7회로 가장 많고, 네이비 3회, 딥그린 2회가 뒤를 이어요.
+- 인스타 레퍼런스에서는 **코트 안 이너**로, 핀에서는 **셔츠 카라와 함께 단독**으로 나와요.
+- 옷장에는 버건디·레드·딥그린 크루넥이 없어요. 딥그린 니트(top-025)는 있지만 크루넥인지는 앱 기록상 확인하지 못했어요.
+
+### 결론
+- 폴로 니트는 지정 7곳·핀 기준 **1회**라서 우선순위가 낮아요.
+- **버건디(또는 레드) 크루넥 니트**는 **12회 중 7회**라서 우선순위가 높아요. 롱코트 안 이너로도, 셔츠 카라를 받친 단독으로도 쓸 수 있어요.
