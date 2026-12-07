@@ -1527,7 +1527,7 @@
   "desc": "베이지 와이드 치노",
   "brand": "그라미치",
   "acloset_cat": "긴바지",
-  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
+  "photo": "제품 사진(그라미치 프론트 카고 팬츠 Chino, 무신사)"
  },
  {
   "id": "bottom-002",
@@ -3160,7 +3160,7 @@
   "desc": "다크브라운 스웨이드 슬립온",
   "brand": "로맨틱무브",
   "acloset_cat": "슬립온",
-  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
+  "photo": "제품 사진(로맨틱무브 삭 바부슈 R25M720 리얼브라운 스웨이드, 무신사)"
  },
  {
   "id": "shoes-002",
@@ -3379,7 +3379,7 @@
   "acloset_cat": "구두",
   "work_low": true,
   "no_work": true,
-  "photo": "내 사진에서 손을 지움(자동)"
+  "photo": "제품 사진(Loake Aldwych, Loake Shoes Australasia)"
  },
  {
   "id": "shoes-018",
@@ -3446,7 +3446,7 @@
   "acloset_cat": "구두",
   "work_low": true,
   "no_work": true,
-  "photo": "내 사진에서 손을 지움(자동)"
+  "photo": "공식 제품 사진(Dr. Martens 1461 Mono 14345001)"
  },
  {
   "id": "shoes-023",
