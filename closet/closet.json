@@ -214,7 +214,8 @@
   "warmth": 2,
   "desc": "그레이 하프집 스웻셔츠",
   "brand": "WILSON",
-  "acloset_cat": "맨투맨"
+  "acloset_cat": "맨투맨",
+  "exclude": "sport"
  },
  {
   "id": "top-017",
@@ -2457,9 +2458,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "차콜 나일론 블루종",
+  "desc": "차콜 나일론 블루종 — 핏이 붙어서 안에 두꺼운 옷을 못 입음(사용자 확인 12/7), 얇은 티만",
   "brand": "SYSTEM HOMME",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "no_layer_inside": true
  },
  {
   "id": "outer-014",

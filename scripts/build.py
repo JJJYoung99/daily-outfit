@@ -41,10 +41,10 @@ def cutout(img, light=False):
     """흰 배경 제품 사진에서 배경을 투명하게 뺀다(가장자리에서 흰색을 채워 나가는 방식)."""
     rgb = img.convert("RGB")
     w, h = rgb.size
-    big = Image.new("RGB", (w + 2, h + 2), (255, 255, 255))
+    big = Image.new("RGB", (w + 2, h + 2), rgb.getpixel((0, 0)))  # 사진 배경색(회색 배경 상품 사진 대응)
     big.paste(rgb, (1, 1))
     key = (255, 0, 255)
-    ImageDraw.floodfill(big, (0, 0), key, thresh=60)
+    ImageDraw.floodfill(big, (0, 0), key, thresh=16 if light else 60)  # 밝은 옷은 배경과 색이 가까워 좁게
     diff = ImageChops.difference(big, Image.new("RGB", big.size, key)).convert("L")
     mask = diff.point(lambda v: 255 if v > 0 else 0).crop((1, 1, w + 1, h + 1))
     if not light:  # 밝은 옷이 아니면 끈 사이처럼 갇힌 흰 배경도 뺀다
@@ -67,7 +67,7 @@ _CUT = {}
 def cut(iid):
     if iid not in _CUT:
         it = CLOSET[iid]
-        _CUT[iid] = cutout(Image.open(ITEMS / f"{iid}.jpg"),
+        _CUT[iid] = cutout(Image.open(it.get("_img") or ITEMS / f"{iid}.jpg"),
                            it.get("color") in ("white", "ivory", "cream", "lightgray", "silver", "beige"))
     return _CUT[iid]
 
@@ -87,7 +87,8 @@ def flat_layout(item_ids):
     outer = by["outer"][-1:]
     tops = (by["top"] + by["outer"][:-1])[-2:] if len(by["outer"]) > 1 else by["top"][:2]
     bags = [i for i in by["acc"] if CLOSET[i].get("sub") == "bag"][:1]
-    small = [i for i in by["acc"] if CLOSET[i].get("sub") != "bag"][:2]
+    scarves = [i for i in by["acc"] if CLOSET[i].get("sub") == "scarf"][:1]
+    small = [i for i in by["acc"] if CLOSET[i].get("sub") not in ("bag", "scarf")][:2]
     draw, labels = [], []
     cx, top_y = W // 2, int(H * 0.065)
     hem = top_y
@@ -96,7 +97,7 @@ def flat_layout(item_ids):
         o = cut(outer[0])
         ow, oh = _fit(o, W * 0.50, H * 0.50)
         o = o.resize((ow, oh), Image.LANCZOS)
-        gap = int(ow * 0.20)  # 앞이 열린 폭
+        gap = int(ow * 0.26)  # 앞이 열린 폭
         coat = (o, ow, oh, gap)
     # 상의(안쪽 것 먼저)
     top_imgs = []
@@ -144,6 +145,13 @@ def flat_layout(item_ids):
         labels.append((outer[0], "l", top_y + oh * 0.12))
     for t, ti in top_imgs:
         labels.append((t, "r", ty0 + ti.height * 0.20 + (0.06 * H if t != top_imgs[-1][0] else 0)))
+    if scarves:  # 머플러는 왼쪽에 길게 늘어뜨린다
+        f = cut(scarves[0])
+        fw, fh = _fit(f, W * 0.17, H * 0.24)
+        f = f.resize((fw, fh), Image.LANCZOS).rotate(-8, expand=True, resample=Image.BICUBIC)
+        y = int(H * 0.30)
+        draw.append(("acc", scarves[0], f, int(W * 0.105 - f.width / 2), y))
+        labels.append((scarves[0], "l", y + f.height + H * 0.006))
     if bags:
         g = cut(bags[0])
         gw, gh = _fit(g, W * 0.22, H * 0.16)
@@ -446,6 +454,7 @@ def render(d, history, prefix):
 <a class="navlink daynav" id="daynav" hidden></a>
 <a class="navlink" href="{prefix}style.html">내 스타일 리포트 · 트렌드 · 쇼핑 리스트 →</a>
 <a class="navlink" href="{prefix}favorites.html">저장한 코디 →</a>
+<a class="navlink" href="{prefix}shop.html">살 만한 옷 · 그 옷으로 만든 코디 →</a>
 <div class="ribbon"><span class="chip">{e(w['place'])} · {e(w['summary'])}</span><span class="chip">기온 <b>{w['low']}° / {w['high']}°</b></span>
 <span class="chip rain">강수확률 <b>{w['rain']}%</b></span><span class="chip tpo">{e(d['tpo']['label'])}</span></div>
 <p class="note">{e(w.get('note'))} {e(d['tpo'].get('source'))}</p>
@@ -577,6 +586,72 @@ def build_style():
             dst.write_bytes((ITEMS / f"{i}.jpg").read_bytes())
     (DOCS / "style.html").write_text(render_style(r), encoding="utf-8")
 
+SHOP_CSS = """
+.wish { display:grid; grid-template-columns:minmax(0,200px) minmax(0,1fr); gap:20px; align-items:start; }
+.wish .prod { width:100%; border-radius:12px; background:#ececec; display:block; }
+.wish .price { font-weight:700; font-size:1.05rem; }
+.wish .buy { display:inline-block; margin-top:6px; padding:8px 14px; border-radius:999px; background:var(--fg); color:var(--bg); text-decoration:none; font-weight:500; }
+.wishlooks { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:16px; }
+.wishlooks article { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:14px; display:flex; flex-direction:column; gap:10px; }
+.wishlooks .flat img { width:100%; aspect-ratio:800/1300; display:block; }
+.wishlooks ul.items li { grid-template-columns:40px 1fr; }
+.wishlooks .thumb { width:40px; height:40px; }
+.newtag { display:inline-block; font-size:.7rem; padding:1px 6px; border-radius:999px; background:var(--accent-soft); color:var(--accent); margin-right:4px; }
+@media (max-width:680px) { .wish { grid-template-columns:minmax(0,120px) minmax(0,1fr); gap:12px; } .wishlooks { grid-template-columns:minmax(0,1fr); } }
+"""
+
+
+def build_shop():
+    """살 만한 옷(shop/wishlist.json)마다 상품 사진·링크와, 그 옷 + 내 옷장 옷으로 만든 코디 그림을 보여준다."""
+    f = ROOT / "shop" / "wishlist.json"
+    if not f.exists():
+        return
+    wl = json.loads(f.read_text(encoding="utf-8"))
+    (DOCS / "shop").mkdir(parents=True, exist_ok=True)
+    (DOCS / "items").mkdir(parents=True, exist_ok=True)
+    for w in wl:
+        src = ROOT / "shop" / "items" / f'{w["id"]}.jpg'
+        CLOSET[w["id"]] = dict(w, formal=2, _img=src, _wish=True)
+        (DOCS / "shop" / f'{w["id"]}.jpg').write_bytes(src.read_bytes())
+    sections = ""
+    for w in wl:
+        looks = ""
+        for n, l in enumerate(w["looks"], 1):
+            img = DOCS / "img" / f'shop-{w["id"]}-{n}.jpg'
+            compose(l["items"], img)
+            rows = ""
+            for i in l["items"]:
+                c = CLOSET[i]
+                if c.get("_wish"):
+                    pic, tag = f'shop/{i}.jpg', '<span class="newtag">살 옷</span>'
+                else:
+                    dst = DOCS / "items" / f"{i}.jpg"
+                    if not dst.exists():
+                        dst.write_bytes((ITEMS / f"{i}.jpg").read_bytes())
+                    pic, tag = f"items/{i}.jpg", ""
+                rows += (f'<li><img class="thumb" src="{pic}" alt="" loading="lazy"><div><span class="part">{tag}'
+                         f'{e(c.get("acloset_cat") or PART[c["cat"]])}</span><strong>{e(c["name"])}</strong></div></li>')
+            looks += (f'<article><div class="flat"><img src="img/{img.name}?v={COLLAGE_V}" alt="{e(l["title"])}" loading="lazy">'
+                      f'<span class="lookno">LOOK {n:02d}</span>{flat_labels(l["items"])}</div>'
+                      f'<h3>{e(l["title"])}</h3><p class="why">{e(l["why"])}</p><ul class="items">{rows}</ul></article>')
+        sections += (f'<section><div class="wish"><img class="prod" src="shop/{w["id"]}.jpg" alt="{e(w["name"])}">'
+                     f'<div><span class="eyebrow">{e(w["brand"])} · {e(w["shop"])}</span><h2>{e(w["name"])}</h2>'
+                     f'<p class="price">{e(w["price"])}</p><p>{e(w["why"])}</p>'
+                     f'<a class="buy" href="{e(w["url"])}" target="_blank" rel="noopener">상품 페이지 열기 →</a></div></div>'
+                     f'<div class="wishlooks">{looks}</div></section>')
+    page = f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>살 만한 옷</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>{CSS}{STYLE_CSS}{SHOP_CSS}</style></head><body><div class="wrap">
+<a class="navlink" href="./">← 내일의 코디</a>
+<header><span class="eyebrow">참고 계정·레퍼런스에 자주 나오는데 옷장에 없는 것</span><h1>살 만한 옷 · 그 옷으로 만든 코디</h1>
+<p class="note">각 옷마다 지금 옷장 옷과 섞은 코디 두 벌을 같이 보여줘요. 가격은 각 사이트 표시 기준이고 사이즈·재고는 사이트에서 확인하세요.</p></header>
+{sections}
+<footer>상품 사진은 각 브랜드 공식몰 사진이에요.</footer></div></body></html>"""
+    (DOCS / "shop.html").write_text(page, encoding="utf-8")
+
+
 FAV_JS = r"""
 (function(){
   var KEY='savedOutfits', box=document.getElementById('mine');
@@ -673,6 +748,7 @@ def build():
     (DOCS / "index.html").write_text(render(_front, [d for d in days if d is not _front][:12], ""), encoding="utf-8")
     build_style()
     build_favorites()
+    build_shop()
     (DOCS / ".nojekyll").write_text("")
     print("built", days[0]["date"])
 
