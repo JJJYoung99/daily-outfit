@@ -2874,15 +2874,16 @@
  {
   "id": "outer-043",
   "cat": "outer",
-  "name": "SOLID HOMME 차콜 나일론 재킷",
+  "name": "SOLID HOMME 네이비 나일론 재킷",
   "sub": "jacket",
-  "color": "charcoal",
+  "color": "navy",
   "formal": 2,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "차콜 나일론 스윙탑 재킷",
+  "desc": "네이비 나일론 스윙탑 재킷. 핏이 붙는 편이라 안에 두꺼운 니트는 못 입음(사용자 확인 12/8) — 셔츠·얇은 티만",
   "brand": "SOLID HOMME",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "detail": "dark navy nylon swing-top jacket with stand collar, slim close fit (not roomy)"
  },
  {
   "id": "outer-044",
