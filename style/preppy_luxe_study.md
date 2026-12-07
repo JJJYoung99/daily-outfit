@@ -305,3 +305,158 @@
 ### 결론
 - 폴로 니트는 지정 7곳·핀 기준 **1회**라서 우선순위가 낮아요.
 - **버건디(또는 레드) 크루넥 니트**는 **12회 중 7회**라서 우선순위가 높아요. 롱코트 안 이너로도, 셔츠 카라를 받친 단독으로도 쓸 수 있어요.
+
+---
+
+## 7. solito·rn__city 심화 (2026-12-08)
+
+지난번에는 solito 7개, rn__city 릴 3개만 봤어요. 이번에는 각각 30개 넘게 다시 봤어요.
+
+### 7-1. solito_wd: 게시물 36개 (2026-10-26 ~ 12-07)
+
+본 게시물은 사진 31개와 지난번 5개예요. 일러스트 4인 코디, 착용 사진, 플랫레이, 신상 그리드가 섞여 있어요. 릴은 같은 코디를 영상으로 다시 올린 것이라 세지 않았어요.
+
+**반복 공식 (횟수는 36개 기준)**
+
+| 공식 | 횟수 | 대표 링크 |
+|---|---|---|
+| **짧은 울·가죽 아우터 + 블랙·차콜 와이드**(블루종·하링턴·스탠드카라 벨티드·퍼카라 숏코트) | 약 20 | [Dgo9-k5kgHy](https://www.instagram.com/solito_wd/p/Dgo9-k5kgHy/) · [DgW5lX2iR5O](https://www.instagram.com/solito_wd/p/DgW5lX2iR5O/) · [DfolxXzCfc2](https://www.instagram.com/solito_wd/p/DfolxXzCfc2/) |
+| **셔츠 + 블랙(또는 네이비 스트라이프) 타이**를 숏 아우터나 가죽 재킷 안에 받침 | 7 | [DgKCGtJiUUe](https://www.instagram.com/solito_wd/p/DgKCGtJiUUe/) · [Df_pMckiSRS](https://www.instagram.com/solito_wd/p/Df_pMckiSRS/) · [DfEovWsiXNl](https://www.instagram.com/solito_wd/p/DfEovWsiXNl/) · [DfWlyKqiSwD](https://www.instagram.com/solito_wd/p/DfWlyKqiSwD/) · [DfyubDNif8Z](https://www.instagram.com/solito_wd/p/DfyubDNif8Z/) 4번 · [DfMXGESCX4D](https://www.instagram.com/solito_wd/p/DfMXGESCX4D/) 3번 |
+| **포인트를 머플러 하나로**: 무채색 코디에 체크·컬러 머플러 | 8 | [DgEr_w6CV95](https://www.instagram.com/solito_wd/p/DgEr_w6CV95/) · [Df6XfOZCb2f](https://www.instagram.com/solito_wd/p/Df6XfOZCb2f/) · [Dflrgh7iV1F](https://www.instagram.com/solito_wd/p/Dflrgh7iV1F/) · [DfhA7lHCTC1](https://www.instagram.com/solito_wd/p/DfhA7lHCTC1/) · [DfboXC-DSdT](https://www.instagram.com/solito_wd/p/DfboXC-DSdT/) |
+| **퍼(무톤) 카라 숏자켓** (다크브라운·블랙·카키브라운) | 6 | [DgCOBnCEjLG](https://www.instagram.com/solito_wd/p/DgCOBnCEjLG/) · [DgMZz48iXHc](https://www.instagram.com/solito_wd/p/DgMZz48iXHc/) · [DfboXC-DSdT](https://www.instagram.com/solito_wd/p/DfboXC-DSdT/) |
+| 롱코트 + 터틀넥 + 같은 색 와이드 | 5 | [Dflrgh7iV1F](https://www.instagram.com/solito_wd/p/Dflrgh7iV1F/) · [DfeYr5iCT15](https://www.instagram.com/solito_wd/p/DfeYr5iCT15/) |
+| 카디건 + 셔츠 + 와이드 | 4 | [DfMXGESCX4D](https://www.instagram.com/solito_wd/p/DfMXGESCX4D/) · [DfJySP7ifDR](https://www.instagram.com/solito_wd/p/DfJySP7ifDR/) |
+
+**계정 특징**
+- **색**
+  - 바탕은 블랙·차콜·그레이에 브라운·베이지·크림·올리브를 더해요.
+  - 채도 있는 색은 거의 **머플러**에서만 나와요. 버건디, 블루 체크, 그린·옐로 체크, 카멜 타탄을 썼어요.
+  - 예외로 버건디 카디건이 1번 나와요([DfMXGESCX4D](https://www.instagram.com/solito_wd/p/DfMXGESCX4D/)).
+- **소재**
+  - 울 멜턴, 무톤·시어링 카라, 스웨이드, 광택 블랙 가죽을 써요.
+  - 니트는 아가일, 노르딕, 헨리넥 립, 하프집이에요.
+- **실루엣**
+  - 상의는 엉덩이 위로 짧은 아우터를 쓰거나 무릎 아래 롱코트를 써요.
+  - 하의는 바닥에 닿는 와이드예요. 핀턱 슬랙스나 와이드 데님을 입어요.
+- **소품**
+  - 가방은 **블랙 가죽 토트·호보**가 6번 나와요.
+  - 브라운 가죽 숄더·보스턴은 2번이에요.
+  - 실버 시계, 뿔테 안경, 헤드폰, 향수와 신문(플랫레이 장식)이 자주 나와요.
+- **신발**
+  - 블랙 로퍼·더비가 가장 많고, 블랙 레더 부츠가 그다음이에요.
+  - 다크브라운 페니 로퍼([DfboXC-DSdT](https://www.instagram.com/solito_wd/p/DfboXC-DSdT/))와 카멜 스웨이드 부츠([Dflrgh7iV1F](https://www.instagram.com/solito_wd/p/Dflrgh7iV1F/))는 1번씩 나와요.
+- 한 줄 요약: **"무채색 숏 아우터 + 와이드" 위에 타이나 머플러 하나로 프레피와 포인트를 동시에 주는 계정**이에요. 공식 1·5(타이)와 체크 머플러 근거가 여기서 가장 많이 나와요.
+
+### 7-2. rn__city_style_editor: 릴 30개 (2026-10월 ~ 12-07)
+
+> ⚠ 프로필에 **"AI로 생성한 프로필"**이라고 표시돼 있어요. 영상 끝에도 *"AI-generated styling concept. Brand references for inspiration only."*라고 적혀 있어요. 실제 사람이 입은 핏이 아니라서 **색·소재·소품 조합만 참고하고, 핏과 비율은 참고하지 않아요.**
+
+**구조**: 도시마다 릴을 3개씩 올려요.
+1. 10 LOOKS 그리드
+2. 인물 컷
+3. 플랫레이(아이템마다 브랜드 라벨)
+
+이번에 본 도시는 도쿄, 앤트워프, 빈, 스톡홀름, 뉴욕, 서울, 피렌체, 소호, 파리, 교토, 베를린, 코펜하겐, 런던, 리스본, 밀라노, LES, 시카고, 헬싱키, 시부야예요.
+
+**반복 공식**
+
+| 공식 | 횟수 | 대표 링크 |
+|---|---|---|
+| **롱코트(블랙·차콜·카멜·브라운) + 니트·터틀넥 + 플리츠 와이드** | 약 14 | [DgAE2ZIJSEf](https://www.instagram.com/rn__city_style_editor/reel/DgAE2ZIJSEf/) LOOK02 · [De_vnr8Bz4w](https://www.instagram.com/rn__city_style_editor/reel/De_vnr8Bz4w/) · [DgUtBrhuqBM](https://www.instagram.com/rn__city_style_editor/reel/DgUtBrhuqBM/) · [DeZPGEwTnTL](https://www.instagram.com/rn__city_style_editor/reel/DeZPGEwTnTL/) |
+| **다크브라운 스웨이드·가죽 트러커(블루종) + 크림 터틀넥이나 셔츠 + 플리츠·코듀로이 + 다크브라운 로퍼** | 6 | [DfeokiHAUMf](https://www.instagram.com/rn__city_style_editor/reel/DfeokiHAUMf/) Old Soul · [DfW6rDEMiGj](https://www.instagram.com/rn__city_style_editor/reel/DfW6rDEMiGj/) Archivist · [DeRZ5YQTOit](https://www.instagram.com/rn__city_style_editor/reel/DeRZ5YQTOit/) Soft Transition · [DfE_JrmTrEl](https://www.instagram.com/rn__city_style_editor/reel/DfE_JrmTrEl/) · [De_visLROps](https://www.instagram.com/rn__city_style_editor/reel/De_visLROps/) |
+| **블랙 울 블루종 + 그레이 니트 + 차콜 와이드 + 블랙 가죽 토트 + 블랙 더비** (가장 르메르 같은 조합) | 3 | [DfRv6Z1MQuI](https://www.instagram.com/rn__city_style_editor/reel/DfRv6Z1MQuI/) Relaxed Intellectual · [DejYLRxt5C7](https://www.instagram.com/rn__city_style_editor/reel/DejYLRxt5C7/) · [DeellxMP76v](https://www.instagram.com/rn__city_style_editor/reel/DeellxMP76v/) |
+| 베이지·카멜 재킷 + V넥 니트 + 셔츠 + 네이비 플리츠 + 블랙 토트 | 2 | [DfE_blvzNB8](https://www.instagram.com/rn__city_style_editor/reel/DfE_blvzNB8/) L02(라벨에 **LEMAIRE** 재킷) · [DeojQmNBXUA](https://www.instagram.com/rn__city_style_editor/reel/DeojQmNBXUA/) |
+| 왁스·워크 재킷 + 아란 니트 + 타탄 머플러 + 부츠 | 2 | [DgFOXCjOdWN](https://www.instagram.com/rn__city_style_editor/reel/DgFOXCjOdWN/) L08 · [DfMppfAz1wn](https://www.instagram.com/rn__city_style_editor/reel/DfMppfAz1wn/) |
+
+**계정 특징** (플랫레이와 인물 컷 약 25개에서 셈)
+- **색**
+  - 블랙·차콜·카멜·다크브라운·크림이 거의 전부예요.
+  - 포인트는 **버건디**예요. 버건디 스카프 2번, 버건디 코트 2번, 버건디 로퍼·부츠 2번 나와요. 그 밖에는 그린 니트와 타탄 머플러 정도예요.
+- **소재**
+  - 스웨이드, 캐시미어, 플란넬, 코듀로이, 트위드, 광택 없는 가죽을 써요.
+  - 무늬는 거의 없어요. 질감으로 차이를 줘요.
+- **실루엣**
+  - 어깨가 떨어지는 롱코트나 짧은 트러커를 입어요.
+  - 하의는 **플리츠 와이드**를 입고, 롤업하거나 바닥에 닿게 둬요.
+- **신발**: 다크브라운 로퍼·더비가 9번(Church's, Crockett & Jones), 블랙 더비·로퍼가 4번(Paraboot 등), 화이트 스니커가 3번이에요.
+- **가방**: 브라운 가죽 메신저·토트·더플이 6번, 블랙 가죽 토트가 4번이에요.
+- **소품**: 플랫레이마다 **가죽 스트랩 시계**가 나와요(Cartier Tank 2, Nomos, IWC, Omega). **뿔테 안경**(Eyevan 4번)과 가는 가죽 벨트도 자주 나와요.
+- **브랜드 라벨 빈도**: Auralee 5, Eyevan 4, A.P.C. 3, The Row 2, Margaret Howell 2, Church's 2, Lemaire 1이에요. 르메르와 무드가 같은 브랜드가 대부분이에요.
+- 한 줄 요약: **"무채색 + 브라운 가죽 + 크림 니트"를 고급 소재로 만드는 계정**이에요. 아래 8장 르메르 무드의 실사용 예시로 가장 가까워요.
+
+---
+
+## 8. 르메르(LEMAIRE) 무드 (2026-12-08)
+
+사용자 말: **"르메르 분위기를 좋아해."** 참고로 옷장에 르메르 블랙 호보 숄더백(acc-003)이 이미 있어요.
+
+### 8-1. 본 자료
+- **르메르 FW26 공식 룩북**: [autumn-winter-2026-lookbook](https://www.lemaire.fr/pages/autumn-winter-2026-lookbook)
+  - 연출 사진 중심이에요.
+  - 페이지에 연결된 상품 64개의 이름·색·소재를 모두 읽었어요.
+- **르메르 FW26 런웨이**: [runway-fall-winter-2026](https://www.lemaire.fr/pages/runway-fall-winter-2026)
+  - Nathalie Béasse와 함께한 연극형 쇼예요.
+  - 어두운 무대 컷으로 남성 룩을 확인했어요.
+- **인스타 키워드 "lemaire outfit"** (읽기만 함)
+  - 실제 착용자: [wayne.zhang Db8ZNggmA7w](https://www.instagram.com/p/Db8ZNggmA7w/)는 블랙 롱코트 + 다크브라운 셔츠·바지 톤온톤 + 큰 브라운 가방이에요.
+  - [Shota DQ9K_9TkhZ-](https://www.instagram.com/p/DQ9K_9TkhZ-/)는 블랙 맥시 코트 + 블랙 와이드예요.
+  - [#lemaire DYZNdvpkxd7](https://www.instagram.com/p/DYZNdvpkxd7/)는 블랙 셔츠재킷 + 블랙 타이 + 블랙 와이드예요.
+  - [Unlimited-lounge DW8iQvPE9b4](https://www.instagram.com/p/DW8iQvPE9b4/)는 르메르 블랙 워크 재킷 + 화이트 셔츠예요.
+  - 나머지 결과는 국내 쇼핑몰 코디라서 뺐어요.
+  - 르메르 공식 인스타(`lemaire_official`)는 "페이지를 사용할 수 없음"으로 떠서 못 봤어요.
+- **핀터레스트** "[lemaire menswear outfit](https://kr.pinterest.com/search/pins/?q=lemaire%20menswear%20outfit)"
+  - 로그인 창이 떠서, 창 밖에 보이는 타일 4개만 기록했어요.
+  - 블랙 터틀넥 + 차콜 플리츠 와이드 + 브라운 구두
+  - 버건디 블레이저 + 블랙 와이드
+  - 그레이 재킷 + 머플러 레이어드
+  - 블랙 레더 재킷 + 블랙 모자
+- **rn__city의 르메르 계열 룩**: 7-2의 Kyoto [DfRv6Z1MQuI](https://www.instagram.com/rn__city_style_editor/reel/DfRv6Z1MQuI/), Copenhagen [DfE_blvzNB8](https://www.instagram.com/rn__city_style_editor/reel/DfE_blvzNB8/), Paris [DfW6rDEMiGj](https://www.instagram.com/rn__city_style_editor/reel/DfW6rDEMiGj/)이에요.
+
+### 8-2. 르메르다운 요소 (FW26 상품 이름·색 기준)
+
+| 요소 | 르메르 FW26에서 본 것 |
+|---|---|
+| **색 팔레트** | 블랙(Squid Ink, Ebony), 그레이(Tonic Grey, Smog, Steel), **브라운 계열이 가장 많음**(Ristretto, Licorice, Dark Chocolate, Coffee, Truffle, Nutmeg, Carob, Bear, Racoon), 라이트 크림이에요. 포인트는 흐린 색이에요(Cumin 겨자, Petal 핑크베이지, Thyme 그린, Quartz 핑크). **원색은 쓰지 않아요.** |
+| **실루엣** | 어깨가 둥글고 내려간 **체스터필드·랩 코트**(Belted Chesterfield, Soft Chesterfield, Wrap Coat)를 입어요. 바지는 **싱글 플리츠 테일러드, 트위스티드(커브드), 맥시 워크웨어 와이드**예요. 상의는 바지 위에 느슨하게 얹어요. |
+| **소재** | 울 모헤어 토일, 헤어리 울 알파카, 시어링, 코팅 데님, 워시드 코튼 실크 셔츠, **울 실크 저지 터틀넥**, 캐시미어 V넥, 벤타일 코튼, 베지터블 가죽이에요. 무늬 대신 광택과 질감으로 차이를 줘요. |
+| **레이어링** | **얇은 터틀넥** 또는 **단추를 끝까지 채운 셔츠** → V넥 니트나 바레즈(작업복형) 톱 → 롱코트 순서예요. 톤온톤으로 겹치고 로고는 없어요. |
+| **가방** | 로고 없는 **큰 부드러운 가죽 가방**이에요. Helmet Hobo, Quiver Clip, Soft Gear, Croissant 모두 Dark Chocolate·블랙이에요. |
+| **신발** | 블랙·다크브라운 **가죽 모카신, 슬립온, 첼시**예요. Desert Mocassin, Formal Slip-On, Sock Slip-On(Black Chocolate)이 있어요. 스니커는 없어요. |
+| **소품** | 가는 **다크브라운 가죽 벨트**(Rail Belt 2.5cm, Leather Link Belt), 야크 알파카 **스누드**, 실버 키링 목걸이예요. |
+
+### 8-3. 르메르 무드 핵심 5줄
+1. **색**: 블랙·차콜·그레이 바탕에 **초콜릿·에스프레소 브라운**과 크림을 섞어요. 포인트 색은 겨자·흐린 핑크처럼 채도 낮은 색으로 한 점만 써요.
+2. **실루엣**: 어깨가 부드럽게 내려간 롱코트에 **플리츠·커브드 와이드**를 입어요. 꽉 맞는 곳 없이 전체가 흘러내리게 입어요.
+3. **소재**: 무늬 대신 **질감 대비**를 써요. 울 모헤어, 시어링, 광택 가죽, 코튼 실크, 울 실크 저지를 섞어요.
+4. **레이어링**: **얇은 터틀넥이나 단추를 끝까지 채운 셔츠** 위에 니트와 코트를 톤온톤으로 겹쳐요. 로고·타이·체크는 거의 쓰지 않아요.
+5. **가방·신발**: 로고 없는 **큰 가죽 호보·토트**, **브라운이나 블랙 가죽 로퍼·모카신·더비**를 쓰고, 가는 가죽 벨트를 더해요. 스니커는 빼요.
+
+### 8-4. 옷장 옷으로 만드는 르메르 무드
+
+| # | 아우터 | 이너 | 하의 | 신발·가방 | 메모 |
+|---|---|---|---|---|---|
+| L1 | RECTO 블랙 발마칸 코트(outer-026) | 더니트컴퍼니 크림 캐시미어 모크넥(top-114) | 쿠어 다크브라운 투턱 정장바지(bottom-055) | HARUTA 블랙 페니 로퍼(shoes-018) + **르메르 블랙 호보(acc-003)** | 블랙·크림·브라운 3색. 가장 르메르다운 조합이에요 |
+| L2 | 쿠어 카멜 더블 코트(outer-023) | 더니트컴퍼니 그레이 캐시미어 모크넥(top-115) | 블랭크룸 다크브라운 긴바지(bottom-034) | 로맨틱무브 브라운 스웨이드 슬립온(shoes-001) + 르메르 호보 | rn__city NY "Master of Craft"와 같은 구성이에요 |
+| L3 | NOIR LARMES 브라운 무스탕(outer-029) | 더니트컴퍼니 블랙 캐시미어 모크넥(top-116) | **siiido 브라운 커브드 청바지(bottom-037)** | ROMANTIC MOVE 블랙 첼시(shoes-024) | 르메르 시어링 코트 + 트위스티드 팬츠 무드예요 |
+| L4 | RECTO 그레이 헤링본 코트(outer-024) | POTTERY 블루그레이 셔츠(top-036)를 **단추 끝까지** + ART IF ACTS 블랙 V넥(top-032) | 유스 블랙 투턱 정장바지(bottom-002) | STCO 블랙 윙팁(shoes-016) | 셔츠 → V넥 → 코트 순서의 르메르 레이어링이에요 |
+| L5 | IN SILENCE 블랙 싱글 코트(outer-025) | LEARVE 아이보리 셔츠(top-038)를 단추 끝까지 | GLW 블랙 와이드 청바지(bottom-038) | 로스트가든 블랙 로퍼(shoes-005) + 르메르 호보 | 르메르 "Maxi Workwear Pants"를 데님으로 대신했어요 |
+| L6 | TONYWACK 블랙 스웨이드 재킷(outer-032) | 그레이 터틀넥(top-028) | 쿠어 차콜 밴딩 긴바지(bottom-056) | 블랙 로퍼(shoes-018) | rn__city Kyoto "Relaxed Intellectual"(블랙 블루종 + 그레이 니트 + 차콜 와이드)과 같은 구성이에요 |
+
+**규칙**
+- 상의와 하의 중 한 곳에는 꼭 **브라운**을 넣어요.
+- 셔츠를 입으면 단추를 끝까지 채우고 타이는 매지 않아요.
+- 스니커 대신 가죽 신발을 신어요.
+
+### 8-5. 옷장에 없는데 있으면 좋은 것 (르메르 무드 기준)
+
+| 순위 | 아이템 | 색 | 근거 횟수 | 레퍼런스 |
+|---|---|---|---|---|
+| 1 | **다크브라운 가죽·스웨이드 블루종(트러커)** | 다크 에스프레소, 초콜릿 | rn__city 6 + solito 1 + 르메르 FW26(Soft Leather Blouson·Trucker Leather Jacket) | [rn__city DfW6rDEMiGj](https://www.instagram.com/rn__city_style_editor/reel/DfW6rDEMiGj/) · [rn__city DfeokiHAUMf](https://www.instagram.com/rn__city_style_editor/reel/DfeokiHAUMf/) · [solito De86V7DCVBU](https://www.instagram.com/solito_wd/p/De86V7DCVBU/) · [Lemaire Trucker Leather Jacket (Coffee)](https://www.lemaire.fr/products/trucker-leather-jacket-women-br479-coffee-ll0225-glossy-cow-leather-ow1255-ll0225-br479) |
+| 2 | **다크브라운 가죽 로퍼·모카신** (5장 표 5번과 같음) | 다크 초콜릿 | rn__city 9 + solito 1 + 해피가이정호 4 | [rn__city DgAE2ZIJSEf](https://www.instagram.com/rn__city_style_editor/reel/DgAE2ZIJSEf/) · [solito DfboXC-DSdT](https://www.instagram.com/solito_wd/p/DfboXC-DSdT/) · [Lemaire Sock Slip-On (Black Chocolate)](https://www.lemaire.fr/products/sock-slip-on-men-br998-black-chocolate-ll0152-goatskin-leather-fo0300-ll0152-br998) |
+| 3 | **다크브라운 가죽 벨트 (2.5~3cm)** | 다크브라운 베지터블 가죽 | rn__city 3 + lookple "괜찮다" 레퍼런스 + 르메르 FW26 벨트 2종 | [Lemaire Rail Belt 25](https://www.lemaire.fr/products/rail-belt-25-unisex-dark-brown-vegetable-leather-be0004-ll0055-br449) · [rn__city DfW6rDEMiGj](https://www.instagram.com/rn__city_style_editor/reel/DfW6rDEMiGj/) · [lookple DgXIQ4dk0mx](https://www.instagram.com/lookple.archive/p/DgXIQ4dk0mx/) |
+
+다음 후보는 다크브라운 큰 가죽 가방이에요(rn__city 6번). 블랙 르메르 호보가 있어서 4위로 내렸어요. 참고 링크: [Lemaire Helmet Hobo (Dark Chocolate)](https://www.lemaire.fr/products/helmet-hobo-bag-unisex-br490-dark-chocolate-ll0252-grained-paper-lux-bg0249-ll0252-br490).
+
+### 8-6. 기존 공식 1~5와 르메르 무드 합치기 (한 줄)
+
+> **평일 기본은 르메르 무드로 입어요(무채색 + 브라운 가죽 1점 + 크림 터틀넥이나 단추 채운 셔츠). 주 1~2회만 공식 1~5의 프레피 장치(타이·체크 머플러·버건디 니트)를 그 위에 하나 얹어요.** 공식 2·3·4는 포인트 색을 버건디에서 브라운·크림으로 낮추면 그대로 르메르 버전이 돼요.
