@@ -2813,10 +2813,11 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 레더 블루종",
+  "desc": "블랙 레더 블루종. 핏이 붙는 편이라 안에 두꺼운 니트는 어려움(사용자 확인 12/8)",
   "brand": "NOIR LARMES",
   "acloset_cat": "재킷",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "detail": "black leather blouson with collar, slim close fit"
  },
  {
   "id": "outer-039",
@@ -2827,9 +2828,10 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 레더 봄버",
+  "desc": "블랙 레더 봄버. 가죽 재킷 중 그나마 세미오버핏(사용자 확인 12/8) — 니트 레이어드 가능",
   "brand": "RECTO",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "detail": "black leather jacket with collar, semi-oversized relaxed fit"
  },
  {
   "id": "outer-040",
