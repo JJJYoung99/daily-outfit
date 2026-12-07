@@ -6,7 +6,7 @@ image from closet/items/<id>.jpg and writes docs/index.html + docs/archive/<date
 """
 import hashlib
 import html, json, pathlib, sys
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from fallback_pick import pick as rule_pick  # noqa: E402
@@ -17,8 +17,8 @@ DAYS, DOCS = ROOT / "days", ROOT / "docs"
 ITEMS = ROOT / "closet" / "items"
 CLOSET = {c["id"]: c for c in json.loads((ROOT / "closet" / "closet.json").read_text(encoding="utf-8"))}
 PART = {"top": "상의", "bottom": "하의", "outer": "아우터", "shoes": "신발", "acc": "가방·액세서리"}
-W, H = 800, 2100
-COLLAGE_V = 2  # 콜라주 배치를 바꾸면 올린다(같은 파일 이름이라 브라우저 캐시를 피하려고)
+W, H = 800, 1300
+COLLAGE_V = 3  # 콜라주 배치를 바꾸면 올린다(같은 파일 이름이라 브라우저 캐시를 피하려고)
 TOTAL = 6  # 추천 + 대안 + 옷장 자동 조합을 합쳐 "다른 코디" 버튼으로 넘겨볼 개수
 WEEK = "월화수목금토일"
 
@@ -34,55 +34,103 @@ def paste_fit(canvas, img, box):
     canvas.paste(im, (x0 + (x1 - x0 - im.width) // 2, y0 + (y1 - y0 - im.height) // 2))
 
 
-def compose(item_ids, out_path):
-    """옷을 세로로 한 줄씩 쌓는다: 아우터·상의·하의는 크게, 신발·가방은 맨 아래 한 줄에 작게."""
+BG = (242, 239, 234)  # 플랫레이 배경(따뜻한 오프화이트)
+
+
+def cutout(img, light=False):
+    """흰 배경 제품 사진에서 배경을 투명하게 뺀다(가장자리에서 흰색을 채워 나가는 방식)."""
+    rgb = img.convert("RGB")
+    w, h = rgb.size
+    big = Image.new("RGB", (w + 2, h + 2), (255, 255, 255))
+    big.paste(rgb, (1, 1))
+    key = (255, 0, 255)
+    ImageDraw.floodfill(big, (0, 0), key, thresh=60)
+    diff = ImageChops.difference(big, Image.new("RGB", big.size, key)).convert("L")
+    mask = diff.point(lambda v: 255 if v > 0 else 0).crop((1, 1, w + 1, h + 1))
+    if not light:  # 밝은 옷이 아니면 끈 사이처럼 갇힌 흰 배경도 뺀다
+        r, g, b = rgb.split()
+        nw = ImageChops.darker(ImageChops.darker(r, g), b).point(lambda v: 0 if v > 236 else 255)
+        mask = ImageChops.darker(mask, nw)
+    kept = mask.histogram()[255] / float(w * h)
+    out = rgb.convert("RGBA")
+    if kept < 0.12:  # 흰 옷처럼 거의 다 지워지면 배경을 빼지 않는다
+        return out
+    mask = mask.filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(0.8))
+    out.putalpha(mask)
+    box = mask.getbbox()
+    return out.crop(box) if box else out
+
+
+def flat_layout(item_ids):
+    """플랫레이 배치: 아우터 안에 상의, 그 아래 바지, 왼쪽에 가방, 오른쪽 아래에 신발.
+    돌려주는 값: [(id, 가로 중심 비율, 위쪽 비율, 폭 비율, 최대 높이 비율, 회전각)] — 그리는 순서대로."""
     by = {"top": [], "bottom": [], "outer": [], "shoes": [], "acc": []}
     for i in item_ids:
-        by[CLOSET[i]["cat"]].append(Image.open(ITEMS / f"{i}.jpg").convert("RGB"))
-    c = Image.new("RGB", (W, H), "white")
-    # 아우터가 2개(가디건·니트 집업 + 블레이저·코트)면 마지막 아우터를 아우터 칸에, 앞의 것은 상의 칸에 넣는다
+        by[CLOSET[i]["cat"]].append(i)
     outer = by["outer"][-1:]
     tops = (by["top"] + by["outer"][:-1])[-2:] if len(by["outer"]) > 1 else by["top"][:2]
-    small = by["shoes"][:1] + by["acc"][:2]
-    rows = []  # (가중치, 그리는 함수)
-    if outer:
-        rows.append((3.0, "outer"))
-    if tops:
-        rows.append((2.6, "top"))
+    bags = [i for i in by["acc"] if CLOSET[i].get("sub") == "bag"][:1]
+    small = [i for i in by["acc"] if CLOSET[i].get("sub") != "bag"][:2]
+    out = []
     if by["bottom"]:
-        rows.append((3.2, "bottom"))
-    if small:
-        rows.append((1.2, "small"))
-    pad = 20
-    avail = H - pad * (len(rows) + 1)
-    y = pad
-    tot = sum(w for w, _ in rows) or 1
-    for w, kind in rows:
-        h = int(avail * w / tot)
-        if kind == "outer":
-            paste_fit(c, outer[0], (pad, y, W - pad, y + h))
-        elif kind == "top":
-            if len(tops) == 1:
-                paste_fit(c, tops[0], (pad, y, W - pad, y + h))
-            else:
-                paste_fit(c, tops[0], (pad, y, W // 2, y + h))
-                paste_fit(c, tops[1], (W // 2, y, W - pad, y + h))
-        elif kind == "bottom":
-            paste_fit(c, by["bottom"][0], (pad, y, W - pad, y + h))
-        else:
-            # 신발은 넓게, 가방·액세서리는 정사각형 칸
-            n = len(small)
-            widths = [0.46] + [0.27] * (n - 1) if by["shoes"] else [1 / n] * n
-            if by["shoes"] and n == 1:
-                widths = [1.0]
-            x = pad
-            for img, fr in zip(small, widths):
-                bw = int((W - pad * 2) * fr)
-                paste_fit(c, img, (x, y, x + bw - 10, y + h))
-                x += bw
-        y += h + pad
+        out.append((by["bottom"][0], 0.53, 0.44, 0.46, 0.55, 0))
+    if outer:
+        out.append((outer[0], 0.47, 0.03, 0.62, 0.50, 0))
+        for n, t in enumerate(tops[::-1]):  # 상의는 아우터 안쪽에 겹쳐 놓는다
+            out.append((t, 0.50 + 0.02 * n, 0.09 + 0.015 * n, 0.36, 0.36, 0))
+    else:
+        for n, t in enumerate(tops):
+            out.append((t, 0.48 + 0.04 * n, 0.04 + 0.03 * n, 0.58, 0.46, 0))
+    if bags:
+        out.append((bags[0], 0.15, 0.50, 0.27, 0.22, -6))
+    if by["shoes"]:
+        out.append((by["shoes"][0], 0.84, 0.78, 0.27, 0.19, 8))
+    for n, a in enumerate(small):
+        out.append((a, 0.87, 0.62 + 0.07 * n, 0.09, 0.06, 0))
+    return out
+
+
+def compose(item_ids, out_path):
+    """잡지 플랫레이처럼 한 벌을 겹쳐 놓은 그림을 만든다."""
+    c = Image.new("RGB", (W, H), BG)
+    for iid, cx, ty, fw, fh, rot in flat_layout(item_ids):
+        it = CLOSET[iid]
+        im = cutout(Image.open(ITEMS / f"{iid}.jpg"), it.get("color") in ("white", "ivory", "cream", "lightgray", "silver", "beige"))
+        k = min(W * fw / im.width, H * fh / im.height)
+        im = im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
+        if rot:
+            im = im.rotate(rot, expand=True, resample=Image.BICUBIC)
+        x, y = int(W * cx - im.width / 2), int(H * ty)
+        sh = Image.new("RGBA", im.size, (60, 50, 40, 0))  # 옅은 그림자
+        sh.putalpha(im.getchannel("A").point(lambda v: int(v * 0.22)).filter(ImageFilter.GaussianBlur(5)))
+        c.paste(sh, (x + 5, y + 7), sh)
+        if it["cat"] != "bottom":  # 어두운 옷끼리 겹쳐도 윤곽이 보이게 옅은 빛 테두리
+            rim = Image.new("RGBA", im.size, (255, 255, 255, 0))
+            rim.putalpha(im.getchannel("A").filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(3)).point(lambda v: int(v * 0.45)))
+            c.paste(rim, (x, y), rim)
+        c.paste(im, (x, y), im)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    c.save(out_path, quality=85, optimize=True)
+    c.save(out_path, quality=88, optimize=True)
+
+
+def flat_labels(item_ids):
+    """플랫레이 위에 얹는 이름표(브랜드 + 종류). 위치는 그림 크기에 대한 비율."""
+    side = {"outer": "l", "top": "r", "bottom": "r", "shoes": "r", "acc": "l"}
+    yoff = {"outer": 0.10, "top": 0.16, "bottom": 0.22, "shoes": 0.17, "acc": 0.20}
+    tags, used = "", {"l": [], "r": []}
+    for iid, cx, ty, fw, fh, rot in flat_layout(item_ids):
+        it = CLOSET[iid]
+        cat = it["cat"]
+        sd = side[cat] if not (cat == "acc" and it.get("sub") != "bag") else "r"
+        y = ty + (yoff[cat] if sd == side[cat] else 0.0)
+        if cat == "acc" and it.get("sub") != "bag":
+            y = ty + 0.02
+        while any(abs(y - u) < 0.055 for u in used[sd]):
+            y += 0.055
+        used[sd].append(y)
+        tags += (f'<span class="tag {sd}" style="top:{y * 100:.1f}%"><b>{e(it.get("brand") or "")}</b>'
+                 f'{e(it.get("acloset_cat") or PART[cat])}</span>')
+    return tags
 
 
 def load_days():
@@ -153,7 +201,7 @@ h2 { font-size:15px; margin:0; color:var(--muted); font-weight:500; letter-spaci
 .outfit.main { grid-template-columns:minmax(0,1fr); background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; }
 .outfit.sub { grid-template-columns:minmax(0,220px) minmax(0,1fr); padding:0 4px; }
 figure { margin:0; }
-.outfit img { width:100%; aspect-ratio:800/2100; object-fit:contain; border-radius:12px; background:#fff; display:block; }
+.outfit img { width:100%; aspect-ratio:800/1300; object-fit:contain; border-radius:12px; background:#fff; display:block; }
 .desc { display:flex; flex-direction:column; gap:12px; min-width:0; }
 .otitle { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
 h3 { margin:0; font-size:20px; line-height:1.3; }
@@ -180,7 +228,7 @@ section { display:flex; flex-direction:column; gap:10px; }
 .refs a:hover, .refs a:focus-visible { border-color:var(--accent); color:var(--accent); }
 .strip { display:grid; grid-template-columns:repeat(auto-fill,minmax(120px,1fr)); gap:12px; }
 .strip a { text-decoration:none; }
-.strip img { width:100%; aspect-ratio:800/2100; object-fit:contain; border-radius:10px; background:#fff; display:block; }
+.strip img { width:100%; aspect-ratio:800/1300; object-fit:contain; border-radius:10px; background:#fff; display:block; }
 .strip span { display:block; font-size:12px; color:var(--muted); margin-top:6px; line-height:1.4; }
 .navlink { display:inline-flex; align-items:center; gap:6px; padding:10px 16px; border-radius:999px; background:var(--surface); border:1px solid var(--line); text-decoration:none; font-weight:500; width:fit-content; }
 .navlink:hover, .navlink:focus-visible { border-color:var(--accent); color:var(--accent); }
@@ -198,6 +246,11 @@ section { display:flex; flex-direction:column; gap:10px; }
 .js .outfit[hidden] { display:none; }
 .badge.auto { background:transparent; color:var(--accent); border:1px solid var(--accent); }
 footer { font-size:12px; color:var(--muted); }
+.flat { position:relative; container-type:inline-size; border-radius:12px; overflow:hidden; }
+.flat .lookno { position:absolute; top:2.2%; left:0; right:0; text-align:center; font-family:Georgia,"Times New Roman",serif; letter-spacing:.32em; font-size:max(9px,3.1cqw); color:#2b2723; }
+.flat .tag { position:absolute; display:flex; flex-direction:column; max-width:30%; font-size:max(8px,2.3cqw); line-height:1.25; color:#6b635a; font-family:Georgia,"Times New Roman",serif; pointer-events:none; }
+.flat .tag b { font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#2b2723; font-size:max(8px,2.2cqw); }
+.flat .tag.l { left:2.5%; text-align:left; } .flat .tag.r { right:2.5%; text-align:right; }
 .look { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,5fr); gap:10px; align-items:start; }
 .avatar { position:sticky; top:12px; background:#fff; border:1px solid #eeebe6; border-radius:12px; padding:8px 4px 2px; display:flex; align-items:center; }
 .avatar svg { width:100%; height:auto; display:block; }
@@ -287,7 +340,8 @@ def outfit_block(d, o, idx, prefix):
     char = (f'<img class="charimg" src="{prefix}img/char/{cimg.name}" alt="코디를 입은 캐릭터 일러스트" loading="lazy">' if cimg.exists()
             else avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}'))
     return (f'<article class="outfit main" data-i="{idx}"{hidden}><figure class="look"><div class="avatar">{char}</div>'
-            f'<img src="{prefix}img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg?v={COLLAGE_V}" alt="{e(o["title"])} 코디" loading="lazy"></figure>'
+            f'<div class="flat"><img src="{prefix}img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg?v={COLLAGE_V}" alt="{e(o["title"])} 코디" loading="lazy">'
+            f'<span class="lookno">LOOK {idx + 1:02d}</span>{flat_labels([it["id"] for it in o["items"]])}</div></figure>'
             f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>'
             f'<ul class="items">{rows}</ul><button type="button" class="save" data-fav="{e(fav)}">이 코디 저장</button></div></article>')
 
