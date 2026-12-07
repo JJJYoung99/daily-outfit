@@ -153,6 +153,60 @@ def flat_labels(item_ids):
     return tags
 
 
+COLOR_HEX = {"black": "#1d1d1f", "gray": "#8c8c8c", "white": "#f7f6f2", "charcoal": "#3c3d40", "navy": "#1f2a44",
+             "brown": "#6b4a33", "beige": "#d9ccb6", "lightblue": "#b9cfe4", "lightgray": "#cfcfcf", "ivory": "#f1ece0",
+             "blue": "#3d5f9c", "darkbrown": "#3e2c22", "bluegray": "#7d8a99", "olive": "#6b6a3f", "greengray": "#8a917f",
+             "silver": "#c0c0c4", "skyblue": "#a8cbe8", "red": "#9b2f2f", "cream": "#efe6d2", "khaki": "#a89b72",
+             "darkgreen": "#2f4a3a", "indigo": "#2c3560", "camel": "#b38a5a", "taupe": "#8b7d6f"}
+NEUTRAL = {"black", "gray", "white", "charcoal", "lightgray", "ivory", "silver", "cream", "beige", "navy"}
+
+
+def cut_png(iid):
+    """보드 오른쪽 칸에 쓸 누끼(배경 없는) PNG. 사진이 바뀌면 이름이 바뀌어 캐시를 피한다."""
+    it = CLOSET[iid]
+    src = pathlib.Path(it.get("_img") or ITEMS / f"{iid}.jpg")
+    name = f"{iid}-{src.stat().st_size % 0xFFFFF:x}.png"
+    out = DOCS / "cut" / name
+    if not out.exists():
+        im = cut(iid).copy()
+        im.thumbnail((420, 420), Image.LANCZOS)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        im.save(out, optimize=True)
+    return f"cut/{name}"
+
+
+def item_label(it):
+    if it["cat"] == "acc":
+        return {"bag": "bag", "jewelry": "jewelry", "scarf": "muffler"}.get(it.get("sub"), "acc")
+    return {"outer": "outer", "top": "top", "bottom": "bottom", "shoes": "shoes"}[it["cat"]]
+
+
+def board(d, o, idx, prefix, char):
+    """잡지 룩북처럼: 왼쪽에 크게 입은 캐릭터, 오른쪽 세로 칸에 옷 하나씩(종류 · 누끼 · 짧은 설명)."""
+    order = {"outer": 0, "top": 1, "bottom": 2, "shoes": 3, "acc": 4}
+    its = sorted(o["items"], key=lambda x: (order[CLOSET[x["id"]]["cat"]], CLOSET[x["id"]].get("sub") == "jewelry"))
+    main = [CLOSET[x["id"]] for x in its if CLOSET[x["id"]]["cat"] in ("outer", "top", "bottom")]
+    colors = list(dict.fromkeys(c.get("color") for c in main if c.get("color") in COLOR_HEX))[:3]
+    sw = "".join(f'<span class="swatch"><i style="background:{COLOR_HEX[c]}"></i><em>{c.capitalize()}</em></span>' for c in colors)
+    formal = sum(c.get("formal", 2) for c in main) / max(1, len(main))
+    kw = o.get("keywords") or (["SMART", "CLEAN", "CLASSIC"] if formal >= 3 else
+                               ["SIMPLE", "CLEAN", "MONOTONE"] if set(colors) <= NEUTRAL else ["SIMPLE", "CLEAN", "MODERN"])
+    n = len(its)
+    notes = n <= 4  # 칸이 많으면 설명은 아래 목록에만 둔다(보드는 그림을 크게)
+    imgh = max(10.0, 150 / n - (12 if notes else 7))  # 칸 수에 맞춰 옷 그림 높이(cqw)를 정해 캐릭터 키와 맞춘다
+    cells = ""
+    for x in its:
+        c = CLOSET[x["id"]]
+        small = c["cat"] == "acc" and c.get("sub") == "jewelry"
+        cells += (f'<li{" class=small" if small else ""}><span class="bl">{item_label(c)}</span>'
+                  f'<img src="{prefix}{cut_png(c["id"])}" alt="{e(c["name"])}" loading="lazy" style="max-height:{imgh * (0.45 if small else 1):.1f}cqw">'
+                  f'<span class="bc">「{e((c.get("brand") or "") + " " + (c.get("acloset_cat") or PART[c["cat"]]))}」'
+                  + (f'<small>{e(x["note"])}</small>' if notes and x.get("note") else "") + "</span></li>")
+    return (f'<figure class="board"><div class="bhead"><div class="lk"><span class="lkn">LOOK{idx + 1}</span>'
+            f'<span class="dash"></span><span class="kw">{"<br>".join(kw)}</span></div><div class="sws">{sw}</div></div>'
+            f'<div class="bchar">{char}</div><ol class="bitems">{cells}</ol></figure>')
+
+
 def load_days():
     out = []
     for d in sorted(DAYS.iterdir(), reverse=True):
@@ -274,6 +328,26 @@ footer { font-size:12px; color:var(--muted); }
 .avatar { background:#fff; border-radius:12px; overflow:hidden; display:flex; align-items:center; }
 .avatar svg { width:100%; height:auto; display:block; }
 .avatar .charimg { width:100%; height:auto; aspect-ratio:375/1000; object-fit:contain; display:block; border-radius:0; }
+/* 룩북 보드: 왼쪽 캐릭터 크게, 오른쪽 세로 칸에 옷(종류 · 누끼 · 설명) */
+.board { margin:0; container-type:inline-size; display:grid; grid-template-columns:minmax(0,57fr) minmax(0,43fr); grid-template-rows:auto 1fr;
+  background:#ecebe8; color:#2b2926; border-radius:12px; overflow:hidden; padding:4cqw 3cqw 3cqw 4cqw; column-gap:1cqw; }
+.board .bhead { grid-column:1/-1; display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:-6cqw; position:relative; z-index:1; }
+.board .lk { display:flex; flex-direction:column; gap:1.2cqw; }
+.board .lkn { font-family:"Helvetica Neue",Arial,sans-serif; font-weight:300; font-size:7cqw; letter-spacing:.04em; line-height:1; }
+.board .dash { width:5cqw; height:1px; background:#2b2926; }
+.board .kw { font-family:"Helvetica Neue",Arial,sans-serif; font-size:max(8px,1.7cqw); letter-spacing:.22em; line-height:2; }
+.board .sws { display:flex; gap:1.6cqw; }
+.board .swatch { display:flex; flex-direction:column; align-items:center; background:#fff; padding:.8cqw .8cqw .5cqw; box-shadow:0 1px 4px rgba(0,0,0,.12); }
+.board .swatch i { display:block; width:9cqw; height:8cqw; }
+.board .swatch em { font-style:normal; font-weight:700; font-size:max(8px,1.7cqw); padding-top:.4cqw; }
+.board .bchar { align-self:end; padding-top:5cqw; }
+.outfit .board .bchar img, .board .bchar svg { width:100%; height:auto; aspect-ratio:375/1000; object-fit:contain; display:block; background:transparent; border-radius:0; mix-blend-mode:multiply; }
+.board .bitems { list-style:none; margin:0; padding:14cqw 0 0; display:flex; flex-direction:column; justify-content:space-around; gap:2cqw; }
+.board .bitems li { display:flex; flex-direction:column; align-items:center; text-align:center; gap:.8cqw; }
+.board .bl { font-family:"Courier New",ui-monospace,monospace; font-weight:700; font-size:max(10px,2.6cqw); }
+.outfit .board .bitems img { width:auto; max-width:30cqw; aspect-ratio:auto; object-fit:contain; background:transparent; border-radius:0; filter:drop-shadow(0 .6cqw .8cqw rgba(40,30,20,.18)); }
+.board .bc { font-size:max(10px,1.9cqw); line-height:1.5; font-weight:500; max-width:38cqw; }
+.board .bc small { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:max(9px,1.7cqw); font-weight:400; color:#5f5a54; }
 @media (max-width:680px) { .outfit, .outfit.main, .outfit.sub { grid-template-columns:minmax(0,1fr); } .outfit.main { padding:10px; } .sub figure { max-width:260px; } }
 """
 
@@ -358,9 +432,7 @@ def outfit_block(d, o, idx, prefix):
     cimg = DOCS / "img" / "char" / f'{d["date"]}-{idx + 1}-{img_key(o)}.jpg'
     char = (f'<img class="charimg" src="{prefix}img/char/{cimg.name}" alt="코디를 입은 캐릭터 일러스트" loading="lazy">' if cimg.exists()
             else avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}'))
-    return (f'<article class="outfit main" data-i="{idx}"{hidden}><figure class="look"><div class="avatar">{char}</div>'
-            f'<div class="flat"><img src="{prefix}img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg?v={COLLAGE_V}" alt="{e(o["title"])} 코디" loading="lazy">'
-            f'<span class="lookno">LOOK {idx + 1:02d}</span>{flat_labels([it["id"] for it in o["items"]])}</div></figure>'
+    return (f'<article class="outfit main" data-i="{idx}"{hidden}>{board(d, o, idx, prefix, char)}'
             f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>'
             f'<ul class="items">{rows}</ul><button type="button" class="save" data-fav="{e(fav)}">이 코디 저장</button></div></article>')
 
