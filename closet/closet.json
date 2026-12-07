@@ -82,7 +82,8 @@
   "desc": "블랙 슬림 반팔티",
   "brand": "51퍼센트",
   "acloset_cat": "반팔 티셔츠",
-  "no_work": true
+  "no_work": true,
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "top-007",
@@ -122,7 +123,8 @@
   "desc": "블랙 립 긴팔티",
   "brand": "51퍼센트",
   "acloset_cat": "긴팔 티",
-  "no_work": true
+  "no_work": true,
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "top-010",
@@ -1510,7 +1512,8 @@
   "warmth": 2,
   "desc": "크림 캐시미어 100% 모크넥 니트 (XXL). 아주 얇아서 안에 화이트 티를 받쳐 입어야 함. 블레이저·코트 이너로 좋음",
   "brand": "더니트컴퍼니",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 크림)"
  },
  {
   "id": "bottom-001",
@@ -1523,7 +1526,8 @@
   "warmth": 2,
   "desc": "베이지 와이드 치노",
   "brand": "그라미치",
-  "acloset_cat": "긴바지"
+  "acloset_cat": "긴바지",
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "bottom-002",
@@ -1537,7 +1541,8 @@
   "desc": "블랙 투턱 와이드 슬랙스",
   "brand": "유스",
   "acloset_cat": "정장바지",
-  "exclude": "on_hold"
+  "exclude": "on_hold",
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "bottom-003",
@@ -2177,7 +2182,8 @@
   "desc": "워시드 그레이 트랙 와이드 팬츠",
   "brand": "JUUN.J",
   "acloset_cat": "트레이닝 바지",
-  "exclude": "sport"
+  "exclude": "sport",
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "bottom-050",
@@ -2300,7 +2306,8 @@
   "warmth": 2,
   "desc": "라이트그레이 후드 집업",
   "brand": "폴로 랄프 로렌",
-  "acloset_cat": "후드 집업"
+  "acloset_cat": "후드 집업",
+  "photo": "제품 사진(무신사 폴로 플리스 풀 지퍼 후디, 실물보다 밝게 보일 수 있음)"
  },
  {
   "id": "outer-002",
@@ -2313,7 +2320,8 @@
   "warmth": 2,
   "desc": "블랙 후드 집업",
   "brand": "폴로 랄프 로렌",
-  "acloset_cat": "후드 집업"
+  "acloset_cat": "후드 집업",
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "outer-003",
@@ -2353,7 +2361,8 @@
   "warmth": 3,
   "desc": "블랙 후드 패딩 파카",
   "brand": "지오송지오",
-  "acloset_cat": "패딩"
+  "acloset_cat": "패딩",
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "outer-006",
@@ -3150,7 +3159,8 @@
   "rain_ok": false,
   "desc": "다크브라운 스웨이드 슬립온",
   "brand": "로맨틱무브",
-  "acloset_cat": "슬립온"
+  "acloset_cat": "슬립온",
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "shoes-002",
@@ -3230,7 +3240,8 @@
   "desc": "화이트블루 테니스화",
   "brand": "ASICS",
   "acloset_cat": "운동화",
-  "work_low": true
+  "work_low": true,
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-008",
@@ -3243,7 +3254,8 @@
   "desc": "블랙 트레일 러닝화",
   "brand": "SALOMON",
   "acloset_cat": "운동화",
-  "work_low": true
+  "work_low": true,
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-009",
@@ -3256,7 +3268,8 @@
   "desc": "블랙 러닝화",
   "brand": "BROOKS",
   "acloset_cat": "운동화",
-  "work_low": true
+  "work_low": true,
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-010",
@@ -3269,7 +3282,8 @@
   "desc": "그레이 트레이닝화",
   "brand": "NIKE",
   "acloset_cat": "운동화",
-  "work_low": true
+  "work_low": true,
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-011",
@@ -3281,7 +3295,8 @@
   "rain_ok": false,
   "desc": "화이트 캔버스 스니커즈",
   "brand": "VANS",
-  "acloset_cat": "스니커즈"
+  "acloset_cat": "스니커즈",
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-012",
@@ -3293,7 +3308,8 @@
   "rain_ok": true,
   "desc": "화이트 삼바 스니커즈",
   "brand": "ADIDAS",
-  "acloset_cat": "스니커즈"
+  "acloset_cat": "스니커즈",
+  "photo": "공식 제품 사진(adidas Samba OG B75806)"
  },
  {
   "id": "shoes-013",
@@ -3305,7 +3321,8 @@
   "rain_ok": false,
   "desc": "브라운 스웨이드 저먼 트레이너 (2)",
   "brand": "PEMONT",
-  "acloset_cat": "스니커즈"
+  "acloset_cat": "스니커즈",
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-014",
@@ -3317,7 +3334,8 @@
   "rain_ok": false,
   "desc": "블랙 니트 슬립온",
   "brand": "SKECHERS",
-  "acloset_cat": "슬립온"
+  "acloset_cat": "슬립온",
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-015",
@@ -3329,7 +3347,8 @@
   "rain_ok": true,
   "desc": "화이트 레더 저먼 트레이너",
   "brand": "",
-  "acloset_cat": "스니커즈"
+  "acloset_cat": "스니커즈",
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-016",
@@ -3344,7 +3363,8 @@
   "acloset_cat": "구두",
   "work_low": true,
   "exclude": "on_hold",
-  "no_work": true
+  "no_work": true,
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-017",
@@ -3358,7 +3378,8 @@
   "brand": "Loake",
   "acloset_cat": "구두",
   "work_low": true,
-  "no_work": true
+  "no_work": true,
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-018",
@@ -3371,7 +3392,8 @@
   "desc": "블랙 페니 로퍼 (Haruta)",
   "brand": "HARUTA",
   "acloset_cat": "로퍼",
-  "no_work": true
+  "no_work": true,
+  "photo": "제품 사진(HARUTA 906, Front General Store)"
  },
  {
   "id": "shoes-019",
@@ -3423,7 +3445,8 @@
   "brand": "DR. MARTENS",
   "acloset_cat": "구두",
   "work_low": true,
-  "no_work": true
+  "no_work": true,
+  "photo": "내 사진에서 손을 지움(자동)"
  },
  {
   "id": "shoes-023",
@@ -3583,7 +3606,8 @@
   "desc": "차콜 핀스트라이프 투턱 와이드 슬랙스 (Slacks Product. 72)",
   "brand": "ADER ERROR",
   "acloset_cat": "정장바지",
-  "low_priority": true
+  "low_priority": true,
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
  },
  {
   "id": "top-115",
@@ -3609,7 +3633,8 @@
   "warmth": 2,
   "desc": "블랙 캐시미어 100% 모크넥 니트 (XXL). 아주 얇아서 안에 티를 받쳐 입어야 함. 블레이저·코트 이너로 좋음",
   "brand": "더니트컴퍼니",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 블랙)"
  },
  {
   "id": "top-117",
