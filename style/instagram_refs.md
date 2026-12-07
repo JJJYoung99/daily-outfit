@@ -14,4 +14,18 @@
 | pd_daily__toon | https://www.instagram.com/pd_daily__toon/ | 2026-12-01 | 캐릭터 일러스트 그림체 |
 
 ## 비슷해서 함께 학습한 계정
-(학습하면서 추가)
+자세한 공식과 게시물 링크는 `style/instagram_study.md`에 있어요.
+
+| 계정 | 링크 | 왜 비슷한지 | 학습일 |
+|---|---|---|---|
+| lookple.archive | https://www.instagram.com/lookple.archive/ | 니트+와이드+큰 블랙 가방+블랙 더비 플랫레이. 카라·티 1cm 레이어드, 한 색 포인트. 가장 가까움 (AI 이미지 표시) | 2026-12-08 |
+| shop_aind | https://www.instagram.com/shop_aind/ | 아인드 "Minimal & Formal". 바지는 거의 블랙 턱 와이드 고정, 상의만 바꿈. 일러스트 컷이 owncolor와 같은 형식 | 2026-12-08 |
+| ehae_um | https://www.instagram.com/ehae_um/ | 롱코트+니트 한 장(와인·올리브·네이비)+블랙 투턱 와이드+블랙 토트+더비 공식 반복 | 2026-12-08 |
+| doit_avoir_hj | https://www.instagram.com/doit_avoir_hj/ | 3색(베이스·중간·포인트) 색조합 보드. 하의는 전부 풀링 와이드·벌룬 | 2026-12-08 |
+| into_cloth_ing | https://www.instagram.com/into_cloth_ing/ | 차콜·블랙 롱코트+버건디/네이비 니트+핀턱 와이드 플랫레이. 셔츠 카라·티 2cm 노출. 스트릿 컷은 제외 (AI 이미지 표시) | 2026-12-08 |
+| noifnod_official | https://www.instagram.com/noifnod_official/ | 블랙 롱코트·브라운 레더 블루종+니트+와이드 일러스트, 아이템 이름과 색칩을 같이 적음 | 2026-12-08 |
+| d_och_ | https://www.instagram.com/d_och_/ | 커브드·벌룬 핏 전문(도흐). 브라운 V넥+티, 그레이 롱코트+블랙 커브드 데님+더비+실버 | 2026-12-08 |
+| moom_moo_ | https://www.instagram.com/moom_moo_/ | 실착. 블랙·차콜 아우터+회색 이너+연청/차콜 와이드, 포인트는 머플러 한 색 | 2026-12-08 |
+| vaidoh.gun | https://www.instagram.com/vaidoh.gun/ | 실착. 브라운·올리브 한 색+차콜·블랙 하의, 회색 머플러, 큰 가죽 토트 | 2026-12-08 |
+| jinwoobaee | https://www.instagram.com/jinwoobaee/ | 실착. 블랙 롱코트+블랙 이너+블랙 와이드 롱 실루엣, 셔츠+타이 격식 버전 | 2026-12-08 |
+| dou_beu | https://www.instagram.com/dou_beu/ | 실착, 적합도 중간. 그레이 더블 피코트·브라운 체크 재킷+큰 블랙 가죽 가방. 데님·스트릿 컷은 제외 | 2026-12-08 |
