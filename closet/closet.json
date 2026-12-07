@@ -1588,16 +1588,15 @@
  {
   "id": "bottom-006",
   "cat": "bottom",
-  "name": "시도 브라운 투턱 정장바지",
+  "name": "시도 다크브라운 투턱 바지",
   "sub": "slacks",
-  "color": "brown",
+  "color": "darkbrown",
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "브라운 투턱 벌룬 팬츠",
+  "desc": "다크브라운 코튼 투턱 벌룬 팬츠. 사진은 올리브 기운이지만 실제는 짙은 초콜릿 브라운",
   "brand": "시도",
-  "acloset_cat": "정장바지",
-  "low_priority": true
+  "acloset_cat": "정장바지"
  },
  {
   "id": "bottom-007",
