@@ -1,142 +1,107 @@
 [
  {
-  "id": "wish-1",
-  "cat": "top",
-  "sub": "knit",
-  "color": "navy",
-  "name": "포터리 Classic Polo Knit 다크네이비 (품절 → 캐시미어 컴팩트 폴로 블랙 5로 대체 주문)",
-  "brand": "POTTERY",
-  "acloset_cat": "카라 니트",
-  "price": "189,000원",
-  "shop": "코오롱몰",
-  "url": "https://www.kolonmall.com/Brands/pottery/Product/K1771906159076015NO01",
-  "why": "참고 계정 하객룩 LOOK 3의 바로 그 옷이에요. 지금 카라 니트는 차콜뿐이라 '색 한 군데' 포인트를 못 만들어요. 네이비 카라 니트 하나면 브라운·블랙·그레이 바지 어디에나 붙고, 갖고 계신 POTTERY 차콜 폴로 니트와 같은 브랜드라 핏 걱정이 적어요. 소재가 레이온 62·폴리 38이라 따갑지 않지만 보온은 약해서 코트 안에 입는 용도예요. 사이즈 5 추천.",
+  "id": "wish-4",
+  "cat": "acc",
+  "sub": "tie",
+  "color": "black",
+  "name": "쿠어 실크 새틴 타이 블랙",
+  "brand": "쿠어",
+  "acloset_cat": "넥타이",
+  "price": "45,000원 (정가 50,000원, 10% 할인)",
+  "shop": "쿠어 공식몰",
+  "url": "https://coor.kr/product/detail.html?product_no=3258",
+  "why": "다시 학습한 참고 계정에서 '없는 것' 1순위예요. owncolor.kr 4개 게시물과 solito_wd에 반복해서 나오고, 핀터레스트 '카디건 + 타이'에서도 계속 보여요. 갖고 계신 화이트 셔츠·카디건·코트에 이것 하나만 더하면 '너무 기본적'인 룩이 바로 프레피하고 격식 있는 룩이 돼요. 상세페이지 확인: 실크 100%, 폭 5.5cm 슬림, 총장 150cm, 은은한 광택, 블랙 솔리드.",
   "looks": [
    {
-    "title": "LOOK 3 재현 — 네이비 카라 니트 + 브라운 바지 + 블랙 로퍼",
-    "why": "참고 계정 LOOK 3 그대로 아우터 없이 니트 + 바지로 보여줘요. 상의 네이비, 하의 브라운으로 색을 한 군데씩만 쓰고 신발·가방은 블랙. 추우면 TIME HOMME 블랙 숏 코트를 걸쳐요.",
+    "title": "owncolor 공식 1 — 블랙 롱코트 + 화이트 셔츠 + 블랙 타이 + 블랙 와이드",
+    "why": "owncolor.kr DgPA_FdkoO2 3번, DgUyMhVDzpn과 같은 구성이에요. RECTO 블랙 발마칸 안에 POTTERY 화이트 셔츠와 블랙 타이를 매요. 신발은 블랙 더비예요. 약속 날 입는 룩이에요.",
     "items": [
-     "wish-1",
-     "bottom-037",
-     "shoes-005",
-     "acc-003",
-     "acc-004"
+     "wish-4",
+     "outer-026",
+     "top-010",
+     "bottom-027",
+     "shoes-022"
     ]
    },
    {
-    "title": "겨울 코트 룩 — 그레이 코트 + 네이비 카라 니트 + 블랙 와이드",
-    "why": "그레이 롱코트 안에 네이비 니트 하나만 색. 블랙 와이드 바지와 블랙 더비로 아래를 묶어요.",
+    "title": "핀터레스트 공식 5 — 블랙 V넥 카디건 + 화이트 셔츠 + 블랙 타이 + 차콜 와이드",
+    "why": "'카디건 + 셔츠 + 타이' 니트 프레피예요. LMOOD 블랙 V넥 카디건 단추를 채우고 타이를 V로 보이게 해요. 하의는 차콜, 신발은 블랙 로퍼예요. 출근할 때도 입을 수 있어요.",
     "items": [
-     "wish-1",
-     "outer-004",
-     "bottom-027",
-     "shoes-022",
-     "acc-003"
+     "wish-4",
+     "outer-055",
+     "top-010",
+     "bottom-046",
+     "shoes-018"
     ]
    }
   ],
   "refs": [
    {
-    "url": "https://www.instagram.com/p/DeL1dKYTRXa/",
-    "label": "@whtwilludo_o · 캐주얼한 하객룩 5가지 — 세 번째 룩(네이비 카라 니트 + 브라운 투턱 + 블랙 로퍼)"
+    "url": "https://www.instagram.com/p/DgPA_FdkoO2/",
+    "label": "@owncolor.kr · 3번: 블랙 롱코트 + 화이트 셔츠 + 블랙 타이 + 블랙 와이드"
+   },
+   {
+    "url": "https://www.instagram.com/p/DgUyMhVDzpn/",
+    "label": "@owncolor.kr · 차콜 벨티드 더블코트 + 화이트 셔츠 + 블랙 타이 + 블랙 와이드"
+   },
+   {
+    "url": "https://www.instagram.com/p/Dgme35YkofW/",
+    "label": "@solito_wd · 2번: 블랙 크롭 재킷 + 화이트 셔츠 + 블랙 타이 + 블랙 와이드"
+   },
+   {
+    "url": "https://www.pinterest.com/ideas/cardigan-tie-outfit-men/905843617566/",
+    "label": "Pinterest · cardigan tie outfit men (카디건 + 셔츠 + 타이)"
    }
   ]
  },
  {
-  "id": "wish-2",
+  "id": "wish-5",
   "cat": "top",
   "sub": "knit",
-  "color": "brown",
-  "name": "포터리 Cashmere Compact Crewneck Knit 레드브라운",
+  "color": "purple",
+  "name": "포터리 Cashmere Compact Crewneck Knit 퍼플",
   "brand": "POTTERY",
   "acloset_cat": "캐시미어 크루넥 니트",
-  "price": "269,100원 (정가 299,000원, 10% 할인 표시)",
-  "shop": "코오롱몰",
-  "url": "https://www.kolonmall.com/Product/K1788793452950031NO01",
-  "why": "참고 계정 LOOK 4(브라운 니트 + 블랙 투턱 와이드)와 LOOK 모음의 '브라운 니트 + 베이지·블랙 바지'가 자주 나와요. 옷장에 브라운 풀오버 니트가 없어요. 처음 고른 Classic Crewneck(레이온·폴리)보다 울 70·캐시미어 30이라 따뜻하고 결이 고급스러워요. 레드브라운은 버건디 기운이 살짝 도는 브라운이라 레퍼런스의 브라운·버건디 포인트를 한 벌로 겸해요. 사이즈 5 추천.",
+  "price": "299,000원",
+  "shop": "코오롱몰(포터리 공식관)",
+  "url": "https://www.kolonmall.com/Brands/pottery/Product/K1788793439311043NO01",
+  "why": "'채도 있는 포인트 한 색'이에요. 옷장에 퍼플·보라가 하나도 없어요. 레퍼런스: 해피가이정호 LOOK5(헤더 바이올렛)·LOOK6(퍼플 그레이 숏코트), shop_mildmarket FORMULA 03(딥퍼플). 장바구니의 레드브라운과 같은 모델이라 사이즈는 이미 확인한 5예요. 상세페이지 확인: 긴소매, 울·캐시미어, 라운드넥, 릴랙스핏. 사진상 색은 가지색에 가까운 딥퍼플이에요. 장바구니의 레드브라운은 사진상 거의 다크브라운이라 포인트가 약하니, 크루넥은 이 색으로 바꾸시길 추천해요.",
   "looks": [
    {
-    "title": "LOOK 4 재현 — 브라운 니트 + 블랙 와이드 + 블랙 더비",
-    "why": "바지·신발·가방을 블랙으로 두고 브라운 니트 하나로 온도를 올려요. 밑단으로 흰 티가 1cm만 보이게. 겉에는 RECTO 블랙 발마칸을 걸치면 돼요.",
+    "title": "해피가이 공식 4 — 블랙 숏코트 + 퍼플 크루 + 셔츠 카라 + 인디고 와이드 데님 + 블랙 로퍼",
+    "why": "울 숏코트 + 색 니트 한 장 + 인디고 계열 와이드 데님 공식이에요. 퍼플 니트 위로 흰 셔츠 카라만 꺼내면 프레피해져요. 색은 퍼플 한 곳이고 데님이 소재 대비를 줘요.",
     "items": [
-     "wish-2",
-     "bottom-027",
-     "shoes-022",
-     "acc-003"
+     "wish-5",
+     "outer-028",
+     "top-010",
+     "bottom-024",
+     "shoes-018"
     ]
    },
    {
-    "title": "일상 — 블랙 레더 봄버 + 브라운 니트 + 워시드 데님",
-    "why": "짧은 레더 점퍼 + 니트 + 워시드 그레이블루 데님, 참고 계정 겨울 일상 공식 그대로예요.",
+    "title": "owncolor 공식 2 응용 — 그레이 헤링본 코트 + 퍼플 크루 + 블랙 와이드 + 블랙 더비",
+    "why": "롱코트 안 이너를 버건디 대신 퍼플로 바꾼 버전이에요. RECTO 그레이 헤링본이 질감을 주고, 니트 밑단으로 흰 티 1cm를 보이게 해요.",
     "items": [
-     "wish-2",
-     "outer-039",
-     "bottom-028",
-     "shoes-022",
-     "acc-001"
-    ]
-   }
-  ],
-  "refs": [
-   {
-    "url": "https://www.instagram.com/p/DSmhSh_klzs/",
-    "label": "@whtwilludo_o · LOOK 모음 — 브라운 크루넥 니트 + 베이지 커브드"
-   },
-   {
-    "url": "https://www.instagram.com/p/DeL1dKYTRXa/",
-    "label": "@whtwilludo_o · 하객룩 5가지 — 네 번째 룩(브라운 니트 + 블랙 투턱 와이드)"
-   }
-  ]
- },
- {
-  "id": "wish-3",
-  "cat": "outer",
-  "sub": "jacket",
-  "color": "darkbrown",
-  "name": "쿠어 스탠드 카라 코튼 워시드 점퍼 다크브라운",
-  "brand": "쿠어",
-  "acloset_cat": "블루종",
-  "price": "270,000원 (정가 300,000원, 10% 할인)",
-  "shop": "쿠어 공식몰",
-  "url": "https://coor.kr/product/detail.html?product_no=4058",
-  "why": "참고 계정 공통 규칙 7번 '숏 아우터는 블루종, 브라운 스웨이드·레더·다크 울'에서 옷장에 비어 있는 칸이 브라운이에요(차콜 숏 재킷은 쿠어 워크·JUUN.J 해링턴이 이미 있음). 이 점퍼는 L 실측이 어깨 56·가슴 67.5·총장 68.5라 기준(어깨 50↑, 총장 68–72)에 맞고, 크롭이 아니에요. 밑단은 밴딩 없이 스냅 여밈이에요. 다만 소재가 얇은 코튼 립스탑(안감 체크 코튼)이라 한겨울엔 니트를 꼭 받쳐 입어야 하고, 지퍼 고리에 작은 COOR 로고가 있어요. 공식 사진상 색은 순수 다크브라운보다 카키 기운이 도는 브라운이에요(어나더오피스 올리브·쿠어 카키 바지와 겹치니 같이 입지 마세요). 사이즈 L 추천.",
-  "looks": [
-   {
-    "title": "lookple 재현 — 다크브라운 블루종 + 블랙 니트 + 블랙 와이드 + 블랙 더비",
-    "why": "@lookple.archive 공식 그대로예요. 블루종만 브라운, 나머지는 전부 블랙이에요. 니트 밑으로 흰 티를 1cm 보이게 하고 르메르 호보를 들어요.",
-    "items": [
-     "wish-3",
-     "top-029",
+     "wish-5",
+     "outer-024",
      "top-070",
      "bottom-027",
-     "shoes-022",
-     "acc-003"
-    ]
-   },
-   {
-    "title": "lookple 재현 2 — 브라운 블루종 + 블랙 케이블 니트 + 크림 와이드",
-    "why": "상·하 명암 반대 규칙이에요. 하의를 크림으로 밝게 두고 위는 브라운·블랙으로 어둡게 눌러요. 신발은 블랙 로퍼예요.",
-    "items": [
-     "wish-3",
-     "top-020",
-     "bottom-018",
-     "shoes-018",
-     "acc-003"
+     "shoes-022"
     ]
    }
   ],
   "refs": [
    {
-    "url": "https://www.instagram.com/p/DgXIQ4dk0mx/",
-    "label": "@lookple.archive · 다크브라운 울 블루종 + 블랙 니트 + 블랙 와이드 + 블랙 더비"
+    "url": "https://www.instagram.com/p/Dgj0IT2khxq/",
+    "label": "@shop_mildmarket · FORMULA 03: 딥퍼플 니트 + 네이비 와이드('컬러 하나로 분위기 바꾸는 공식')"
    },
    {
-    "url": "https://www.instagram.com/p/DgKNqvOk5xi/",
-    "label": "@lookple.archive · 브라운 스웨이드 블루종 + 블랙 터틀넥 + 크림 투턱 와이드"
+    "url": "https://www.instagram.com/p/DgPaosmNsDn/",
+    "label": "@happy_guy_fashion · 퍼플 그레이 울 숏코트 + 셔츠 + V넥 + 체리레드 더비"
    },
    {
-    "url": "https://www.instagram.com/p/Dfy9gYuo1Ck/",
-    "label": "@noifnod_official · 브라운 레더 블루종 + 블랙 니트 + 화이트 와이드"
+    "url": "https://www.youtube.com/watch?v=F27TrhnqcHY",
+    "label": "YouTube 해피가이정호 · LOOK5 네이비 블루종 + 헤더 바이올렛 하이넥 + 스모키 블루 데님"
    }
   ]
  }
