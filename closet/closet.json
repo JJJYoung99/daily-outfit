@@ -430,28 +430,29 @@
  {
   "id": "top-032",
   "cat": "top",
-  "name": "artifact 블랙 브이넥 니트",
-  "sub": "knit",
-  "color": "black",
-  "formal": 2,
-  "sleeve": "l",
-  "warmth": 2,
-  "desc": "블랙 브이넥 니트",
-  "brand": "artifact",
-  "acloset_cat": "니트"
- },
- {
-  "id": "top-033",
-  "cat": "top",
   "name": "ART IF ACTS 블랙 브이넥 니트",
   "sub": "knit",
   "color": "black",
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 브이넥 니트 (2)",
+  "desc": "블랙 브이넥 니트 (네이비 top-033과 같은 제품 다른 색)",
   "brand": "ART IF ACTS",
   "acloset_cat": "니트"
+ },
+ {
+  "id": "top-033",
+  "cat": "top",
+  "name": "ART IF ACTS 네이비 브이넥 니트",
+  "sub": "knit",
+  "color": "navy",
+  "formal": 2,
+  "sleeve": "l",
+  "warmth": 2,
+  "desc": "아주 짙은 네이비 브이넥 니트 (사진은 거의 블랙으로 보임, 사용자 확인 2026-12-08)",
+  "brand": "ART IF ACTS",
+  "acloset_cat": "니트",
+  "detail": "very dark navy blue V-neck knit sweater (clearly navy, not black)"
  },
  {
   "id": "top-034",
