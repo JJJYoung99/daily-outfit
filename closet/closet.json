@@ -508,15 +508,16 @@
  {
   "id": "top-038",
   "cat": "top",
-  "name": "LEARVE 화이트 셔츠",
+  "name": "LEARVE 아이보리 셔츠",
   "sub": "shirt",
-  "color": "white",
+  "color": "ivory",
   "formal": 3,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "화이트 셔츠 (히든버튼)",
+  "desc": "아이보리(베이지 기운) 셔츠 (히든버튼). 핏이 많이 붙어 지금은 쉬는 옷",
   "brand": "LEARVE",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "exclude": "on_hold"
  },
  {
   "id": "top-039",
