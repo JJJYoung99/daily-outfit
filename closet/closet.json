@@ -2988,10 +2988,10 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "블랙 나일론 카라 집업 재킷. 사이즈가 3–4XL급으로 매우 큼(사용자 확인 12/8) — 기장이 길고(엉덩이 아래) 어깨가 아주 넓은 완전 오버핏. 니트·셔츠 레이어드 OK. 해링턴 아님",
+  "desc": "블랙 나일론 카라 집업 재킷. 3XL급으로 큼(사용자 확인 12/8) — 기장은 엉덩이를 덮는 정도, 어깨가 넓은 드롭숄더 오버핏. 니트·셔츠 레이어드 OK. 해링턴 아님",
   "brand": "JUUN.J",
   "acloset_cat": "재킷",
-  "detail": "black nylon zip-up jacket with shirt collar, EXTREMELY oversized like a 4XL on the wearer: very long body with the hem falling well below the hips to the upper thigh (no elastic gathered waistband, hem hangs straight), very wide boxy shoulders with seams dropped far down the upper arms, roomy wide body, long sleeves bunching at the wrists"
+  "detail": "black nylon zip-up jacket with shirt collar, very oversized like a 3XL on the wearer: hem covering the hips (just below the seat, not thigh-length), hem hangs straight with no gathered waistband, wide boxy shoulders with seams dropped onto the upper arms, roomy body, sleeves slightly bunching at the wrists"
  },
  {
   "id": "outer-052",
@@ -3654,5 +3654,21 @@
   "desc": "오트밀(그레이 기운 베이지) 울 혼방 리브 모크넥 스웨터 (RICHARD MOCK NECK SWEATER, 사이즈 4). 컴포트 핏, 새들 소매, 두께감 있는 골지",
   "brand": "siiido",
   "acloset_cat": "니트"
+ },
+ {
+  "id": "top-118",
+  "cat": "top",
+  "name": "MANGO 네이비 메리노 폴로 니트",
+  "sub": "knit",
+  "color": "navy",
+  "formal": 2,
+  "sleeve": "l",
+  "warmth": 2,
+  "desc": "쿨 다크 네이비 메리노 울 100% 파인 게이지 긴팔 폴로 니트 (XXL, 같은 색 단추 3개, 로고 없음, 칼라가 힘 있게 섬). 피부가 민감해 안에 얇은 언더셔츠를 받쳐 입기",
+  "detail": "dark navy fine-gauge merino wool long-sleeve polo knit with a crisp flat collar and three same-color buttons, no logo, regular fit",
+  "brand": "MANGO",
+  "acloset_cat": "니트",
+  "photo": "공식 제품 사진(망고 47071372 네이비)",
+  "exclude": "not_arrived"
  }
 ]
