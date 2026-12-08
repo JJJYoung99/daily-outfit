@@ -2610,15 +2610,16 @@
  {
   "id": "outer-024",
   "cat": "outer",
-  "name": "RECTO 그레이 헤링본 코트",
+  "name": "RECTO 그레이 핸드메이드 코트",
   "sub": "coat",
   "color": "gray",
   "formal": 3,
   "sleeve": "l",
   "warmth": 3,
-  "desc": "그레이 헤링본 더블 코트",
+  "desc": "그레이 울 핸드메이드 롱코트. 헤링본 아님. 완전 오버핏, 약간 촤르르 떨어지지만 힘은 있는 편(사용자 확인 12/8) — 니트·셔츠 레이어드 OK",
   "brand": "RECTO",
-  "acloset_cat": "코트"
+  "acloset_cat": "코트",
+  "detail": "plain gray wool handmade long coat (no herringbone pattern), fully oversized with dropped shoulders, soft drape but holds its shape"
  },
  {
   "id": "outer-025",
