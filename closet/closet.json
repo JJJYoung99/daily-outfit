@@ -1513,9 +1513,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "다크네이비 체크 셔츠",
+  "desc": "파랑과 네이비 사이 색의 체크 셔츠(차콜 아님, 사용자 확인 12/9)",
   "brand": "파브레가",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "blue-navy check shirt (between royal blue and navy, clearly blue not charcoal)"
  },
  {
   "id": "top-109",
