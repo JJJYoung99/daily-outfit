@@ -765,7 +765,7 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "라이트블루 셔츠",
+  "desc": "라이트블루 셔츠. 노이어 블루 셔츠(top-058)와 같은 제품 다른 색으로 보임 — 소재가 흐물흐물함(사용자 확인 12/9)",
   "brand": "노이어",
   "acloset_cat": "셔츠",
   "no_layer_inside": true
@@ -775,14 +775,15 @@
   "cat": "top",
   "name": "노이어 블루 셔츠",
   "sub": "shirt",
-  "color": "blue",
+  "color": "navy",
   "formal": 2,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "블루 셔츠",
+  "desc": "블루 셔츠로 등록돼 있지만 실제 색은 다크네이비에 가까움(사용자 확인 12/9). 소재가 힘 없이 흐물흐물해서 셔츠 한 장으로 입는 메인 상의로는 비추",
   "brand": "노이어",
   "acloset_cat": "셔츠",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "detail": "dark navy (almost navy, not bright blue) soft limp drapey shirt"
  },
  {
   "id": "top-059",
