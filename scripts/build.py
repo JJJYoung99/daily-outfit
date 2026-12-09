@@ -157,7 +157,8 @@ COLOR_HEX = {"black": "#1d1d1f", "gray": "#8c8c8c", "white": "#f7f6f2", "charcoa
              "brown": "#6b4a33", "beige": "#d9ccb6", "lightblue": "#b9cfe4", "lightgray": "#cfcfcf", "ivory": "#f1ece0",
              "blue": "#3d5f9c", "darkbrown": "#3e2c22", "bluegray": "#7d8a99", "olive": "#6b6a3f", "greengray": "#8a917f",
              "silver": "#c0c0c4", "skyblue": "#a8cbe8", "red": "#9b2f2f", "cream": "#efe6d2", "khaki": "#a89b72",
-             "darkgreen": "#2f4a3a", "indigo": "#2c3560", "camel": "#b38a5a", "taupe": "#8b7d6f"}
+             "darkgreen": "#2f4a3a", "indigo": "#2c3560", "camel": "#b38a5a", "taupe": "#8b7d6f",
+             "darkgray": "#4a4a4d", "pink": "#c99aa3", "teal": "#5f7f80"}
 NEUTRAL = {"black", "gray", "white", "charcoal", "lightgray", "ivory", "silver", "cream", "beige", "navy"}
 
 

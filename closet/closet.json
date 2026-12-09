@@ -194,10 +194,10 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "네이비 그래픽 스웻셔츠",
+  "desc": "네이비 그래픽 스웻셔츠(사용자 확인 12/9: 네이비 맞음)",
   "brand": "FILLUMINATE",
   "acloset_cat": "맨투맨",
-  "detail": "washed charcoal-navy oversized sweatshirt with circular white flower graphic"
+  "detail": "navy oversized sweatshirt with circular white flower graphic"
  },
  {
   "id": "top-015",
@@ -293,9 +293,10 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 3,
-  "desc": "브라운 하프집 니트",
+  "desc": "브라운 하프집 니트(사용자 확인 12/9)",
   "brand": "NONBLANK",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "detail": "brown half-zip knit sweater, relaxed fit"
  },
  {
   "id": "top-022",
@@ -778,15 +779,16 @@
  {
   "id": "top-056",
   "cat": "top",
-  "name": "Millo Archive 레드 체크 셔츠",
+  "name": "Millo Archive 핑크 체크 셔츠",
   "sub": "shirt",
-  "color": "red",
+  "color": "pink",
   "formal": 1,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "레드 체크 셔츠",
+  "desc": "살짝 분홍빛 도는 체크 셔츠(레드로 등록돼 있었음, 사용자 확인 12/9)",
   "brand": "Millo Archive",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "muted dusty pink-toned small check shirt (soft rosy pink, not bright red)"
  },
  {
   "id": "top-057",
@@ -862,15 +864,16 @@
  {
   "id": "top-062",
   "cat": "top",
-  "name": "LEARVE 그린그레이 셔츠",
+  "name": "LEARVE 청록 그레이 셔츠",
   "sub": "shirt",
-  "color": "greengray",
+  "color": "teal",
   "formal": 2,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "그린그레이 셔츠",
+  "desc": "살짝 청록빛 도는 그레이 셔츠(사용자 확인 12/9)",
   "brand": "LEARVE",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "slate grey shirt with a subtle teal (blue-green) tint"
  },
  {
   "id": "top-063",
@@ -2879,15 +2882,16 @@
  {
   "id": "outer-037",
   "cat": "outer",
-  "name": "DRAW FIT 카키 재킷",
+  "name": "DRAW FIT 브라운 셔츠 재킷",
   "sub": "jacket",
-  "color": "khaki",
+  "color": "brown",
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "카키 셔츠 재킷",
+  "desc": "브라운에 가까운 셔츠 재킷(카키로 등록돼 있었음, 사용자 확인 12/9)",
   "brand": "DRAW FIT",
-  "acloset_cat": "재킷"
+  "acloset_cat": "재킷",
+  "detail": "brown (warm mid brown, not khaki or olive) cotton shirt jacket, relaxed fit"
  },
  {
   "id": "outer-038",
