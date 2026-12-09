@@ -17,28 +17,36 @@
   "outfits": [
     {
       "pick": true,
-      "title": "RECTO 블랙 레더 봄버 + 더니트컴퍼니 크림 캐시미어 모크넥 + MASION MINED 다크그린 벨벳 와이드 + 블랙 첼시 부츠",
-      "why": "'코트+니트+셔츠' 공식에서 벗어나 소재로 센스를 낸 저녁 코디예요. 매끈한 블랙 가죽, 부드러운 크림 캐시미어, 빛을 머금는 딥그린 벨벳까지 세 가지 질감이 겹쳐서, 색은 차분한데 단조롭지 않아요. 딥그린 벨벳 바지가 유일한 포인트이고, 조명 아래에서 은은하게 광이 나서 저녁 자리에 잘 맞아요. 크림 모크넥이 얼굴 가까이를 환하게 밝혀 줘요. 가죽 재킷이라 비에도 괜찮고, 첼시 부츠로 바지 밑단을 깔끔하게 정리했어요.",
+      "title": "IN SILENCE 블랙 롱코트 + TONYWACK 브라운 글렌체크 블레이저 + ART IF ACTS 블랙 브이넥 + POTTERY 화이트 셔츠 + GLW 블랙 와이드 데님 + 블랙 첼시 부츠",
+      "why": "참고 계정 공식 3을 그대로 옮긴 저녁 코디예요. solito_wd '2026 AW coordinate idea'(모카브라운 트위드 블레이저 + 블랙 이너 + 워시드 블랙 와이드 데님 + 블랙 첼시 부츠 + 블랙 가죽 가방)와 whtwilludo_o(브라운 트위드 블레이저 + 블랙 V넥 + 화이트 셔츠 + 와이드 데님 + 블랙 가죽 숄더백)가 바탕이에요. 밤 3°에 비가 와서, whtwilludo_o처럼 블랙 테일러드 롱코트를 위에 걸쳤어요. 코트를 열면 브라운 글렌체크 블레이저가 보이는 게 포인트이고, V넥 사이 화이트 셔츠 깃이 프레피 장치예요. 블레이저 × 니트 × 워시드 데님 × 가죽 가방으로 소재 대비도 들어가요. 갖고 계신 블랙 타이를 매면 owncolor 공식 1처럼 한 단계 더 차려입은 느낌이 나요.",
       "items": [
         {
-          "id": "outer-039",
-          "note": "블랙 레더 봄버, 지퍼는 열고 입어요. 밤엔 3°라 춥게 느껴지면 지퍼를 올려요"
+          "id": "top-010",
+          "note": "화이트 셔츠, 깃을 브이넥 위로 깔끔하게 펴요"
         },
         {
-          "id": "top-114",
-          "note": "크림 캐시미어 모크넥, 안에 얇은 화이트 티를 받쳐 입어요"
+          "id": "top-032",
+          "note": "블랙 브이넥 니트로 블레이저 안을 짙게 눌러 줘요"
         },
         {
-          "id": "bottom-012",
-          "note": "딥그린 벨벳 와이드가 이 코디의 포인트예요"
+          "id": "outer-033",
+          "note": "브라운 글렌체크 블레이저가 포인트예요. 실내에서 코트를 벗으면 이 룩이 돼요"
+        },
+        {
+          "id": "outer-025",
+          "note": "블랙 싱글 롱코트, 단추는 열어서 블레이저가 보이게 해요. 울이라 우산 챙겨요"
+        },
+        {
+          "id": "bottom-038",
+          "note": "워시드 블랙 와이드 데님, 레퍼런스와 같은 하의예요"
         },
         {
           "id": "shoes-024",
-          "note": "블랙 첼시 부츠, 비 오는 날에도 괜찮아요"
+          "note": "블랙 첼시 부츠, 비 와도 괜찮아요"
         },
         {
-          "id": "acc-004",
-          "note": "실버 반지 하나만"
+          "id": "acc-003",
+          "note": "르메르 블랙 호보백, 레퍼런스의 블랙 가죽 가방 역할이에요"
         }
       ]
     },
@@ -99,16 +107,24 @@
   ],
   "refs": [
     {
+      "label": "solito_wd · 2026 AW coordinate idea (브라운 트위드 블레이저 + 블랙 이너 + 블랙 와이드 데님)",
+      "url": "https://www.instagram.com/solito_wd/p/DgenVROif6r/"
+    },
+    {
+      "label": "whtwilludo_o · 브라운 트위드 블레이저 + 블랙 V넥 + 화이트 셔츠 + 와이드 데님",
+      "url": "https://www.instagram.com/whtwilludo_o/p/DgeUUmXHXLZ/"
+    },
+    {
+      "label": "whtwilludo_o · 블랙 테일러드 코트 + 큰 블랙 토트",
+      "url": "https://www.instagram.com/whtwilludo_o/p/DgaTcyqHV9o/"
+    },
+    {
       "label": "윤성욱(@whtwilludo_o) · 캐주얼한 하객룩 5가지",
       "url": "https://www.instagram.com/reel/DeL1dKYTRXa/"
     },
     {
       "label": "윤성욱(@whtwilludo_o) · 겨울 코트 하객룩",
       "url": "https://www.instagram.com/reel/DgbgHEJhsS-/"
-    },
-    {
-      "label": "마일드마켓(@shop_mildmarket) · 코트 안에 니트까지가 연말룩",
-      "url": "https://www.instagram.com/reel/DgHlYuGSDqu/"
     }
   ]
 }
