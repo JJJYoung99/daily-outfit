@@ -2047,18 +2047,17 @@
  {
   "id": "bottom-040",
   "cat": "bottom",
-  "name": "블랭크룸 다크브라운 투턱 정장바지",
+  "name": "블랭크룸 블랙 초콜릿 투턱 정장바지",
   "sub": "slacks",
   "color": "darkbrown",
   "formal": 3,
   "sleeve": "l",
-  "warmth": 1,
-  "desc": "아주 진한 다크브라운 투턱 슬랙스(차콜로 등록돼 있었지만 실제는 다크브라운, 사용자 확인 12/9). 핏은 세미오버 정도로 품이 아주 크지는 않음",
+  "warmth": 2,
+  "desc": "블랭크룸 MARTY TROUSERS_BLACK CHOCOLATE. 블랙에 가까운 아주 진한 초콜릿 브라운 투턱 세미와이드(허벅지 단면 36.5cm). 코튼·레이온 사계절 두께(사용자 확인 12/9)",
   "brand": "블랭크룸",
   "acloset_cat": "정장바지",
-  "season": "summer",
   "low_priority": true,
-  "detail": "very dark chocolate brown two-pleat slacks, semi-relaxed fit (not very wide), straight leg"
+  "detail": "near-black very dark chocolate brown two-pleat trousers, semi-wide relaxed straight leg (moderate width, not very wide)"
  },
  {
   "id": "bottom-041",
@@ -2090,18 +2089,16 @@
  {
   "id": "bottom-043",
   "cat": "bottom",
-  "name": "BEGIN 2.0.2 그레이 핀스트라이프 정장바지",
+  "name": "BEGIN 2.0.2 차콜 스트라이프 록 링크 팬츠",
   "sub": "slacks",
-  "color": "gray",
+  "color": "charcoal",
   "formal": 3,
   "sleeve": "l",
-  "warmth": 1,
-  "desc": "그레이 핀스트라이프 투턱 슬랙스. 품이 넉넉한 와이드 투턱 핏(사용자 확인 12/9)",
+  "warmth": 2,
+  "desc": "BEGIN 202 록 링크 팬츠 [차콜 스트라이프]. 진회색 바탕에 밝은 회색 핀스트라이프, 레이어드 투턱 볼륨 와이드(허벅지 단면 47~51cm로 아주 넓음, 사용자 확인 12/9). 500g/㎡ 고밀도 원단이라 가을·겨울용",
   "brand": "BEGIN 2.0.2",
   "acloset_cat": "정장바지",
-  "season": "summer",
-  "low_priority": true,
-  "detail": "gray pinstripe two-pleat wide slacks, roomy relaxed drape, full straight wide leg"
+  "detail": "charcoal (dark grey) slacks with thin light-grey pinstripes, layered double pleats, very wide voluminous straight leg with a lot of fabric, heavy dense fabric that drapes to the shoe"
  },
  {
   "id": "bottom-044",
@@ -2613,16 +2610,16 @@
  {
   "id": "outer-024",
   "cat": "outer",
-  "name": "RECTO 그레이 핸드메이드 코트",
+  "name": "RECTO 다크 멜란지 그레이 핸드메이드 더블 코트",
   "sub": "coat",
-  "color": "gray",
+  "color": "darkgray",
   "formal": 3,
   "sleeve": "l",
   "warmth": 3,
-  "desc": "그레이 울 핸드메이드 롱코트. 헤링본 아님. 아주 큰 오버핏으로 품이 매우 넉넉함(사용자 확인 12/9), 약간 촤르르 떨어지지만 힘 있음. 레이어드 OK",
+  "desc": "RECTO Kuse Oversized Coat. 짙은 멜란지 그레이(흑백 실이 섞인 다크그레이) 핸드메이드 기모 울 혼방(울68·나일론21·알파카11). 더블브레스티드 노치드 라펠, 무릎 아래 맥시 기장, 아주 큰 오버핏(사용자 확인 12/9). 탈착 벨트 있음",
   "brand": "RECTO",
   "acloset_cat": "코트",
-  "detail": "plain gray wool handmade long coat (no herringbone pattern), extremely oversized: very wide roomy body like two sizes up, dropped shoulders sitting well past the natural shoulder, long sleeves, soft drape but holds its shape"
+  "detail": "dark melange charcoal-grey (black and white yarns mixed, reads dark grey, not light grey) brushed handmade wool-alpaca coat, DOUBLE-BREASTED with notched lapels, maxi length below the knee, extremely oversized roomy body, dropped padded shoulders, soft heavy drape"
  },
  {
   "id": "outer-025",
