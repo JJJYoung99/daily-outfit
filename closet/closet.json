@@ -83,7 +83,8 @@
   "brand": "51퍼센트",
   "acloset_cat": "반팔 티셔츠",
   "no_work": true,
-  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)",
+  "detail": "black slim short-sleeve tee"
  },
  {
   "id": "top-007",
@@ -96,7 +97,8 @@
   "warmth": 1,
   "desc": "라이트블루 반팔 셔츠",
   "brand": "쿠어",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "pale light blue short-sleeve shirt with chest pocket"
  },
  {
   "id": "top-008",
@@ -109,7 +111,8 @@
   "warmth": 1,
   "desc": "블랙·화이트 긴팔티 세트",
   "brand": "미나브",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "black oversized long-sleeve tee"
  },
  {
   "id": "top-009",
@@ -124,7 +127,8 @@
   "brand": "51퍼센트",
   "acloset_cat": "긴팔 티",
   "no_work": true,
-  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)",
+  "detail": "black slim ribbed long-sleeve tee with small chest logo"
  },
  {
   "id": "top-010",
@@ -150,7 +154,8 @@
   "warmth": 1,
   "desc": "블랙 반팔티",
   "brand": "TONYWACK",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain black tee"
  },
  {
   "id": "top-012",
@@ -163,7 +168,8 @@
   "warmth": 1,
   "desc": "화이트 반팔티",
   "brand": "Millo Archive",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain white tee"
  },
  {
   "id": "top-013",
@@ -176,7 +182,8 @@
   "warmth": 1,
   "desc": "블랙 반팔티",
   "brand": "ZAVANAS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain black tee"
  },
  {
   "id": "top-014",
@@ -189,7 +196,8 @@
   "warmth": 2,
   "desc": "네이비 그래픽 스웻셔츠",
   "brand": "FILLUMINATE",
-  "acloset_cat": "맨투맨"
+  "acloset_cat": "맨투맨",
+  "detail": "washed charcoal-navy oversized sweatshirt with circular white flower graphic"
  },
  {
   "id": "top-015",
@@ -203,7 +211,8 @@
   "desc": "차콜 NYC 후디",
   "brand": "",
   "acloset_cat": "후드",
-  "low_priority": true
+  "low_priority": true,
+  "detail": "washed charcoal hoodie with cream NYC varsity lettering"
  },
  {
   "id": "top-016",
@@ -258,7 +267,8 @@
   "warmth": 1,
   "desc": "블랙 그래픽 긴팔티",
   "brand": "DUMBSTRUCK",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "black oversized long-sleeve tee with white chest logo"
  },
  {
   "id": "top-020",
@@ -296,10 +306,11 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "올리브 니트 가디건",
+  "desc": "TONYWACK Baby Alpaca Blend Crew Neck Cardigan (Burnt Olive). 메리노47·알파카29·나일론24, 짧은 기장, 생각보다 두툼함",
   "brand": "TONYWACK",
   "acloset_cat": "가디건",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "detail": "burnt olive (khaki-olive) crew-neck cardigan in baby alpaca-merino blend, short length, ribbed edges, off-center boutonniere button at upper chest, dark buttons"
  },
  {
   "id": "top-023",
@@ -312,7 +323,8 @@
   "warmth": 2,
   "desc": "라이트그레이 후디",
   "brand": "POLO RALPH LAUREN",
-  "acloset_cat": "후드"
+  "acloset_cat": "후드",
+  "detail": "light ash grey fleece hoodie with small navy pony logo"
  },
  {
   "id": "top-024",
@@ -325,7 +337,8 @@
   "warmth": 2,
   "desc": "블랙 후디",
   "brand": "POLO RALPH LAUREN",
-  "acloset_cat": "후드"
+  "acloset_cat": "후드",
+  "detail": "black fleece hoodie with small white pony logo"
  },
  {
   "id": "top-025",
@@ -338,7 +351,8 @@
   "warmth": 2,
   "desc": "올리브빛 딥그린 니트 (사용자 확인)",
   "brand": "브라운야드",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "detail": "dark olive deep-green (greyish olive) fine-gauge 100% extra-fine wool crewneck sweater, relaxed fit, dropped shoulders"
  },
  {
   "id": "top-026",
@@ -397,7 +411,8 @@
   "warmth": 2,
   "desc": "블랙 크루넥 니트",
   "brand": "브라운야드",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "detail": "black fine-gauge 100% merino wool crewneck sweater, relaxed fit, dropped shoulders"
  },
  {
   "id": "top-030",
@@ -425,7 +440,8 @@
   "brand": "ZARA",
   "acloset_cat": "니트",
   "casual_only": true,
-  "low_priority": true
+  "low_priority": true,
+  "detail": "medium grey marled (salt-and-pepper) crewneck sweater, regular fit"
  },
  {
   "id": "top-032",
@@ -465,7 +481,8 @@
   "warmth": 1,
   "desc": "그레이 반팔티",
   "brand": "TONYWACK",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "medium grey tee"
  },
  {
   "id": "top-035",
@@ -478,7 +495,8 @@
   "warmth": 1,
   "desc": "블랙 긴팔티",
   "brand": "ZAVANAS",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "black long-sleeve crewneck tee"
  },
  {
   "id": "top-036",
@@ -491,7 +509,8 @@
   "warmth": 1,
   "desc": "블루그레이 셔츠",
   "brand": "POTTERY",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "greyish dusty blue cotton typewriter shirt, relaxed fit, chest pocket, crisp"
  },
  {
   "id": "top-037",
@@ -531,7 +550,8 @@
   "warmth": 1,
   "desc": "화이트 핀스트라이프 셔츠",
   "brand": "쿠어",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "white shirt with fine grey multi pinstripes, oversized fit, mother-of-pearl buttons"
  },
  {
   "id": "top-040",
@@ -570,7 +590,8 @@
   "warmth": 1,
   "desc": "워시드 블랙 포켓 셔츠 (물 빠진 블랙)",
   "brand": "ART IF ACTS",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "washed faded black (charcoal-ish) cotton shirt with chest pocket, relaxed fit"
  },
  {
   "id": "top-043",
@@ -583,7 +604,8 @@
   "warmth": 1,
   "desc": "화이트 옥스퍼드 셔츠",
   "brand": "POLO RALPH LAUREN",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "white cotton oxford button-down shirt with small navy polo pony logo"
  },
  {
   "id": "top-044",
@@ -596,7 +618,8 @@
   "warmth": 1,
   "desc": "그레이 스트라이프 긴팔티",
   "brand": "siiido",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "fine charcoal-white pinstripe long-sleeve tee, appears medium grey"
  },
  {
   "id": "top-045",
@@ -609,7 +632,8 @@
   "warmth": 1,
   "desc": "블랙 긴팔티 (2)",
   "brand": "MINAV",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "black long-sleeve tee with side slits"
  },
  {
   "id": "top-046",
@@ -622,7 +646,8 @@
   "warmth": 1,
   "desc": "블랙 스트라이프 긴팔티",
   "brand": "JUUN.J",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "black long-sleeve tee with white double horizontal stripes, oversized"
  },
  {
   "id": "top-047",
@@ -635,7 +660,8 @@
   "warmth": 1,
   "desc": "차콜 헨리넥 긴팔",
   "brand": "ART IF ACTS",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "dark charcoal henley long-sleeve tee"
  },
  {
   "id": "top-048",
@@ -648,7 +674,8 @@
   "warmth": 1,
   "desc": "라이트그레이 링거 긴팔티",
   "brand": "ART IF ACTS",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "light grey ringer long-sleeve tee with charcoal neck and cuffs"
  },
  {
   "id": "top-049",
@@ -662,7 +689,8 @@
   "desc": "라이트그레이 긴팔티. 목이 넓어 댄디·크롭 느낌의 재킷(스웨이드 등)과 안 어울림(사용자 확인)",
   "brand": "AAA",
   "acloset_cat": "긴팔 티",
-  "low_priority": true
+  "low_priority": true,
+  "detail": "light grey long-sleeve tee with wide neckline"
  },
  {
   "id": "top-050",
@@ -675,7 +703,8 @@
   "warmth": 2,
   "desc": "스카이블루 스웻셔츠",
   "brand": "ZAVANAS",
-  "acloset_cat": "맨투맨"
+  "acloset_cat": "맨투맨",
+  "detail": "pale sky blue sweatshirt, relaxed fit"
  },
  {
   "id": "top-051",
@@ -688,7 +717,8 @@
   "warmth": 1,
   "desc": "차콜 폴로 긴팔",
   "brand": "siiido",
-  "acloset_cat": "카라 티"
+  "acloset_cat": "카라 티",
+  "detail": "charcoal long-sleeve polo-collar jersey top"
  },
  {
   "id": "top-052",
@@ -701,7 +731,8 @@
   "warmth": 1,
   "desc": "화이트 그래픽 긴팔티",
   "brand": "",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "white long-sleeve tee with small black graphic"
  },
  {
   "id": "top-053",
@@ -715,7 +746,8 @@
   "desc": "블랙 립 긴팔티 (2)",
   "brand": "51PERCENT",
   "acloset_cat": "긴팔 티",
-  "no_work": true
+  "no_work": true,
+  "detail": "black slim ribbed long-sleeve tee"
  },
  {
   "id": "top-054",
@@ -768,7 +800,8 @@
   "desc": "라이트블루 셔츠. 노이어 블루 셔츠(top-058)와 같은 제품 다른 색으로 보임 — 소재가 흐물흐물함(사용자 확인 12/9)",
   "brand": "노이어",
   "acloset_cat": "셔츠",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "detail": "pale light blue soft drapey shirt with concealed placket"
  },
  {
   "id": "top-058",
@@ -809,7 +842,8 @@
   "warmth": 1,
   "desc": "그레이 긴팔티",
   "brand": "IEY",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "medium grey long-sleeve tee with small tonal logo"
  },
  {
   "id": "top-061",
@@ -822,7 +856,8 @@
   "warmth": 1,
   "desc": "화이트 블랙스트라이프 셔츠",
   "brand": "POTTERY",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "white shirt with clear dark (black/navy) vertical stripes, relaxed fit"
  },
  {
   "id": "top-062",
@@ -848,7 +883,8 @@
   "warmth": 1,
   "desc": "차콜 웨스턴 셔츠",
   "brand": "ART IF ACTS",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "dark charcoal near-black western shirt with two flap chest pockets and pointed yoke"
  },
  {
   "id": "top-064",
@@ -861,7 +897,8 @@
   "warmth": 1,
   "desc": "차콜 셔츠",
   "brand": "YOUTH",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "charcoal relaxed button-up shirt with chest pocket"
  },
  {
   "id": "top-065",
@@ -875,7 +912,8 @@
   "desc": "그레이 깅엄 셔츠",
   "brand": "H&M",
   "acloset_cat": "셔츠",
-  "low_priority": true
+  "low_priority": true,
+  "detail": "grey and black micro gingham shirt, regular fit"
  },
  {
   "id": "top-066",
@@ -889,7 +927,8 @@
   "desc": "그레이 포켓 셔츠",
   "brand": "노이어",
   "acloset_cat": "셔츠",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "detail": "medium grey soft drapey shirt with chest pocket"
  },
  {
   "id": "top-067",
@@ -928,7 +967,8 @@
   "warmth": 1,
   "desc": "블랙 긴팔티 (3)",
   "brand": "ZAVANAS",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "plain black long-sleeve crewneck tee"
  },
  {
   "id": "top-070",
@@ -941,7 +981,8 @@
   "warmth": 1,
   "desc": "화이트 긴팔티",
   "brand": "ZAVANAS",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "plain white long-sleeve crewneck tee"
  },
  {
   "id": "top-071",
@@ -954,7 +995,8 @@
   "warmth": 1,
   "desc": "화이트 반팔티 (2)",
   "brand": "ZAVANAS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain white tee"
  },
  {
   "id": "top-072",
@@ -967,7 +1009,8 @@
   "warmth": 1,
   "desc": "화이트 그래픽 반팔티",
   "brand": "",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "white tee with small vertical print"
  },
  {
   "id": "top-073",
@@ -980,7 +1023,8 @@
   "warmth": 1,
   "desc": "블랙 레터링 반팔티",
   "brand": "SONGZIO",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "black tee with small script lettering"
  },
  {
   "id": "top-074",
@@ -993,7 +1037,8 @@
   "warmth": 1,
   "desc": "블랙 반팔티 (2)",
   "brand": "Millo Archive",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain black tee"
  },
  {
   "id": "top-075",
@@ -1006,7 +1051,8 @@
   "warmth": 1,
   "desc": "블랙 헨리넥 반팔티",
   "brand": "ART IF ACTS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "black henley short-sleeve tee"
  },
  {
   "id": "top-076",
@@ -1019,7 +1065,8 @@
   "warmth": 1,
   "desc": "차콜 그래픽 반팔티",
   "brand": "TONYWACK",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "charcoal tee with white smudged photo graphic"
  },
  {
   "id": "top-077",
@@ -1032,7 +1079,8 @@
   "warmth": 1,
   "desc": "블루그레이 그래픽 반팔티",
   "brand": "TONYWACK",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "blue-grey tee with dark face graphic"
  },
  {
   "id": "top-078",
@@ -1045,7 +1093,8 @@
   "warmth": 1,
   "desc": "그레이 반팔 셔츠",
   "brand": "벨리에",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "medium grey short-sleeve shirt"
  },
  {
   "id": "top-079",
@@ -1058,7 +1107,8 @@
   "warmth": 1,
   "desc": "화이트 반팔티 (3)",
   "brand": "ZAVANAS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain white tee"
  },
  {
   "id": "top-080",
@@ -1071,7 +1121,8 @@
   "warmth": 1,
   "desc": "화이트 긴팔티 (2)",
   "brand": "ZAVANAS",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "plain white long-sleeve crewneck tee"
  },
  {
   "id": "top-081",
@@ -1084,7 +1135,8 @@
   "warmth": 1,
   "desc": "블랙 럭비 저지",
   "brand": "RVD",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "black rugby jersey tee with white graphic number"
  },
  {
   "id": "top-082",
@@ -1097,7 +1149,8 @@
   "warmth": 1,
   "desc": "블랙 풋볼 저지",
   "brand": "NEW ERA",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "black football jersey with white number 60 and striped sleeves"
  },
  {
   "id": "top-083",
@@ -1110,7 +1163,8 @@
   "warmth": 1,
   "desc": "블랙 탱크톱",
   "brand": "COS",
-  "acloset_cat": "탱크탑"
+  "acloset_cat": "탱크탑",
+  "detail": "black tank top"
  },
  {
   "id": "top-084",
@@ -1123,7 +1177,8 @@
   "warmth": 1,
   "desc": "화이트 탱크톱",
   "brand": "JUNNE",
-  "acloset_cat": "탱크탑"
+  "acloset_cat": "탱크탑",
+  "detail": "white tank top"
  },
  {
   "id": "top-085",
@@ -1136,7 +1191,8 @@
   "warmth": 1,
   "desc": "화이트 반팔 셔츠",
   "brand": "쿠어",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "white textured short-sleeve shirt with chest pocket"
  },
  {
   "id": "top-086",
@@ -1149,7 +1205,8 @@
   "warmth": 1,
   "desc": "그린그레이 반팔 셔츠",
   "brand": "ULKIN",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "slate grey short-sleeve shirt with embroidered pocket"
  },
  {
   "id": "top-087",
@@ -1162,7 +1219,8 @@
   "warmth": 1,
   "desc": "그레이 스트라이프 반팔 셔츠",
   "brand": "벨리에",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "grey tonal striped short-sleeve shirt"
  },
  {
   "id": "top-088",
@@ -1175,7 +1233,8 @@
   "warmth": 1,
   "desc": "네이비 니트 반팔 가디건",
   "brand": "효지",
-  "acloset_cat": "반팔 니트"
+  "acloset_cat": "반팔 니트",
+  "detail": "slate navy short-sleeve cable knit cardigan"
  },
  {
   "id": "top-089",
@@ -1188,7 +1247,8 @@
   "warmth": 1,
   "desc": "라이트그레이 니트 반팔",
   "brand": "ALYSS",
-  "acloset_cat": "반팔 니트"
+  "acloset_cat": "반팔 니트",
+  "detail": "light grey short-sleeve knit tee"
  },
  {
   "id": "top-090",
@@ -1201,7 +1261,8 @@
   "warmth": 1,
   "desc": "블랙 니트 반팔 폴로",
   "brand": "ALYSS",
-  "acloset_cat": "카라 티"
+  "acloset_cat": "카라 티",
+  "detail": "black short-sleeve knit polo"
  },
  {
   "id": "top-091",
@@ -1214,7 +1275,8 @@
   "warmth": 1,
   "desc": "차콜 반팔티",
   "brand": "ZAVANAS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "charcoal tee"
  },
  {
   "id": "top-092",
@@ -1227,7 +1289,8 @@
   "warmth": 1,
   "desc": "스카이블루 니트 반팔",
   "brand": "BELLIEF",
-  "acloset_cat": "반팔 니트"
+  "acloset_cat": "반팔 니트",
+  "detail": "pale sky blue short-sleeve knit"
  },
  {
   "id": "top-093",
@@ -1240,7 +1303,8 @@
   "warmth": 1,
   "desc": "블랙 긴팔티 (4)",
   "brand": "ZAVANAS",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "plain black long-sleeve crewneck tee"
  },
  {
   "id": "top-094",
@@ -1253,7 +1317,8 @@
   "warmth": 1,
   "desc": "브라운 오픈카라 반팔 셔츠",
   "brand": "SHIRTER",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "taupe mocha brown open-collar short-sleeve shirt"
  },
  {
   "id": "top-095",
@@ -1266,7 +1331,8 @@
   "warmth": 1,
   "desc": "차콜 반팔 셔츠",
   "brand": "KANEI TEI",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "charcoal short-sleeve shirt"
  },
  {
   "id": "top-096",
@@ -1279,7 +1345,8 @@
   "warmth": 1,
   "desc": "화이트 반팔티 (4)",
   "brand": "ZAVANAS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain white tee"
  },
  {
   "id": "top-097",
@@ -1292,7 +1359,8 @@
   "warmth": 1,
   "desc": "화이트 반팔티 (5)",
   "brand": "ZAVANAS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain off-white tee"
  },
  {
   "id": "top-098",
@@ -1305,7 +1373,8 @@
   "warmth": 1,
   "desc": "화이트 반팔티 (6)",
   "brand": "스파오",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain white tee"
  },
  {
   "id": "top-099",
@@ -1318,7 +1387,8 @@
   "warmth": 1,
   "desc": "화이트 반팔티 (7)",
   "brand": "스파오",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "plain white tee"
  },
  {
   "id": "top-100",
@@ -1331,7 +1401,8 @@
   "warmth": 1,
   "desc": "화이트 긴팔티 (3)",
   "brand": "",
-  "acloset_cat": "긴팔 티"
+  "acloset_cat": "긴팔 티",
+  "detail": "plain white long-sleeve crewneck tee"
  },
  {
   "id": "top-101",
@@ -1344,7 +1415,8 @@
   "warmth": 1,
   "desc": "라이트블루 스트라이프 반팔 셔츠",
   "brand": "파브레가",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "white and light blue striped short-sleeve shirt"
  },
  {
   "id": "top-102",
@@ -1357,7 +1429,8 @@
   "warmth": 1,
   "desc": "블루 체크 반팔 셔츠",
   "brand": "siiido",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "dusty blue plaid short-sleeve shirt"
  },
  {
   "id": "top-103",
@@ -1370,7 +1443,8 @@
   "warmth": 1,
   "desc": "차콜 반팔티 (2)",
   "brand": "ZAVANAS",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "washed charcoal tee"
  },
  {
   "id": "top-104",
@@ -1383,7 +1457,8 @@
   "warmth": 1,
   "desc": "차콜 로고 반팔티",
   "brand": "Honda",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "charcoal tee with small white Honda wing logo"
  },
  {
   "id": "top-105",
@@ -1396,7 +1471,8 @@
   "warmth": 1,
   "desc": "차콜 레터링 반팔티",
   "brand": "",
-  "acloset_cat": "반팔 티셔츠"
+  "acloset_cat": "반팔 티셔츠",
+  "detail": "charcoal tee with small WORLD lettering"
  },
  {
   "id": "top-106",
@@ -1409,7 +1485,8 @@
   "warmth": 1,
   "desc": "네이비 체크 반팔 셔츠",
   "brand": "Millo Archive",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "navy and grey check short-sleeve shirt"
  },
  {
   "id": "top-107",
@@ -1448,7 +1525,8 @@
   "warmth": 1,
   "desc": "네이비 오픈카라 셔츠",
   "brand": "프로드셔츠",
-  "acloset_cat": "셔츠"
+  "acloset_cat": "셔츠",
+  "detail": "dark navy open-collar shirt with two chest pockets, relaxed fit"
  },
  {
   "id": "top-110",
@@ -1475,7 +1553,8 @@
   "desc": "차콜 셔츠 (2)",
   "brand": "노이어",
   "acloset_cat": "셔츠",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "detail": "charcoal soft drapey shirt with chest pocket"
  },
  {
   "id": "top-112",
@@ -1489,7 +1568,8 @@
   "desc": "차콜블루 셔츠",
   "brand": "노이어",
   "acloset_cat": "셔츠",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "detail": "dark blue-grey (charcoal blue) soft drapey shirt with chest pocket"
  },
  {
   "id": "top-113",
@@ -1502,7 +1582,8 @@
   "warmth": 1,
   "desc": "라이트 스트라이프 반팔 셔츠",
   "brand": "파브레가",
-  "acloset_cat": "반팔 셔츠"
+  "acloset_cat": "반팔 셔츠",
+  "detail": "light blue and white striped short-sleeve shirt"
  },
  {
   "id": "top-114",
@@ -1516,7 +1597,8 @@
   "desc": "크림 캐시미어 100% 모크넥 니트 (XXL). 아주 얇아서 안에 화이트 티를 받쳐 입어야 함. 블레이저·코트 이너로 좋음",
   "brand": "더니트컴퍼니",
   "acloset_cat": "니트",
-  "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 크림)"
+  "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 크림)",
+  "detail": "cream ivory ultra-fine 100% cashmere mock-neck sweater, thin and soft, regular fit"
  },
  {
   "id": "bottom-001",
@@ -1530,7 +1612,8 @@
   "desc": "베이지 와이드 치노",
   "brand": "그라미치",
   "acloset_cat": "긴바지",
-  "photo": "제품 사진(그라미치 프론트 카고 팬츠 Chino, 무신사)"
+  "photo": "제품 사진(그라미치 프론트 카고 팬츠 Chino, 무신사)",
+  "detail": "sand beige cotton cargo pants with black webbing belt, relaxed wide leg"
  },
  {
   "id": "bottom-002",
@@ -2578,7 +2661,8 @@
   "warmth": 3,
   "desc": "네이비 퀼팅 롱 다운코트",
   "brand": "MASION MARGIELA",
-  "acloset_cat": "코트"
+  "acloset_cat": "코트",
+  "detail": "dark navy quilted down coat, double-breasted with notched lapels, wavy channel quilting, oversized, below-knee length"
  },
  {
   "id": "outer-022",
@@ -3166,7 +3250,8 @@
   "desc": "다크브라운 스웨이드 슬립온",
   "brand": "로맨틱무브",
   "acloset_cat": "슬립온",
-  "photo": "제품 사진(로맨틱무브 삭 바부슈 R25M720 리얼브라운 스웨이드, 무신사)"
+  "photo": "제품 사진(로맨틱무브 삭 바부슈 R25M720 리얼브라운 스웨이드, 무신사)",
+  "detail": "brown suede babouche slip-on loafers"
  },
  {
   "id": "shoes-002",
@@ -3207,7 +3292,8 @@
   "brand": "클락스 오리지널스",
   "acloset_cat": "구두",
   "work_low": true,
-  "no_work": true
+  "no_work": true,
+  "detail": "black suede Clarks Desert Trek style shoes, crepe sole"
  },
  {
   "id": "shoes-005",
@@ -3315,7 +3401,8 @@
   "desc": "화이트 삼바 스니커즈",
   "brand": "ADIDAS",
   "acloset_cat": "스니커즈",
-  "photo": "공식 제품 사진(adidas Samba OG B75806)"
+  "photo": "공식 제품 사진(adidas Samba OG B75806)",
+  "detail": "white leather adidas Samba OG with black stripes and gum sole"
  },
  {
   "id": "shoes-013",
@@ -3385,7 +3472,8 @@
   "acloset_cat": "구두",
   "work_low": true,
   "no_work": true,
-  "photo": "제품 사진(Loake Aldwych, Loake Shoes Australasia)"
+  "photo": "제품 사진(Loake Aldwych, Loake Shoes Australasia)",
+  "detail": "black calf cap-toe oxford"
  },
  {
   "id": "shoes-018",
@@ -3399,7 +3487,8 @@
   "brand": "HARUTA",
   "acloset_cat": "로퍼",
   "no_work": true,
-  "photo": "제품 사진(HARUTA 906, Front General Store)"
+  "photo": "제품 사진(HARUTA 906, Front General Store)",
+  "detail": "black HARUTA penny loafers"
  },
  {
   "id": "shoes-019",
@@ -3452,7 +3541,8 @@
   "acloset_cat": "구두",
   "work_low": true,
   "no_work": true,
-  "photo": "공식 제품 사진(Dr. Martens 1461 Mono 14345001)"
+  "photo": "공식 제품 사진(Dr. Martens 1461 Mono 14345001)",
+  "detail": "all-black Dr. Martens 1461 Mono derby"
  },
  {
   "id": "shoes-023",
@@ -3501,7 +3591,8 @@
   "rain_ok": false,
   "desc": "그레이 뉴발란스 2002",
   "brand": "NEW BALANCE",
-  "acloset_cat": "스니커즈"
+  "acloset_cat": "스니커즈",
+  "detail": "gray New Balance 2002R"
  },
  {
   "id": "shoes-027",
@@ -3626,7 +3717,8 @@
   "warmth": 2,
   "desc": "그레이 캐시미어 100% 모크넥 니트 (XXL). 푸른 기운 없는 뉴트럴 미디엄 그레이(공식 모델 사진은 초록빛이 돌지만 실물은 제품 단독 사진 색). 아주 얇아서 안에 티를 받쳐 입어야 함. 블레이저·코트 이너로 좋음",
   "brand": "더니트컴퍼니",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "detail": "neutral medium grey heathered 100% cashmere mock-neck sweater, thin fine gauge"
  },
  {
   "id": "top-116",
@@ -3640,7 +3732,8 @@
   "desc": "블랙 캐시미어 100% 모크넥 니트 (XXL). 아주 얇아서 안에 티를 받쳐 입어야 함. 블레이저·코트 이너로 좋음",
   "brand": "더니트컴퍼니",
   "acloset_cat": "니트",
-  "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 블랙)"
+  "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 블랙)",
+  "detail": "black ultra-fine 100% cashmere mock-neck sweater, thin, regular fit"
  },
  {
   "id": "top-117",
@@ -3653,7 +3746,8 @@
   "warmth": 3,
   "desc": "오트밀(그레이 기운 베이지) 울 혼방 리브 모크넥 스웨터 (RICHARD MOCK NECK SWEATER, 사이즈 4). 컴포트 핏, 새들 소매, 두께감 있는 골지",
   "brand": "siiido",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "detail": "oatmeal grey-beige melange chunky ribbed mock-neck wool-blend sweater, comfort fit, saddle shoulders"
  },
  {
   "id": "top-118",
