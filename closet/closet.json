@@ -2616,10 +2616,10 @@
   "formal": 3,
   "sleeve": "l",
   "warmth": 3,
-  "desc": "그레이 울 핸드메이드 롱코트. 헤링본 아님. 완전 오버핏, 약간 촤르르 떨어지지만 힘은 있는 편(사용자 확인 12/8) — 니트·셔츠 레이어드 OK",
+  "desc": "그레이 울 핸드메이드 롱코트. 헤링본 아님. 아주 큰 오버핏으로 품이 매우 넉넉함(사용자 확인 12/9), 약간 촤르르 떨어지지만 힘 있음. 레이어드 OK",
   "brand": "RECTO",
   "acloset_cat": "코트",
-  "detail": "plain gray wool handmade long coat (no herringbone pattern), fully oversized with dropped shoulders, soft drape but holds its shape"
+  "detail": "plain gray wool handmade long coat (no herringbone pattern), extremely oversized: very wide roomy body like two sizes up, dropped shoulders sitting well past the natural shoulder, long sleeves, soft drape but holds its shape"
  },
  {
   "id": "outer-025",
@@ -3671,4 +3671,3 @@
   "photo": "공식 제품 사진(망고 47071372 네이비)",
   "exclude": "not_arrived"
  }
-]
