@@ -2047,17 +2047,18 @@
  {
   "id": "bottom-040",
   "cat": "bottom",
-  "name": "블랭크룸 차콜 투턱 정장바지",
+  "name": "블랭크룸 다크브라운 투턱 정장바지",
   "sub": "slacks",
-  "color": "charcoal",
+  "color": "darkbrown",
   "formal": 3,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "차콜 투턱 슬랙스",
+  "desc": "아주 진한 다크브라운 투턱 슬랙스(차콜로 등록돼 있었지만 실제는 다크브라운, 사용자 확인 12/9). 핏은 세미오버 정도로 품이 아주 크지는 않음",
   "brand": "블랭크룸",
   "acloset_cat": "정장바지",
   "season": "summer",
-  "low_priority": true
+  "low_priority": true,
+  "detail": "very dark chocolate brown two-pleat slacks, semi-relaxed fit (not very wide), straight leg"
  },
  {
   "id": "bottom-041",
@@ -2095,11 +2096,12 @@
   "formal": 3,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "그레이 핀스트라이프 투턱 슬랙스",
+  "desc": "그레이 핀스트라이프 투턱 슬랙스. 품이 넉넉한 와이드 투턱 핏(사용자 확인 12/9)",
   "brand": "BEGIN 2.0.2",
   "acloset_cat": "정장바지",
   "season": "summer",
-  "low_priority": true
+  "low_priority": true,
+  "detail": "gray pinstripe two-pleat wide slacks, roomy relaxed drape, full straight wide leg"
  },
  {
   "id": "bottom-044",
