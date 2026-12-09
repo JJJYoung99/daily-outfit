@@ -45,5 +45,52 @@
         "label": "@into_cloth_ing · 차콜 롱코트 + 버건디 크루 니트 + 블랙 핀턱 와이드 + 블랙 더비"
       }
     ]
+  },
+  {
+    "id": "wish-12",
+    "cat": "top",
+    "sub": "knit",
+    "color": "burgundy",
+    "name": "BEAKER ORIGINAL 캐시미어 블렌드 크루넥 와인",
+    "brand": "BEAKER ORIGINAL",
+    "acloset_cat": "니트",
+    "price": "318,250원 (SSF샵, 정가 335,000원)",
+    "shop": "SSF샵",
+    "url": "https://www.ssfshop.com/BEAKER-ORIGINAL/GM0026081071391/good",
+    "why": "예산을 넘지만 소재 근거가 가장 확실한 후보예요. 울 69%·캐시미어 31%이고, 후기 17개 중 따갑다는 글이 없었어요('까슬거리지도 않고 고급스러운 느낌'). 색은 쿨 와인(약 350°)인데 SUARE보다 살짝 더 붉어요. 로고 없는 무지 크루넥이고 소매·밑단은 롤링 마감이에요. 사이즈는 003(L) 추천(어깨 51.5·가슴 단면 62·총장 70)이에요.",
+    "looks": [
+      {
+        "title": "owncolor 공식 2 — 블랙 발마칸 + 버건디 크루넥 + 블랙 와이드 + 블랙 더비",
+        "why": "owncolor DgXZ91XEonx 1번과 같은 구성이에요. 블랙 롱코트 안에 버건디 한 장만 색을 둬요. 안에 화이트 긴팔 티를 받쳐 피부에 닿는 걸 줄여요. 참고 룩의 체크 머플러는 빼요.",
+        "items": [
+          "wish-12",
+          "outer-026",
+          "top-070",
+          "bottom-027",
+          "shoes-022"
+        ]
+      },
+      {
+        "title": "르메르 + 프레피 — RECTO 그레이 핸드메이드 코트 + 버건디 크루넥 + 화이트 셔츠 + 다크브라운 바지",
+        "why": "니트 위로 셔츠 깃을 내서 프레피하게 입어요. 그레이 코트·다크브라운에 버건디를 더해 르메르처럼 차분한 색 조합이에요. 바지는 주름 없는 블랭크룸 다크브라운이에요.",
+        "items": [
+          "wish-12",
+          "outer-024",
+          "top-010",
+          "bottom-034",
+          "shoes-018"
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "url": "https://www.instagram.com/p/DgXZ91XEonx/",
+        "label": "@owncolor.kr · 1번: 블랙 롱 더블코트 + 버건디 크루 니트 + 체크 머플러 + 블랙 와이드"
+      },
+      {
+        "url": "https://www.instagram.com/p/DgpLgi5lmHu/",
+        "label": "@into_cloth_ing · 차콜 롱코트 + 버건디 크루 니트 + 블랙 핀턱 와이드 + 블랙 더비"
+      }
+    ]
   }
 ]
