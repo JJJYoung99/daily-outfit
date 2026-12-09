@@ -502,16 +502,16 @@
  {
   "id": "top-036",
   "cat": "top",
-  "name": "POTTERY 블루그레이 셔츠",
+  "name": "POTTERY 실버 컴포트 셔츠",
   "sub": "shirt",
   "color": "bluegray",
   "formal": 2,
   "sleeve": "l",
   "warmth": 1,
-  "desc": "블루그레이 셔츠",
+  "desc": "포터리 컴포트 셔츠, 컬러명 실버(사이즈 4). 푸른 기운 도는 은회색(사용자 확인 12/9)",
   "brand": "POTTERY",
   "acloset_cat": "셔츠",
-  "detail": "greyish dusty blue cotton typewriter shirt, relaxed fit, chest pocket, crisp"
+  "detail": "POTTERY comfort shirt in colour 'Silver': cool silver-grey with a slight blue cast, crisp cotton, relaxed fit, chest pocket"
  },
  {
   "id": "top-037",
@@ -2316,16 +2316,17 @@
  {
   "id": "bottom-053",
   "cat": "bottom",
-  "name": "쿠어 네이비 투턱 정장바지",
+  "name": "쿠어 다크브라운 투턱 정장바지",
   "sub": "slacks",
-  "color": "navy",
+  "color": "darkbrown",
   "formal": 3,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "다크네이비 투턱 와이드 슬랙스",
+  "desc": "다크브라운 투턱 와이드 슬랙스(네이비로 등록돼 있었지만 실제 다크브라운, 사용자 확인 12/9)",
   "brand": "쿠어",
   "acloset_cat": "정장바지",
-  "low_priority": true
+  "low_priority": true,
+  "detail": "dark brown two-pleat wide slacks"
  },
  {
   "id": "bottom-054",
