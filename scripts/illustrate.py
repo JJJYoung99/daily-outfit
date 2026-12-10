@@ -52,7 +52,7 @@ def describe(o):
 PROMPT = """Image 1 is my character reference: use it ONLY for identity (face shape, black hair, broad shoulders and solid build).
 Image 2 is a collage of the clothes I will wear.
 Art style (2026-12-06, user asked to follow the Korean fashion-reel illustration look): semi-realistic Korean fashion illustration,
-tall elongated model proportions (about 8.5 heads), long legs, broad shoulders, cool calm expression with a slight closed-mouth smile,
+tall but realistic proportions: just over 8 heads (about 8.1 heads, not an exaggerated 9-head fashion sketch), natural leg length, broad shoulders, cool calm expression with a slight closed-mouth smile,
 black slightly wavy textured hair with a soft fringe falling over the forehead, sharp jawline, refined painterly shading on fabric
 (visible folds, drape and material texture: leather sheen, knit texture, denim fade), soft gray floor shadow, no thick outlines.
 Draw this character wearing exactly the clothes from image 2:

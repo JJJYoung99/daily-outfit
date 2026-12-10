@@ -42,7 +42,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CHARACTER_REF_B64: ${{ secrets.CHARACTER_REF_B64 }}
-          CHAR_MAX_PER_DAY: "4"
+          CHAR_MAX_PER_DAY: "5"
         run: python scripts/illustrate.py && python scripts/build.py
       - name: Commit pages
         run: |

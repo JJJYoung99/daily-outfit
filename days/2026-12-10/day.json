@@ -122,6 +122,34 @@
         }
       ],
       "draw": "Neat, clean and fitted silhouette. The white shirt is fully TUCKED INTO the trousers with a slim black leather belt visible; only the top button undone, collar crisp. The suede jacket is a trim fit that ends at the belt line, worn open. The charcoal trousers are a cleaner straight cut with a slight break, not baggy."
+    },
+    {
+      "pick": false,
+      "title": "RECTO 다크 멜란지 더블 코트 + 더니트컴퍼니 블랙 캐시미어 모크넥 + BEGIN 2.0.2 그레이 스트라이프 와이드 + 블랙 더비",
+      "why": "1번과 같은 톤온톤 구성에 니트만 더니트컴퍼니 캐시미어로 바꾼 댄디 버전이에요. 얇고 촤르르 떨어지는 캐시미어라 은은한 광택이 돌아 저녁 자리에 더 고급스러워 보여요. 미나브보다 캐주얼한 느낌이 줄고 깔끔해요. 니트 밑단은 바지 앞쪽에만 살짝 넣어 허리선을 정리하면 더 단정해 보여요.",
+      "draw": "Refined dandy feel. The black cashmere mock-neck is thin, smooth and softly draping with a subtle sheen (not chunky), front hem lightly tucked into the trousers. Coat worn open. Wide grey pinstripe trousers with hems resting on the shoes.",
+      "items": [
+        {
+          "id": "outer-024",
+          "note": "단추를 열고"
+        },
+        {
+          "id": "top-116",
+          "note": "얇은 캐시미어 모크넥, 앞쪽만 살짝 넣기"
+        },
+        {
+          "id": "bottom-043",
+          "note": "미디엄 그레이 스트라이프 와이드"
+        },
+        {
+          "id": "shoes-022",
+          "note": "블랙 레더 더비"
+        },
+        {
+          "id": "acc-004",
+          "note": "실버 반지"
+        }
+      ]
     }
   ],
   "refs": [],
