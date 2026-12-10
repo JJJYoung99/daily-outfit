@@ -711,6 +711,10 @@ def build_favorites():
     cards = ""
     for v in reversed(favs):
         img = DOCS / "fav" / f"{v['id']}.jpg"
+        # 저장한 코디는 캐릭터 그림을 우선 쓴다(같은 구성 키의 그림이 있으면 복사, 플랫레이를 덮어씀)
+        chars = sorted((DOCS / "img" / "char").glob(f"*-{img_key(v)}.jpg"))
+        if chars and (not img.exists() or img.stat().st_size != chars[0].stat().st_size) and not (DOCS / "fav" / f"{v['id']}.keep").exists():
+            img.write_bytes(chars[0].read_bytes())
         if not img.exists():
             compose([it["id"] for it in v["items"]], img)
         rows = ""

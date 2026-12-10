@@ -154,9 +154,12 @@ def main():
     ref_b64 = b64img(Image.open(io.BytesIO(base64.b64decode(ref))))
     today = dt.datetime.now(ZoneInfo("Asia/Seoul")).date().isoformat()
     only = sys.argv[1:]  # 날짜를 지정하면 그 날짜만
+    fav_file = ROOT / "favorites.json"
+    fav_dates = {v["date"] for v in json.loads(fav_file.read_text(encoding="utf-8"))} if fav_file.exists() else set()
     for f in sorted((ROOT / "days").glob("*/day.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
-        if (only and d["date"] not in only) or (not only and d["date"] < today):
+        # 지난 날짜도 저장한 코디가 있으면 캐릭터 그림을 그린다
+        if (only and d["date"] not in only) or (not only and d["date"] < today and d["date"] not in fav_dates):
             continue
         # build.py와 같은 순서(추천 먼저)로 세고, 같은 구성 키의 코디 사진만 참고한다.
         # (예전에는 날짜-번호.jpg를 써서, 사진이 아직 옛 코디일 때 엉뚱한 옷을 그린 적이 있다)
