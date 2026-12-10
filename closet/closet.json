@@ -3772,5 +3772,31 @@
   "acloset_cat": "니트",
   "photo": "공식 제품 사진(망고 47071372 네이비)",
   "exclude": "not_arrived"
+ },
+ {
+  "id": "acc-007",
+  "cat": "acc",
+  "name": "G-SHOCK GM-B2100 메탈 시계",
+  "sub": "watch",
+  "color": "silver",
+  "formal": 1,
+  "rain_ok": true,
+  "desc": "풀메탈 지샥 GM-B2100, 팔각 베젤",
+  "brand": "CASIO G-SHOCK",
+  "acloset_cat": "시계",
+  "detail": "full-metal octagonal G-SHOCK GM-B2100 watch with metal bracelet"
+ },
+ {
+  "id": "acc-008",
+  "cat": "acc",
+  "name": "까르띠에 탱크 머스트 시계",
+  "sub": "watch",
+  "color": "silver",
+  "formal": 3,
+  "rain_ok": false,
+  "desc": "스틸 케이스 사각 드레스 워치, 가죽 스트랩",
+  "brand": "Cartier",
+  "acloset_cat": "시계",
+  "detail": "Cartier Tank Must rectangular steel dress watch on a leather strap"
  }
 ]
