@@ -168,7 +168,10 @@ def main():
                 continue
             print(f"illustrate {dst.name}")
             try:
-                raw = generate(key, ref_b64, b64img(collage), PROMPT.format(items=describe(o)))
+                text = PROMPT.format(items=describe(o))
+                if o.get("draw"):  # 코디별 입는 법(넣어 입기·핏)이 기본 규칙과 다를 때
+                    text = text.replace("Show the fit: boxy relaxed tops, wide trousers whose hems pile slightly on the shoes. Outerwear worn open, top untucked.", "Styling for this look (overrides defaults): " + o["draw"])
+                raw = generate(key, ref_b64, b64img(collage), text)
                 finish(raw, dst)
             except Exception as e:  # noqa: BLE001
                 print(f"  failed: {e}")
