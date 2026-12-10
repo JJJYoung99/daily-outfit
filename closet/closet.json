@@ -2178,14 +2178,14 @@
   "cat": "bottom",
   "name": "BEGIN 2.0.2 차콜 스트라이프 록 링크 팬츠",
   "sub": "slacks",
-  "color": "charcoal",
+  "color": "gray",
   "formal": 3,
   "sleeve": "l",
   "warmth": 2,
   "desc": "BEGIN 202 록 링크 팬츠 [차콜 스트라이프]. 진회색 바탕에 밝은 회색 핀스트라이프, 레이어드 투턱 볼륨 와이드(허벅지 단면 47~51cm로 아주 넓음, 사용자 확인 12/9). 500g/㎡ 고밀도 원단이라 가을·겨울용",
   "brand": "BEGIN 2.0.2",
   "acloset_cat": "정장바지",
-  "detail": "charcoal (dark grey) slacks with thin light-grey pinstripes, layered double pleats, very wide voluminous straight leg with a lot of fabric, heavy dense fabric that drapes to the shoe"
+  "detail": "medium grey (clearly lighter than charcoal) slacks with thin light-grey pinstripes, layered double pleats, very wide voluminous straight leg with a lot of fabric, heavy dense fabric that drapes to the shoe"
  },
  {
   "id": "bottom-044",
@@ -3702,7 +3702,7 @@
   "cat": "bottom",
   "name": "ADER ERROR 차콜 핀스트라이프 와이드 정장바지",
   "sub": "slacks",
-  "color": "charcoal",
+  "color": "darkgray",
   "formal": 3,
   "sleeve": "l",
   "warmth": 2,
@@ -3710,7 +3710,8 @@
   "brand": "ADER ERROR",
   "acloset_cat": "정장바지",
   "low_priority": true,
-  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
+  "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)",
+  "detail": " dark grey (darker than medium grey), fine pinstripe, wide"
  },
  {
   "id": "top-115",
