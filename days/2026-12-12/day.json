@@ -3,71 +3,95 @@
  "weekday": "토",
  "weather": {
   "place": "서울",
-  "low": -3,
-  "high": 5,
+  "summary": "구름 조금, 아침 영하권",
+  "low": -1,
+  "high": 6,
   "rain": 0,
-  "summary": "구름 조금",
-  "note": "최저 -3°, 최고 5°예요. 일교차가 커서 겉옷을 챙기세요."
+  "note": "아침 -1°, 낮 6°로 일교차가 커요. 비·눈은 없지만 얼어붙은 길이 미끄러울 수 있어 고무 밑창 스니커즈로 골랐고, 아침엔 두꺼운 아우터로 보온하세요."
  },
  "tpo": {
   "label": "근무",
-  "source": "오늘은 자동 백업 추천이에요. 근무 일정표를 보고 정했어요."
+  "source": "근무 일정표에 낮 근무로 적힌 날이라 근무로 봤어요."
  },
  "outfits": [
   {
    "pick": true,
-   "title": "파브레가 화이트 스트라이프 셔츠 + PRADA 블랙 숏 패딩",
-   "why": "무채색 위주에 포인트 컬러는 하나까지만 쓰는 기준으로 날씨에 맞춰 골랐어요.",
+   "title": "퍼스트플로어 그레이 싱글 코트 + siiido 오트밀 리브 모크넥 니트 + siiido 블랙 커브드 청바지",
+   "why": "그레이 코트 안에 도톰한 니트 한 겹을 입는 겨울 코트 공식이에요. 색은 오트밀 한 군데만 쓰고 나머지는 그레이·블랙으로 맞췄고, 커브드 바지 밑단이 스니커즈 위에 살짝 쌓여요.",
    "items": [
     {
-     "id": "top-107",
-     "note": ""
+     "id": "outer-004",
+     "note": "아침 -1°라 보온 되는 두께의 싱글 코트"
     },
+    {
+     "id": "top-117",
+     "note": "모크넥이라 목이 따뜻한 포인트 니트"
+    },
+    {
+     "id": "bottom-036",
+     "note": "블랙 커브드로 톤을 정리"
+    },
+    {
+     "id": "shoes-026",
+     "note": "출근에 편한 그레이 스니커즈"
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "PRADA 블랙 숏 패딩 + NONBLANK 브라운 하프집 니트 + SONGZIO 블랙 와이드 긴바지",
+   "why": "짧은 패딩과 와이드 바지의 대비로 실루엣을 잡았어요. 브라운 니트 하나만 색을 주고 나머지는 블랙으로 맞췄어요.",
+   "items": [
     {
      "id": "outer-007",
+     "note": "추운 아침에 따뜻한 숏 패딩"
+    },
+    {
+     "id": "top-021",
+     "note": "포인트 컬러는 브라운 니트 하나"
+    },
+    {
+     "id": "bottom-027",
      "note": ""
     },
     {
-     "id": "bottom-003",
-     "note": ""
-    },
-    {
-     "id": "shoes-013",
-     "note": ""
-    },
-    {
-     "id": "acc-003",
+     "id": "shoes-026",
      "note": ""
     }
    ]
   },
   {
    "pick": false,
-   "title": "노이어 그레이 셔츠 + DISCOVERY 블랙 롱 패딩",
-   "why": "같은 기준의 다른 조합이에요.",
+   "title": "DISCOVERY 블랙 롱 패딩 + 브라운야드 블랙 니트 + siiido 그레이 커브드 청바지",
+   "why": "가장 따뜻한 버전이에요. 위는 블랙, 아래는 그레이 커브드로 밝기 대비를 주고 색은 쓰지 않았어요.",
    "items": [
     {
-     "id": "top-066",
-     "note": ""
-    },
-    {
      "id": "outer-020",
+     "note": "엉덩이를 덮는 롱 패딩"
+    },
+    {
+     "id": "top-029",
      "note": ""
     },
     {
-     "id": "bottom-026",
+     "id": "bottom-028",
      "note": ""
     },
     {
-     "id": "shoes-011",
-     "note": ""
-    },
-    {
-     "id": "acc-002",
-     "note": ""
+     "id": "shoes-012",
+     "note": "고무 밑창 스니커즈"
     }
    ]
   }
  ],
- "refs": []
+ "refs": [
+  {
+   "label": "CJ온스타일 · 남자 겨울 코트 코디, TPO별 스타일링 팁",
+   "url": "https://display.cjonstyle.com/nfront/content/trend/%EB%82%A8%EC%84%B1-%EC%BD%94%ED%8A%B8-%EA%B2%A8%EC%9A%B8-%EC%BD%94%EB%94%94/index.html"
+  },
+  {
+   "label": "Sano · 남자겨울코트코디 이렇게 입으면 고민 끝나는 5가지 방법",
+   "url": "https://www.sano.co.kr/%EB%82%A8%EC%9E%90%EA%B2%A8%EC%9A%B8%EC%BD%94%ED%8A%B8%EC%BD%94%EB%94%94-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%9E%85%EC%9C%BC%EB%A9%B4-%EA%B3%A0%EB%AF%BC-%EB%81%9D%EB%82%98%EB%8A%94-5%EA%B0%80%EC%A7%80"
+  }
+ ]
 }
