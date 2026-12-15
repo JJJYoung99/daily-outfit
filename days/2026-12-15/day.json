@@ -1,101 +1,114 @@
 {
- "date": "2026-12-15",
- "weekday": "화",
- "weather": {
-  "place": "서울",
-  "summary": "흐림",
-  "low": 1,
-  "high": 7,
-  "rain": 20,
-  "note": "아침 1°, 낮 7°로 쌀쌀하고 흐려요. 늦게 끝나는 날이라 퇴근길이 가장 추우니 warmth 3 패딩을 챙기세요."
- },
- "tpo": {
-  "label": "근무 (늦게 끝나는 날)",
-  "source": "근무 일정표에 늦게 끝나는 근무로 되어 있어요."
- },
- "outfits": [
-  {
-   "pick": true,
-   "title": "지오송지오 블랙 후드 패딩 + ART IF ACTS 차콜 웨스턴 셔츠 + SONGZIO 블랙 와이드 긴바지",
-   "why": "블랙·차콜 톤온톤에 아이보리 스니커즈로 밝기만 살짝 줬어요. 숏 다크 아우터에 와이드 하의, 밑단이 신발 위에 쌓이는 공식이고 출근일이라 가방은 뺐어요. 아직 한 번도 안 입은 웨스턴 셔츠를 써서 소재 결로 포인트를 줬어요.",
-   "items": [
+  "date": "2026-12-15",
+  "weekday": "화",
+  "weather": {
+    "place": "서울",
+    "summary": "흐림",
+    "low": 1,
+    "high": 7,
+    "rain": 20,
+    "note": "아침 1°, 낮 7°로 쌀쌀하고 흐려요. 늦게 끝나는 날이라 퇴근길이 가장 추우니 두툼한 울 롱코트로 골랐어요."
+  },
+  "tpo": {
+    "label": "근무 (늦게 끝나는 날)",
+    "source": "근무 일정표에 늦게 끝나는 근무로 되어 있어요."
+  },
+  "outfits": [
     {
-     "id": "outer-005",
-     "note": "warmth 3 후드 패딩이라 퇴근길 밤 추위까지 커버해요."
+      "pick": true,
+      "title": "IN SILENCE 블랙 싱글 롱코트 + 더니트컴퍼니 크림 캐시미어 모크넥 + ADER ERROR 다크 차콜 핀스트라이프 와이드 + 투스페이스 블랙 레더 스니커즈",
+      "why": "웹툰 속 인물의 '블랙 롱코트 + 아이보리 모크넥 + 와이드 슬랙스' 공식을 옮겼어요. 어두운 롱코트 안에 크림 모크넥 하나만 밝아서 시선이 얼굴로 모이고, 아래는 블랙에 가까운 다크 차콜로 길게 떨어져요. 크림은 퓨어 화이트보다 부드러워 흑백 대비처럼 딱딱하지 않아요. 니트 앞쪽만 바지에 살짝 넣어 허리선을 정리해요. 근무일이라 구두 대신 블랙 레더 스니커즈를 신어요.",
+      "draw": "Webtoon-hero mood: long black single-breasted wool overcoat worn open, below the knee. Soft cream cashmere mock-neck, thin and smooth, front hem lightly tucked into the trousers. Very dark charcoal wide pinstripe trousers with hems resting on the shoes. Black leather minimal sneakers.",
+      "items": [
+        {
+          "id": "outer-025",
+          "note": "블랙 롱코트, 단추 열고"
+        },
+        {
+          "id": "top-114",
+          "note": "크림 모크넥, 앞쪽만 살짝 넣기"
+        },
+        {
+          "id": "bottom-058",
+          "note": "다크 차콜 핀스트라이프 와이드"
+        },
+        {
+          "id": "shoes-003",
+          "note": "블랙 레더 스니커즈"
+        },
+        {
+          "id": "acc-004",
+          "note": "실버 반지"
+        }
+      ]
     },
     {
-     "id": "top-063",
-     "note": "차콜 웨스턴 셔츠는 단독으로, 패딩 안에서 깃이 살짝 보이게 입어요."
+      "pick": false,
+      "title": "RECTO 다크 멜란지 더블 코트 + 브라운야드 블랙 니트 + 쿠어 그레이 정장바지 + 투스페이스 블랙 레더 스니커즈",
+      "why": "웹툰 속 '차콜 오버사이즈 롱코트 + 블랙 니트' 공식이에요. 코트와 니트는 어둡게, 바지는 중간 그레이로 밝혀서 코트를 벗어도 올블랙이 되지 않아요. 몸에 붙지 않는 메리노 크루넥이라 실내에서도 깔끔해요.",
+      "items": [
+        {
+          "id": "outer-024",
+          "note": "다크 멜란지 롱코트, 열어 입기"
+        },
+        {
+          "id": "top-029",
+          "note": "블랙 메리노 크루넥"
+        },
+        {
+          "id": "bottom-041",
+          "note": "그레이 정장바지"
+        },
+        {
+          "id": "shoes-003",
+          "note": "블랙 레더 스니커즈"
+        },
+        {
+          "id": "acc-004",
+          "note": "실버 반지"
+        }
+      ]
     },
     {
-     "id": "bottom-027",
-     "note": "블랙 와이드 팬츠를 신발 위에 한 번 쌓이게 입어요."
-    },
-    {
-     "id": "shoes-023",
-     "note": "아이보리 레더 스니커즈로 병원 신발장에도 부담 없는 납작한 신발이에요."
+      "pick": false,
+      "title": "RECTO 블랙 레더 재킷 + 더니트컴퍼니 그레이 캐시미어 모크넥 + ADER ERROR 다크 차콜 핀스트라이프 와이드 + 투스페이스 블랙 레더 스니커즈",
+      "why": "웹툰 첫 등장 장면처럼 짧은 블랙 레더 재킷에 모크넥을 받쳐 입은 룩이에요. 원작의 블랙 터틀넥 대신 그레이 모크넥으로 바꿔 블랙, 그레이, 다크 차콜의 톤온톤을 만들었어요. 레더라 퇴근길엔 추울 수 있으니 낮 기온이 오르는 날에 더 좋아요.",
+      "items": [
+        {
+          "id": "outer-039",
+          "note": "블랙 레더, 세미오버"
+        },
+        {
+          "id": "top-115",
+          "note": "그레이 캐시미어 모크넥"
+        },
+        {
+          "id": "bottom-058",
+          "note": "다크 차콜 와이드"
+        },
+        {
+          "id": "shoes-003",
+          "note": "블랙 레더 스니커즈"
+        },
+        {
+          "id": "acc-004",
+          "note": "실버 반지"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "pick": false,
-   "title": "MASION MARGIELA 네이비 퀼팅 코트 + siiido 차콜 폴로 카라 티 + siiido 생지 차콜 커브드 청바지",
-   "why": "포인트 색은 네이비 코트 하나뿐이고 나머지는 차콜·블랙이에요. 코트가 엉덩이를 덮어 퇴근길 바람을 막아 주고, 카라 티로 단정함을 더했어요.",
-   "items": [
+  ],
+  "refs": [
     {
-     "id": "outer-021",
-     "note": "네이비 퀼팅 코트가 이 코디의 단 하나뿐인 색이에요."
+      "label": "CJ온스타일 · 남성 패딩 겨울 코디, 상황별 스타일링 팁",
+      "url": "https://display.cjonstyle.com/nfront/content/trend/%EB%82%A8%EC%84%B1-%ED%8C%A8%EB%94%A9-%EA%B2%A8%EC%9A%B8-%EC%BD%94%EB%94%94/index.html"
     },
     {
-     "id": "top-051",
-     "note": "차콜 카라 티가 코트 안에서 깃만 단정하게 보여요."
+      "label": "누리지식 · 남자 오버핏 숏패딩 추천과 코디",
+      "url": "https://flow.mbcdy.com/%EB%82%A8%EC%9E%90%EC%98%A4%EB%B2%84%ED%95%8F%EC%88%8F%ED%8C%A8%EB%94%A9-%EC%B6%94%EC%B2%9C%EA%B3%BC-%EC%BD%94%EB%94%94-%EA%B2%A8%EC%9A%B8-%EC%95%84%EC%9A%B0%ED%84%B0-%EA%B3%A0%EB%AF%BC-%EB%81%9D/"
     },
     {
-     "id": "bottom-022",
-     "note": "생지 차콜 커브드 청바지로 상의와 같은 톤을 맞춰요."
-    },
-    {
-     "id": "shoes-014",
-     "note": "블랙 니트 슬립온이라 신고 벗기 편해요."
+      "label": "아주경제 · [내일 날씨] 화요일 출근길 최저 0도 '쌀쌀'",
+      "url": "https://www.ajunews.com/view/20261214173003907"
     }
-   ]
-  },
-  {
-   "pick": false,
-   "title": "DISCOVERY 블랙 롱 패딩 + NONBLANK 브라운 하프집 니트 + 블랙 커브드 청바지",
-   "why": "가장 따뜻한 조합이에요. 브라운 하프집 니트 하나만 색으로 두고 블랙 롱 패딩과 블랙 커브드 청바지로 눌렀어요. 추위가 심하거나 퇴근이 많이 늦어질 때 좋아요.",
-   "items": [
-    {
-     "id": "outer-020",
-     "note": "롱 패딩이라 한밤 퇴근길에도 든든해요."
-    },
-    {
-     "id": "top-021",
-     "note": "브라운 하프집 니트로 소재 결 포인트를 줘요."
-    },
-    {
-     "id": "bottom-036",
-     "note": "블랙 커브드 청바지는 와이드 실루엣으로 입어요."
-    },
-    {
-     "id": "shoes-012",
-     "note": "화이트 스니커즈로 무게를 덜어 줘요."
-    }
-   ]
-  }
- ],
- "refs": [
-  {
-   "label": "CJ온스타일 · 남성 패딩 겨울 코디, 상황별 스타일링 팁",
-   "url": "https://display.cjonstyle.com/nfront/content/trend/%EB%82%A8%EC%84%B1-%ED%8C%A8%EB%94%A9-%EA%B2%A8%EC%9A%B8-%EC%BD%94%EB%94%94/index.html"
-  },
-  {
-   "label": "누리지식 · 남자 오버핏 숏패딩 추천과 코디",
-   "url": "https://flow.mbcdy.com/%EB%82%A8%EC%9E%90%EC%98%A4%EB%B2%84%ED%95%8F%EC%88%8F%ED%8C%A8%EB%94%A9-%EC%B6%94%EC%B2%9C%EA%B3%BC-%EC%BD%94%EB%94%94-%EA%B2%A8%EC%9A%B8-%EC%95%84%EC%9A%B0%ED%84%B0-%EA%B3%A0%EB%AF%BC-%EB%81%9D/"
-  },
-  {
-   "label": "아주경제 · [내일 날씨] 화요일 출근길 최저 0도 '쌀쌀'",
-   "url": "https://www.ajunews.com/view/20261214173003907"
-  }
- ]
+  ]
 }
