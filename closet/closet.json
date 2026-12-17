@@ -3811,5 +3811,21 @@
   "acloset_cat": "모자",
   "detail": "black crinkled nylon 5-panel camp cap with white embroidered 'NEWTAPE RUN!' running dog logo",
   "casual_only": true
+ },
+ {
+  "id": "acc-010",
+  "cat": "acc",
+  "name": "NEWTAPE 다크 스모크 스피드 에어 러닝캡",
+  "sub": "cap",
+  "color": "charcoal",
+  "formal": 1,
+  "rain_ok": true,
+  "desc": "다크 스모크(차콜) 나일론 5패널 러닝캡, 같은 톤 'NEWTAPE RUN!' 자수, 둘레 62cm. 블랙(acc-009)과 번갈아 운동용으로",
+  "brand": "NEWTAPE",
+  "acloset_cat": "모자",
+  "detail": "dark smoke charcoal crinkled nylon 5-panel running cap with tonal 'NEWTAPE RUN!' running dog embroidery",
+  "casual_only": true,
+  "photo": "공식 제품 사진(뉴테입 205 다크 스모크)",
+  "exclude": "not_arrived"
  }
 ]
