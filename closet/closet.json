@@ -429,9 +429,10 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "차콜 폴로 니트",
+  "desc": "차콜 폴로 니트, 사이즈 3이라 몸에 붙는 핏(사용자 확인 12/8·12/17). 입으면 출근룩 느낌 — 약속·주력 코디 메인 X",
   "brand": "POTTERY",
-  "acloset_cat": "니트"
+  "acloset_cat": "니트",
+  "low_priority": true
  },
  {
   "id": "top-031",
