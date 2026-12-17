@@ -36,7 +36,7 @@ def describe(o):
     lines = []
     for it in o["items"]:
         c = CLOSET[it["id"]]
-        if c["cat"] == "acc" and c.get("sub") != "bag":
+        if c["cat"] == "acc" and c.get("sub") not in ("bag", "scarf"):  # 가방·머플러는 몸에 보이니 그린다
             continue
         t = c["name"] + " " + c.get("desc", "")
         hint = ""
