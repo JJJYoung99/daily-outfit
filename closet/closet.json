@@ -154,10 +154,11 @@
   "formal": 1,
   "sleeve": "s",
   "warmth": 1,
-  "desc": "블랙 반팔티",
+  "desc": "블랙 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "반팔 티셔츠",
-  "detail": "plain black tee"
+  "detail": "plain black tee",
+  "low_priority": true
  },
  {
   "id": "top-012",
@@ -281,10 +282,11 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 3,
-  "desc": "블랙 케이블 니트",
+  "desc": "블랙 케이블 니트 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "니트",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "low_priority": true
  },
  {
   "id": "top-021",
@@ -309,11 +311,12 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "TONYWACK Baby Alpaca Blend Crew Neck Cardigan (Burnt Olive). 메리노47·알파카29·나일론24, 짧은 기장, 생각보다 두툼함",
+  "desc": "TONYWACK Baby Alpaca Blend Crew Neck Cardigan (Burnt Olive). 메리노47·알파카29·나일론24, 짧은 기장, 생각보다 두툼함 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "가디건",
   "no_layer_inside": true,
-  "detail": "burnt olive (khaki-olive) crew-neck cardigan in baby alpaca-merino blend, short length, ribbed edges, off-center boutonniere button at upper chest, dark buttons"
+  "detail": "burnt olive (khaki-olive) crew-neck cardigan in baby alpaca-merino blend, short length, ribbed edges, off-center boutonniere button at upper chest, dark buttons",
+  "low_priority": true
  },
  {
   "id": "top-023",
@@ -482,10 +485,11 @@
   "formal": 1,
   "sleeve": "s",
   "warmth": 1,
-  "desc": "그레이 반팔티",
+  "desc": "그레이 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "반팔 티셔츠",
-  "detail": "medium grey tee"
+  "detail": "medium grey tee",
+  "low_priority": true
  },
  {
   "id": "top-035",
@@ -1068,10 +1072,11 @@
   "formal": 1,
   "sleeve": "s",
   "warmth": 1,
-  "desc": "차콜 그래픽 반팔티",
+  "desc": "차콜 그래픽 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "반팔 티셔츠",
-  "detail": "charcoal tee with white smudged photo graphic"
+  "detail": "charcoal tee with white smudged photo graphic",
+  "low_priority": true
  },
  {
   "id": "top-077",
@@ -1082,10 +1087,11 @@
   "formal": 1,
   "sleeve": "s",
   "warmth": 1,
-  "desc": "블루그레이 그래픽 반팔티",
+  "desc": "블루그레이 그래픽 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "반팔 티셔츠",
-  "detail": "blue-grey tee with dark face graphic"
+  "detail": "blue-grey tee with dark face graphic",
+  "low_priority": true
  },
  {
   "id": "top-078",
@@ -2790,11 +2796,12 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 스웨이드 라이더 재킷",
+  "desc": "블랙 스웨이드 라이더 재킷 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "재킷",
   "exclude": "on_hold",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "low_priority": true
  },
  {
   "id": "outer-031",
@@ -2820,11 +2827,12 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "블랙 스웨이드 집업 블루종",
+  "desc": "블랙 스웨이드 집업 블루종 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "재킷",
   "exclude": "on_hold",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "low_priority": true
  },
  {
   "id": "outer-033",
@@ -2835,11 +2843,12 @@
   "formal": 3,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "브라운 글렌체크 블레이저",
+  "desc": "브라운 글렌체크 블레이저 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "블레이저",
   "no_work": true,
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "low_priority": true
  },
  {
   "id": "outer-034",
@@ -2850,11 +2859,12 @@
   "formal": 3,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "그레이 글렌체크 블레이저",
+  "desc": "그레이 글렌체크 블레이저 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "블레이저",
   "no_work": true,
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "low_priority": true
  },
  {
   "id": "outer-035",
@@ -3148,10 +3158,11 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "그레이 라운드 가디건",
+  "desc": "그레이 라운드 가디건 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "가디건",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "low_priority": true
  },
  {
   "id": "outer-057",
@@ -3189,10 +3200,11 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "네이비 노르딕 니트 집업",
+  "desc": "네이비 노르딕 니트 집업 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
   "brand": "TONYWACK",
   "acloset_cat": "니트 집업",
-  "no_layer_inside": true
+  "no_layer_inside": true,
+  "low_priority": true
  },
  {
   "id": "outer-060",
