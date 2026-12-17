@@ -3187,10 +3187,11 @@
   "formal": 2,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "그레이 멜란지 가디건. 안에 다른 옷을 받쳐 입지 않고 단추를 잠가 단독으로 입음",
+  "desc": "그레이 멜란지 가디건. 안에 다른 옷을 받쳐 입지 않고 단추를 잠가 단독으로 입음 — 몸에 붙는 핏(사용자 확인 2026-12-17), 주력 코디 X",
   "brand": "RECTO",
   "acloset_cat": "가디건",
-  "no_inner": true
+  "no_inner": true,
+  "low_priority": true
  },
  {
   "id": "outer-059",
