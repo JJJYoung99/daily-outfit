@@ -3456,12 +3456,12 @@
  {
   "id": "shoes-015",
   "cat": "shoes",
-  "name": "화이트 레더 스니커즈",
+  "name": "아이보리 레더 스니커즈",
   "sub": "sneaker",
-  "color": "white",
+  "color": "ivory",
   "formal": 1,
   "rain_ok": true,
-  "desc": "화이트 레더 저먼 트레이너",
+  "desc": "아이보리 레더 저먼 트레이너(화이트로 등록돼 있었음, 사용자 확인 2026-12-17: 아이보리)",
   "brand": "",
   "acloset_cat": "스니커즈",
   "photo": "내 사진에서 손을 지움(자동)"
