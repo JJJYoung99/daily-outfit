@@ -3291,17 +3291,18 @@
  {
   "id": "shoes-003",
   "cat": "shoes",
-  "name": "투스페이스 블랙 레더 스니커즈",
+  "name": "투스페이스 그레이 레더 스니커즈",
   "sub": "sneaker",
-  "color": "black",
+  "color": "gray",
   "formal": 2,
   "rain_ok": true,
-  "desc": "블랙 레더 저먼 트레이너",
+  "desc": "그레이 레더 + 블랙 스웨이드 저먼 트레이너(블랙으로 등록돼 있었음, 사용자 확인 2026-12-17: 그레이)",
   "brand": "투스페이스",
   "acloset_cat": "스니커즈",
   "comfort": "low",
   "note_user": "크고 불편함(평발). 깔창 넣기 전엔 거의 추천 안 함",
-  "work_low": true
+  "work_low": true,
+  "detail": "German army trainer with grey smooth leather body and black suede overlays, black laces, gum-free dark sole"
  },
  {
   "id": "shoes-004",
