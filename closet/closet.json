@@ -3291,18 +3291,17 @@
  {
   "id": "shoes-003",
   "cat": "shoes",
-  "name": "투스페이스 그레이 레더 스니커즈",
+  "name": "투스페이스 블랙 레더 스니커즈",
   "sub": "sneaker",
-  "color": "gray",
+  "color": "black",
   "formal": 2,
   "rain_ok": true,
-  "desc": "그레이 레더 + 블랙 스웨이드 저먼 트레이너(블랙으로 등록돼 있었음, 사용자 확인 2026-12-17: 그레이)",
+  "desc": "블랙 레더 저먼 트레이너",
   "brand": "투스페이스",
   "acloset_cat": "스니커즈",
   "comfort": "low",
   "note_user": "크고 불편함(평발). 깔창 넣기 전엔 거의 추천 안 함",
-  "work_low": true,
-  "detail": "German army trainer with grey smooth leather body and black suede overlays, black laces, gum-free dark sole"
+  "work_low": true
  },
  {
   "id": "shoes-004",
@@ -3571,14 +3570,15 @@
  {
   "id": "shoes-023",
   "cat": "shoes",
-  "name": "아이보리 레더 스니커즈",
+  "name": "그레이 레더 스니커즈",
   "sub": "sneaker",
-  "color": "ivory",
+  "color": "lightgray",
   "formal": 1,
   "rain_ok": true,
-  "desc": "아이보리 레더 저먼 트레이너",
+  "desc": "라이트그레이 레더 저먼 트레이너(아이보리로 등록돼 있었음, 사용자 확인 2026-12-17: 그레이)",
   "brand": "",
-  "acloset_cat": "스니커즈"
+  "acloset_cat": "스니커즈",
+  "detail": "light grey leather German army trainer with grey suede toe overlay, tan gum sole"
  },
  {
   "id": "shoes-024",
