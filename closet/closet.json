@@ -2100,7 +2100,7 @@
   "formal": 1,
   "sleeve": "l",
   "warmth": 2,
-  "desc": "브라운 커브드 데님",
+  "desc": "브라운 커브드 데님, 살짝 올리브(초록) 기운이 도는 브라운(사용자: '약간 초록빛나는 커브드 청바지')",
   "brand": "siiido",
   "acloset_cat": "청바지"
  },
@@ -3765,13 +3765,12 @@
   "color": "navy",
   "formal": 2,
   "sleeve": "l",
-  "warmth": 2,
-  "desc": "쿨 다크 네이비 메리노 울 100% 파인 게이지 긴팔 폴로 니트 (XXL, 같은 색 단추 3개, 로고 없음, 칼라가 힘 있게 섬). 피부가 민감해 안에 얇은 언더셔츠를 받쳐 입기",
+  "warmth": 1,
+  "desc": "쿨 다크 네이비 메리노 울 100% 파인 게이지 긴팔 폴로 니트 (XXL, 같은 색 단추 3개, 로고 없음, 칼라가 힘 있게 섬). 실물이 많이 얇음(2026-12-17 도착) — 겨울엔 단독 X, 코트·재킷 안 이너로만. 피부가 민감해 안에 얇은 언더셔츠를 받쳐 입기",
   "detail": "dark navy fine-gauge merino wool long-sleeve polo knit with a crisp flat collar and three same-color buttons, no logo, regular fit",
   "brand": "MANGO",
   "acloset_cat": "니트",
-  "photo": "공식 제품 사진(망고 47071372 네이비)",
-  "exclude": "not_arrived"
+  "photo": "공식 제품 사진(망고 47071372 네이비)"
  },
  {
   "id": "acc-007",
@@ -3798,5 +3797,19 @@
   "brand": "Cartier",
   "acloset_cat": "시계",
   "detail": "Cartier Tank Must rectangular steel dress watch on a leather strap"
+ },
+ {
+  "id": "acc-009",
+  "cat": "acc",
+  "name": "NEWTAPE RUN 블랙 나일론 캠프캡",
+  "sub": "cap",
+  "color": "black",
+  "formal": 1,
+  "rain_ok": true,
+  "desc": "블랙 나일론 5패널 캠프캡, 정면에 흰색 'NEWTAPE RUN!' 러닝 개 자수",
+  "brand": "NEWTAPE",
+  "acloset_cat": "모자",
+  "detail": "black crinkled nylon 5-panel camp cap with white embroidered 'NEWTAPE RUN!' running dog logo",
+  "casual_only": true
  }
 ]
