@@ -3862,5 +3862,18 @@
   "acloset_cat": "티셔츠",
   "exclude": "not_arrived",
   "photo": "무신사 상품 사진(5732790)"
+ },
+ {
+  "id": "acc-011",
+  "cat": "acc",
+  "sub": "scarf",
+  "name": "존스톤즈 오브 엘긴 차콜 캐시미어 머플러",
+  "color": "charcoal",
+  "warmth": 2,
+  "desc": "구매 후보(아직 없음). 캐시미어 100% 무지 차콜, 180×25cm, 끝 술 장식",
+  "brand": "Johnstons of Elgin",
+  "detail": "plain solid charcoal grey 100% cashmere scarf, soft brushed surface, short fringe at both ends, no logo or visible label",
+  "exclude": "not_owned",
+  "photo": "공식몰 상품 사진(WA000016HA0700N)"
  }
 ]

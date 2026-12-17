@@ -42,6 +42,38 @@
       ]
     },
     {
+      "pick": false,
+      "title": "[머플러 미리보기] RECTO 블랙 레더 봄버 + 더니트컴퍼니 블랙 캐시미어 니트 + siiido 브라운 커브드 청바지 + 그레이 레더 스니커즈 + 존스톤즈 차콜 머플러",
+      "why": "구매 후보 존스톤즈 차콜 캐시미어 머플러를 이 코디에 둘렀을 때 모습(아직 없는 옷).",
+      "items": [
+        {
+          "id": "outer-039",
+          "note": "렉토 블랙 레더 봄버(세미오버)."
+        },
+        {
+          "id": "top-116",
+          "note": "더니트컴퍼니 블랙 캐시미어 니트로 레더와 같은 블랙을 이어요."
+        },
+        {
+          "id": "bottom-037",
+          "note": "시도 브라운 커브드 데님이 포인트예요."
+        },
+        {
+          "id": "shoes-023",
+          "note": "그레이 레더 스니커즈."
+        },
+        {
+          "id": "acc-008",
+          "note": "까르띠에 탱크 머스트."
+        },
+        {
+          "id": "acc-011",
+          "note": "목에 한 번 감고 끝을 앞으로 늘어뜨림"
+        }
+      ],
+      "draw": "Charcoal cashmere scarf wrapped once around the neck with both ends hanging in front, inside the open outerwear. Outerwear worn open, top untucked."
+    },
+    {
       "title": "RECTO 다크 멜란지 그레이 더블 코트 + siiido 오트밀 리브 모크넥 니트 + SONGZIO 블랙 와이드 긴바지",
       "why": "마일드마켓 겨울 코트 공식(롱코트 + 오트밀 골지 니트 + 블랙 와이드 + 블랙 더비)이에요. '코트 안에 니트까지가 연말룩'이라는 그 공식대로 도톰한 오트밀 골지 한 겹만 넣고, 블랙 바지로 아래를 잡아 그레이 코트가 흐려 보이지 않게 했어요.",
       "items": [
