@@ -48,6 +48,66 @@
     },
     {
       "pick": false,
+      "title": "RECTO 블랙 레더 봄버 + 브라운야드 블랙 니트 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
+      "why": "레퍼런스: @outfitnotesstyle 쇼츠 '남자 무스탕 코디 모음' 첫 컷(블랙 레더 시어링 칼라 재킷 + 블랙 이너 + 차콜 와이드 트라우저). 블랙 레더는 세미오버핏인 렉토로 골랐어요. 실내에서는 블랙 니트 + 차콜 와이드라 어둡고 깔끔해요.",
+      "items": [
+        {
+          "id": "outer-039",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "top-029",
+          "note": ""
+        },
+        {
+          "id": "bottom-043",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        },
+        {
+          "id": "acc-004",
+          "note": ""
+        }
+      ],
+      "draw": "Black leather bomber jacket worn open, relaxed black crewneck knit, charcoal pinstripe wide pleated trousers, glossy black derby shoes, silver ring. Dark moody monochrome. Outerwear worn open, top untucked."
+    },
+    {
+      "pick": false,
+      "title": "브라운 무스탕 + 브라운야드 블랙 니트 + 시도 인디고 카펜터 데님 + 브라운 스웨이드 스니커즈",
+      "why": "레퍼런스: @outfitnotesstyle 쇼츠 같은 영상의 브라운 레더 시어링 + 니트 + 짙은 워싱 와이드 데님 컷. 무스탕의 브라운과 진한 인디고 데님이 소재·색 대비를 만들고, 실내에서는 블랙 니트 + 진청으로 어둡게 정리돼요.",
+      "items": [
+        {
+          "id": "outer-029",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "top-029",
+          "note": ""
+        },
+        {
+          "id": "bottom-024",
+          "note": ""
+        },
+        {
+          "id": "shoes-002",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Dark brown leather shearling aviator jacket with tan shearling collar worn open, relaxed black crewneck knit, dark indigo wide carpenter jeans, brown suede German trainers. Outerwear worn open, top untucked."
+    },
+    {
+      "pick": false,
       "title": "브라운 무스탕 + 브라운야드 블랙 니트 + 흰 티 밑단 + 블랭크룸 블랙 초콜릿 투턱 와이드 + 브라운 스웨이드 스니커즈",
       "why": "레퍼런스: @outfitnotesstyle 쇼츠 '남자 무스탕 코디 모음' 자전거 컷(다크브라운 무스탕 + 흰 티 밑단 + 다크브라운 투턱 와이드 + 브라운 스웨이드 신발). 브라운 톤온톤이라 무스탕과 바지가 한 덩어리로 이어지고, 흰 티 밑단 1–2cm가 포인트예요. 실내에서는 블랙 니트 + 짙은 초콜릿 바지라 어둡게 정리돼요.",
       "items": [
@@ -77,34 +137,6 @@
         }
       ],
       "draw": "Dark brown leather shearling aviator jacket with cream shearling collar and cuffs worn open, relaxed black crewneck knit with a white t-shirt hem showing 1-2cm below it, very dark chocolate brown two-pleat wide trousers, brown suede German trainers. Tonal brown look. Outerwear worn open, top untucked."
-    },
-    {
-      "pick": false,
-      "title": "브라운 무스탕 + 브라운야드 블랙 니트 + 시도 인디고 카펜터 데님 + 브라운 스웨이드 스니커즈",
-      "why": "레퍼런스: @outfitnotesstyle 쇼츠 같은 영상의 브라운 레더 시어링 + 니트 + 짙은 워싱 와이드 데님 컷. 무스탕의 브라운과 진한 인디고 데님이 소재·색 대비를 만들고, 실내에서는 블랙 니트 + 진청으로 어둡게 정리돼요.",
-      "items": [
-        {
-          "id": "outer-029",
-          "note": "앞을 열고"
-        },
-        {
-          "id": "top-029",
-          "note": ""
-        },
-        {
-          "id": "bottom-024",
-          "note": ""
-        },
-        {
-          "id": "shoes-002",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Dark brown leather shearling aviator jacket with tan shearling collar worn open, relaxed black crewneck knit, dark indigo wide carpenter jeans, brown suede German trainers. Outerwear worn open, top untucked."
     },
     {
       "pick": false,
