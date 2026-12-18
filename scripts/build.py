@@ -426,7 +426,7 @@ def outfit_block(d, o, idx, prefix):
              '<span class="badge auto">옷장 자동 조합</span>' if o.get("auto") else '<span class="badge alt">대안</span>')
     hidden = " hidden" if idx else ""
     fav = json.dumps({"id": f'{d["date"]}-{idx + 1}', "when": fmt_date(d["date"], d["weekday"]), "title": o["title"], "why": o["why"],
-                      "img": f'img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg',
+                      "img": f'img/{d["date"]}-{idx + 1}-{img_key(o)}.jpg', "char": f'img/char/{d["date"]}-{idx + 1}-{img_key(o)}.jpg',
                       "items": [{"id": it["id"], "name": CLOSET[it["id"]]["name"],
                                  "part": CLOSET[it["id"]].get("acloset_cat") or PART[CLOSET[it["id"]]["cat"]]} for it in o["items"]]},
                      ensure_ascii=False)
@@ -686,7 +686,12 @@ FAV_JS = r"""
     var a=load().slice().reverse(); box.textContent='';
     if(!a.length){ box.appendChild(el('p','note','코디 화면에서 "이 코디 저장"을 누르면 여기에 모여요.')); return; }
     a.forEach(function(v){
-      var art=el('article','outfit main'), fig=el('figure'), img=el('img'); img.src=v.img; img.alt=v.title+' 코디'; img.loading='lazy'; fig.appendChild(img);
+      var art=el('article','outfit main'), fig=el('figure'), img=el('img'); img.alt=v.title+' 코디'; img.loading='lazy';
+      // 캐릭터 그림 → 플랫레이 → 옷 사진 묶음 순서로 보여준다(옛 그림 파일이 없어져도 깨지지 않게)
+      var srcs=[v.char||v.img.replace('img/','img/char/'), v.img];
+      img.onerror=function(){ var s=srcs.shift(); if(s){ img.src=s; return; } img.remove(); var g=el('div','favgrid');
+        v.items.forEach(function(it){ var t=el('img'); t.src='items/'+it.id+'.jpg'; t.alt=''; g.appendChild(t); }); fig.appendChild(g); };
+      img.src=srcs.shift(); fig.appendChild(img);
       var d=el('div','desc'), t=el('div','otitle'); t.appendChild(el('span','badge','저장')); t.appendChild(el('h3',null,v.title)); d.appendChild(t);
       d.appendChild(el('p','note',v.when)); d.appendChild(el('p','why',v.why));
       var ul=el('ul','items');
@@ -735,7 +740,7 @@ def build_favorites():
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>저장한 코디</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
-<style>{CSS}</style></head><body><div class="wrap">
+<style>{CSS}.favgrid{{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px;background:#f1efeb}}.favgrid img{{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:8px}}</style></head><body><div class="wrap">
 <header><span class="eyebrow">마음에 들어서 저장한 코디</span><h1>저장한 코디</h1></header>
 <a class="navlink" href="./">← 내일의 코디</a>
 <section><h2>버튼으로 저장한 코디</h2><p class="note">이 기기의 이 브라우저에만 저장돼요.</p><div id="mine"></div></section>
