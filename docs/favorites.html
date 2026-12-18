@@ -115,7 +115,8 @@ footer { font-size:12px; color:var(--muted); }
     a.forEach(function(v){
       var art=el('article','outfit main'), fig=el('figure'), img=el('img'); img.alt=v.title+' 코디'; img.loading='lazy';
       // 캐릭터 그림 → 플랫레이 → 옷 사진 묶음 순서로 보여준다(옛 그림 파일이 없어져도 깨지지 않게)
-      var srcs=[v.char||v.img.replace('img/','img/char/'), v.img];
+      var key=v.items.map(function(x){return x.id;}).join(','), m=window.CHARMAP||{id:{},items:{}};
+      var srcs=[m.items[key], v.char, m.id[v.id], v.img].filter(Boolean);
       img.onerror=function(){ var s=srcs.shift(); if(s){ img.src=s; return; } img.remove(); var g=el('div','favgrid');
         v.items.forEach(function(it){ var t=el('img'); t.src='items/'+it.id+'.jpg'; t.alt=''; g.appendChild(t); }); fig.appendChild(g); };
       img.src=srcs.shift(); fig.appendChild(img);
@@ -130,6 +131,6 @@ footer { font-size:12px; color:var(--muted); }
       d.appendChild(b); art.appendChild(fig); art.appendChild(d); box.appendChild(art);
     });
   }
-  draw();
+  fetch('charmap.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(m){window.CHARMAP=m;}).catch(function(){}).then(draw);
 })();
 </script></body></html>
