@@ -16,27 +16,27 @@
   "outfits": [
     {
       "pick": true,
-      "title": "RECTO 블랙 발마칸 코트 + 더니트컴퍼니 블랙 캐시미어 니트 + 시도 다크브라운 투턱 바지 + 그레이 레더 스니커즈",
-      "why": "위는 블랙 코트·블랙 니트로 깔끔하게 통일하고, 포인트는 다크브라운 투턱 바지 하나만 줬어요. 신발은 그레이 레더 스니커즈로 힘을 살짝 뺐어요. 낮 약속부터 밤 모임까지 이어지고 귀갓길이 영하라 엉덩이를 덮는 울 코트로 보온을 챙겼어요. 니트가 얇아 안에 블랙 긴팔 티를 받쳐 입어요.",
+      "title": "RECTO 블랙 발마칸 코트 + ART IF ACTS 블랙 가디건 + 워시드 블랙 셔츠 + MASION MINED 다크그린 벨벳 와이드 팬츠 + 아이보리 레더 스니커즈",
+      "why": "이번 주에 안 입은 옷으로만 골랐어요. 위는 블랙 셔츠에 블랙 가디건을 잠가 입고 블랙 코트까지 블랙으로 통일했어요. 포인트는 다크그린 벨벳 와이드 팬츠 하나예요. 벨벳은 저녁 자리에 어울리고 두꺼워서 영하 귀갓길에도 따뜻해요. 신발은 아이보리 레더 스니커즈로 힘을 뺐어요.",
       "items": [
         {
           "id": "outer-026",
           "note": "앞을 열고"
         },
         {
-          "id": "top-116",
-          "note": "안에 블랙 긴팔 티"
+          "id": "outer-057",
+          "note": "단추 잠가 니트처럼"
         },
         {
-          "id": "top-035",
-          "note": "이너(안 보임)"
+          "id": "top-042",
+          "note": "깃만 살짝"
         },
         {
-          "id": "bottom-006",
-          "note": "니트는 넣지 않고"
+          "id": "bottom-012",
+          "note": ""
         },
         {
-          "id": "shoes-023",
+          "id": "shoes-015",
           "note": ""
         },
         {
@@ -44,7 +44,7 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan overcoat worn open, thin black cashmere mock-neck knit untucked, dark brown two-pleat wide trousers whose hems rest on the shoes, light grey leather German trainers. Clean, minimal, no visible inner tee."
+      "draw": "Black wool balmacaan overcoat worn open; black round-neck cardigan fully buttoned like a sweater with a washed black shirt collar showing; dark green velvet wide trousers with soft sheen, hems resting on ivory leather German trainers. Clean, minimal, untucked."
     },
     {
       "pick": false,
