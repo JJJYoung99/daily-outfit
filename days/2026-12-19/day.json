@@ -105,6 +105,34 @@
         }
       ],
       "draw": "Black wool balmacaan long coat worn open, relaxed black crewneck knit, very dark chocolate-brown two-pleat wide trousers, ivory leather German trainers. Outerwear worn open, top untucked."
+    },
+    {
+      "pick": false,
+      "title": "브라운 무스탕 + DRAW FIT 그레이 하프집 니트 + 쿠어 크림 와이드 + 브라운 스웨이드 스니커즈",
+      "why": "레퍼런스: 사용자가 보내 준 @fashionnam 쇼츠 '무스탕 코디 모음' 첫 컷(브라운 시어링 + 라이트그레이 니트 + 에크루 와이드 데님 + 브라운 신발). 브라운·그레이·크림 뉴트럴 톤온톤이라 무스탕과 색이 자연스럽게 이어져요.",
+      "items": [
+        {
+          "id": "outer-029",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "top-026",
+          "note": "지퍼는 살짝만 내려서"
+        },
+        {
+          "id": "bottom-018",
+          "note": ""
+        },
+        {
+          "id": "shoes-002",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Oversized brown suede shearling aviator jacket with big tan shearling collar worn open, soft grey half-zip knit sweater, cream ecru relaxed wide trousers pooling over brown suede German trainers. Warm neutral tonal look like a London street snap. Outerwear worn open, top untucked."
     }
   ],
   "refs": [
