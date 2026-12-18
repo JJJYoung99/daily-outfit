@@ -16,12 +16,12 @@
   "outfits": [
     {
       "pick": true,
-      "title": "A. 무스탕 + 블랙 니트 + 화이트 셔츠 깃 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비",
-      "why": "레퍼런스: solito Dgo9-k5kgHy(숏재킷 + 차콜 핀스트라이프 와이드 + 블랙 더비)와 핀터레스트 preppy(크루 니트 + 셔츠 카라). 실내: 블랙 니트 위로 흰 셔츠 깃만 살짝, 포인트는 핀스트라이프 볼륨 실루엣.",
+      "title": "블랙 발마칸 + 블랙 니트 + 흰 셔츠 깃 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비",
+      "why": "레퍼런스: solito Dgo9-k5kgHy(차콜 핀스트라이프 와이드 + 블랙 더비)·웹툰 범태하(블랙 롱코트 + 블랙 이너)·핀터레스트 프레피(크루 니트 + 셔츠 깃). 블랙·차콜·화이트 무채색 톤온톤이에요. 실내에서는 블랙 니트 위로 흰 셔츠 깃이 얼굴 가까이를 밝히고, 핀스트라이프 볼륨 바지가 실루엣 포인트예요.",
       "items": [
         {
-          "id": "outer-029",
-          "note": ""
+          "id": "outer-026",
+          "note": "앞을 열고"
         },
         {
           "id": "top-029",
@@ -29,7 +29,7 @@
         },
         {
           "id": "top-010",
-          "note": ""
+          "note": "깃과 밑단만 살짝"
         },
         {
           "id": "bottom-043",
@@ -44,35 +44,7 @@
           "note": ""
         }
       ],
-      "draw": "Brown shearling aviator jacket worn open, relaxed black crewneck knit with a crisp white shirt collar and 1cm hem peeking out, charcoal pinstripe voluminous wide trousers, glossy black derby shoes. Outerwear worn open, top untucked."
-    },
-    {
-      "pick": false,
-      "title": "B. 무스탕 + 블랙 니트 + 시도 그레이블루 커브드 데님 + 블랙 레더 스니커즈",
-      "why": "레퍼런스: 12/17 직접 고르신 공식(블랙 상의 + 커브드 하의 포인트 + 레더 스니커즈)과 mildmarket FORMULA 04(블랙 + 그레이 데님 톤온톤). 실내: 블랙 니트 + 청록빛 그레이 커브드 데님.",
-      "items": [
-        {
-          "id": "outer-029",
-          "note": ""
-        },
-        {
-          "id": "top-029",
-          "note": ""
-        },
-        {
-          "id": "bottom-028",
-          "note": ""
-        },
-        {
-          "id": "shoes-003",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Brown shearling aviator jacket worn open, relaxed black crewneck knit, grey-blue curved wide jeans with a slight teal cast, black leather German trainers. Outerwear worn open, top untucked."
+      "draw": "Black wool balmacaan long coat worn open, relaxed black crewneck knit with a crisp white shirt collar and 1cm hem peeking out, charcoal pinstripe voluminous wide trousers, glossy black derby shoes. Monochrome black-charcoal-white. Outerwear worn open, top untucked."
     },
     {
       "pick": false,
@@ -108,8 +80,8 @@
     },
     {
       "pick": false,
-      "title": "D. 블랙 발마칸 + 블랙 니트 + 블랙 초콜릿 투턱 + 아이보리 레더 스니커즈 + 차콜 머플러",
-      "why": "레퍼런스: 웹툰 범태하 6화(롱코트 + 블랙 이너 + 롱 머플러 늘어뜨림)·whtwilludo DgjbJrxk8BR(초콜릿 브라운 와이드 하의 포인트). 머플러는 구매 후보 존스톤즈.",
+      "title": "D. 블랙 발마칸 + 블랙 니트 + 블랙 초콜릿 투턱 + 아이보리 레더 스니커즈",
+      "why": "레퍼런스: 웹툰 범태하(롱코트 + 블랙 이너)·whtwilludo DgjbJrxk8BR(초콜릿 브라운 와이드 하의 포인트).",
       "items": [
         {
           "id": "outer-026",
@@ -128,47 +100,11 @@
           "note": ""
         },
         {
-          "id": "acc-011",
-          "note": ""
-        },
-        {
           "id": "acc-008",
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan long coat worn open, relaxed black crewneck knit, very dark chocolate-brown two-pleat wide trousers, ivory leather German trainers, plain charcoal cashmere scarf draped loosely with ends hanging. Outerwear worn open, top untucked."
-    },
-    {
-      "pick": false,
-      "title": "NOIR LARMES 브라운 무스탕 + 더니트컴퍼니 블랙 캐시미어 모크넥 + 송지오 블랙 와이드 + 블랙 더비",
-      "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 1화 첫 등장(시어링 재킷 + 블랙 하이넥 + 블랙 팬츠)과 40화(롱코트 + 블랙 모크넥 + 블랙 팬츠), 20화 조연의 브라운 시어링 에비에이터. 실내에서는 블랙 모크넥 + 블랙 와이드 한 줄로 떨어져 깔끔하고 몸이 덜 드러나요. 밖에서는 무스탕 시어링 칼라 하나가 포인트예요. 니트가 얇아 안에 블랙 긴팔 티를 받쳐요.",
-      "items": [
-        {
-          "id": "outer-029",
-          "note": "앞을 열고"
-        },
-        {
-          "id": "top-116",
-          "note": "안에 블랙 긴팔 티"
-        },
-        {
-          "id": "top-035",
-          "note": "이너"
-        },
-        {
-          "id": "bottom-027",
-          "note": ""
-        },
-        {
-          "id": "shoes-022",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Brown shearling mouton aviator jacket worn open with cream shearling collar, thin black cashmere mock-neck knit, black wide trousers in one clean dark line, glossy black leather derby shoes. Moody all-black inner like a Korean webtoon male lead. Outerwear worn open, top untucked."
+      "draw": "Black wool balmacaan long coat worn open, relaxed black crewneck knit, very dark chocolate-brown two-pleat wide trousers, ivory leather German trainers. Outerwear worn open, top untucked."
     }
   ],
   "refs": [
