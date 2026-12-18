@@ -16,15 +16,15 @@
   "outfits": [
     {
       "pick": true,
-      "title": "⑦ 브라운 무스탕 + 오트밀 모크넥 + 차콜 스트라이프 볼륨 팬츠 + 블랙 더비",
-      "why": "레퍼런스: solito Dgo9-k5kgHy(올리브브라운 숏재킷 + 아이보리 이너 + 차콜 핀스트라이프 와이드 + 블랙 더비). 실내에서 아우터를 벗으면 오트밀 골지 모크넥과 핀스트라이프 볼륨 팬츠만 남아요. 부드러운 톤과 바지 실루엣 포인트로 단정하면서 편안한 인상이에요. 니트가 컴포트 핏의 두꺼운 골지라 몸에 붙지 않고, 무스탕이라 체감 -6°인 밤 귀갓길에도 따뜻해요.",
+      "title": "NOIR LARMES 브라운 무스탕 + 브라운야드 딥그린 니트 + BEGIN 차콜 스트라이프 볼륨 팬츠 + 블랙 더비",
+      "why": "레퍼런스: solito Dgo9-k5kgHy + 핀터레스트 preppy-christmas(딥그린 크루). 실내에서는 짙은 올리브 그린 니트와 차콜 핀스트라이프 볼륨 팬츠만 남아요. 니트가 어두운 색에 릴랙스 핏·드롭 숄더라 몸이 덜 부각되고, 포인트 색은 이 니트 하나예요. 체감 -6°인 밤 귀갓길은 무스탕으로 막아요.",
       "items": [
         {
           "id": "outer-029",
           "note": ""
         },
         {
-          "id": "top-117",
+          "id": "top-025",
           "note": ""
         },
         {
@@ -40,7 +40,7 @@
           "note": ""
         }
       ],
-      "draw": "Brown shearling mouton short jacket worn open, oatmeal ribbed mock-neck sweater, charcoal pinstripe voluminous wide trousers, black leather derby shoes. Outerwear worn open, top untucked unless buttoned cardigan."
+      "draw": "Brown shearling mouton short jacket worn open, dark olive deep-green fine-gauge crewneck sweater with relaxed fit and dropped shoulders, charcoal pinstripe voluminous wide trousers, black leather derby shoes. Outerwear worn open, top untucked."
     },
     {
       "pick": false,
