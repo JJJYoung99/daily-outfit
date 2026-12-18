@@ -688,7 +688,8 @@ FAV_JS = r"""
     a.forEach(function(v){
       var art=el('article','outfit main'), fig=el('figure'), img=el('img'); img.alt=v.title+' 코디'; img.loading='lazy';
       // 캐릭터 그림 → 플랫레이 → 옷 사진 묶음 순서로 보여준다(옛 그림 파일이 없어져도 깨지지 않게)
-      var srcs=[v.char||v.img.replace('img/','img/char/'), v.img];
+      var key=v.items.map(function(x){return x.id;}).join(','), m=window.CHARMAP||{id:{},items:{}};
+      var srcs=[m.items[key], v.char, m.id[v.id], v.img].filter(Boolean);
       img.onerror=function(){ var s=srcs.shift(); if(s){ img.src=s; return; } img.remove(); var g=el('div','favgrid');
         v.items.forEach(function(it){ var t=el('img'); t.src='items/'+it.id+'.jpg'; t.alt=''; g.appendChild(t); }); fig.appendChild(g); };
       img.src=srcs.shift(); fig.appendChild(img);
@@ -703,12 +704,29 @@ FAV_JS = r"""
       d.appendChild(b); art.appendChild(fig); art.appendChild(d); box.appendChild(art);
     });
   }
-  draw();
+  fetch('charmap.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(m){window.CHARMAP=m;}).catch(function(){}).then(draw);
 })();
 """
 
 
+def write_charmap():
+    """저장한 코디(브라우저 저장)가 지금 있는 캐릭터 그림을 찾게: 날짜-번호와 옷 구성 → 그림 경로."""
+    by_id, by_items = {}, {}
+    for f in sorted((ROOT / "days").glob("*/day.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for i, o in enumerate(all_outfits(d)):
+            exact = DOCS / "img" / "char" / f'{d["date"]}-{i + 1}-{img_key(o)}.jpg'
+            cands = [exact] if exact.exists() else sorted((DOCS / "img" / "char").glob(f'{d["date"]}-{i + 1}-*.jpg'), key=lambda x: x.stat().st_mtime)[-1:]
+            if cands:
+                rel = f"img/char/{cands[0].name}"
+                by_id[f'{d["date"]}-{i + 1}'] = rel
+                if exact.exists():
+                    by_items[",".join(it["id"] for it in o["items"])] = rel
+    (DOCS / "charmap.json").write_text(json.dumps({"id": by_id, "items": by_items}, ensure_ascii=False), encoding="utf-8")
+
+
 def build_favorites():
+    write_charmap()
     f = ROOT / "favorites.json"
     favs = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
     (DOCS / "fav").mkdir(parents=True, exist_ok=True)
