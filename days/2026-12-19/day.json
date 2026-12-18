@@ -16,27 +16,23 @@
   "outfits": [
     {
       "pick": true,
-      "title": "RECTO 블랙 발마칸 코트 + ART IF ACTS 블랙 가디건 + 워시드 블랙 셔츠 + MASION MINED 다크그린 벨벳 와이드 팬츠 + 아이보리 레더 스니커즈",
-      "why": "이번 주에 안 입은 옷으로만 골랐어요. 위는 블랙 셔츠에 블랙 가디건을 잠가 입고 블랙 코트까지 블랙으로 통일했어요. 포인트는 다크그린 벨벳 와이드 팬츠 하나예요. 벨벳은 저녁 자리에 어울리고 두꺼워서 영하 귀갓길에도 따뜻해요. 신발은 아이보리 레더 스니커즈로 힘을 뺐어요.",
+      "title": "① 블랙 롱코트 + 화이트 셔츠 + 블랙 타이 + 블랙 와이드",
+      "why": "레퍼런스: owncolor DgPA_FdkoO2 3번. 블랙 타이는 갖고 계신 걸로(옷장 미등록). ",
       "items": [
         {
           "id": "outer-026",
-          "note": "앞을 열고"
-        },
-        {
-          "id": "outer-057",
-          "note": "단추 잠가 니트처럼"
-        },
-        {
-          "id": "top-042",
-          "note": "깃만 살짝"
-        },
-        {
-          "id": "bottom-012",
           "note": ""
         },
         {
-          "id": "shoes-015",
+          "id": "top-010",
+          "note": ""
+        },
+        {
+          "id": "bottom-027",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
           "note": ""
         },
         {
@@ -44,114 +40,313 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan overcoat worn open; black round-neck cardigan fully buttoned like a sweater with a washed black shirt collar showing; dark green velvet wide trousers with soft sheen, hems resting on ivory leather German trainers. Clean, minimal, untucked."
+      "draw": "Black long balmacaan coat worn open, crisp white shirt buttoned to the top with a slim solid black necktie, black wide trousers, black leather derby shoes. Outerwear worn open, top untucked unless buttoned cardigan."
     },
     {
       "pick": false,
-      "title": "MASION MARGIELA 네이비 퀼팅 코트 + ART IF ACTS 블랙 브이넥 니트 + ART IF ACTS 아이보리 와이드 팬츠 + 닥터마틴 블랙 더비",
-      "why": "블랙 니트 + 연한 아이보리 와이드 팬츠로 위는 어둡고 아래는 밝은 대비를 주고, 색은 네이비 코트 한 군데만 썼어요. 니트 목선으로 화이트 티가 1~2cm 보이게 해서 흰 티 레이어드는 살짝만 했고요. -4°의 한파라 무릎까지 내려오는 퀼팅 다운 코트로 보온을 챙겼어요.",
+      "title": "② 블랙 숏코트 + 화이트 옥스퍼드 + 블랙 타이 + 블랙 커브드 데님 + 가죽 가방",
+      "why": "레퍼런스: solito Dgme35YkofW 2번. 블랙 타이는 갖고 계신 걸로(옷장 미등록). ",
       "items": [
         {
-          "id": "outer-021",
-          "note": "마르지엘라 네이비 퀼팅 롱 다운코트가 오늘의 포인트 색이자 한파 대비."
+          "id": "outer-028",
+          "note": ""
         },
         {
-          "id": "top-032",
-          "note": "블랙 브이넥 니트, 박시하게 입고 넣지 않아요."
+          "id": "top-043",
+          "note": ""
         },
         {
-          "id": "top-070",
-          "note": "니트 안에 받친 화이트 긴팔 티, 목·밑단으로 살짝만 보이게."
+          "id": "bottom-036",
+          "note": ""
         },
         {
-          "id": "bottom-010",
-          "note": "아이보리 와이드 치노, 밑단이 신발 위에 한 번 쌓이게."
-        },
-        {
-          "id": "shoes-022",
-          "note": "블랙 더비로 밑창 도톰하게 무게를 잡아요. 비·눈에도 괜찮아요."
+          "id": "shoes-003",
+          "note": ""
         },
         {
           "id": "acc-003",
-          "note": "르메르 블랙 호보백."
+          "note": ""
         },
         {
-          "id": "acc-007",
-          "note": "지샥 메탈 시계로 실버 포인트."
+          "id": "acc-008",
+          "note": ""
         }
-      ]
+      ],
+      "draw": "Black wool short coat worn open, white oxford shirt with a slim black necktie, washed black curved wide jeans, black leather German trainers, black shoulder bag. Outerwear worn open, top untucked unless buttoned cardigan."
     },
     {
       "pick": false,
-      "title": "DISCOVERY 블랙 롱 패딩 + NONBLANK 브라운 하프집 니트 + siiido 차콜 커브드 청바지 + ROMANTIC MOVE 블랙 첼시 부츠",
-      "why": "가장 따뜻한 버전이에요. 블랙 롱패딩과 차콜 데님 위에 브라운 하프집 니트 한 군데만 색을 주고, 신발은 블랙 첼시 부츠로 마무리했어요. 휴일이라 부츠를 신어도 부담 없어요.",
+      "title": "③ 차콜 가디건 + 라이트블루 셔츠 + 블랙 타이 + 차콜 스트라이프 볼륨 팬츠 + 로퍼",
+      "why": "레퍼런스: 핀터레스트 cardigan-tie-outfit-men. 블랙 타이는 갖고 계신 걸로(옷장 미등록). ",
       "items": [
         {
-          "id": "outer-020",
-          "note": "블랙 퍼 후드 롱패딩, 영하 날씨에 가장 든든해요."
+          "id": "outer-026",
+          "note": ""
         },
         {
-          "id": "top-021",
-          "note": "브라운 하프집 니트가 이 코디의 포인트 색."
+          "id": "outer-060",
+          "note": ""
         },
         {
-          "id": "bottom-022",
-          "note": "차콜 커브드 생지 데님, 밑단이 부츠 위에 쌓이게."
+          "id": "top-003",
+          "note": ""
         },
         {
-          "id": "shoes-024",
-          "note": "블랙 첼시 부츠, 방수 걱정이 적어요."
+          "id": "bottom-043",
+          "note": ""
         },
         {
-          "id": "acc-003",
-          "note": "르메르 블랙 호보백."
+          "id": "shoes-018",
+          "note": ""
         }
-      ]
+      ],
+      "draw": "Black long coat worn open over a charcoal round-neck cardigan buttoned, light blue oxford shirt collar with a black necktie, charcoal pinstripe voluminous wide trousers, black penny loafers. Outerwear worn open, top untucked unless buttoned cardigan."
     },
     {
       "pick": false,
-      "title": "Millo Archive 그레이 체크 셔츠 + ART IF ACTS 네이비 브이넥 니트 + 지오송지오 블랙 후드 패딩 + 쿠어 카키 와이드 팬츠",
-      "why": "그레이 셔츠 깃을 니트 밖으로 살짝 빼 겹침 디테일을 주고, 색은 카키 바지 한 군데만 썼어요. 후드 패딩이라 가볍게 걸치고 나가기 좋아요.",
+      "title": "④ 그레이 코트 + 체크 셔츠 + 네이비 브이넥 + 블랙 벌룬 데님 + 로퍼",
+      "why": "레퍼런스: 해피가이정호 인스타 DgPaosmNsDn. ",
       "items": [
         {
-          "id": "outer-005",
-          "note": "블랙 후드 패딩 파카, 캐주얼하게 걸쳐요."
+          "id": "outer-004",
+          "note": ""
         },
         {
           "id": "top-041",
-          "note": "그레이 체크 셔츠, 깃과 밑단만 니트 밖으로."
+          "note": ""
         },
         {
           "id": "top-033",
-          "note": "아주 짙은 네이비 브이넥 니트라 블랙처럼 보여요."
+          "note": ""
         },
         {
-          "id": "bottom-009",
-          "note": "카키 와이드 치노가 포인트 색."
+          "id": "bottom-021",
+          "note": ""
         },
         {
-          "id": "shoes-015",
-          "note": "아이보리 레더 스니커즈, 비·눈에도 괜찮아요."
-        },
-        {
-          "id": "acc-001",
-          "note": "생로랑 블랙 크로스백."
+          "id": "shoes-018",
+          "note": ""
         }
-      ]
+      ],
+      "draw": "Grey wool single coat worn open, grey check shirt collar layered under a dark navy V-neck knit, black balloon jeans, black penny loafers. Outerwear worn open, top untucked unless buttoned cardigan."
+    },
+    {
+      "pick": false,
+      "title": "⑤ 블랙 롱코트 + 딥그린 크루 니트 + 셔츠 카라 + 블랙 슬랙스",
+      "why": "레퍼런스: owncolor DgXZ91XEonx 1번 + 핀터레스트 preppy-christmas (버건디 대신 딥그린). ",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": ""
+        },
+        {
+          "id": "top-025",
+          "note": ""
+        },
+        {
+          "id": "top-010",
+          "note": ""
+        },
+        {
+          "id": "bottom-047",
+          "note": ""
+        },
+        {
+          "id": "shoes-003",
+          "note": ""
+        }
+      ],
+      "draw": "Black long coat worn open, deep green crew-neck knit with a white shirt collar peeking out, black straight slacks, black leather German trainers. Outerwear worn open, top untucked unless buttoned cardigan."
+    },
+    {
+      "pick": false,
+      "title": "⑥ 블랙 코트 + 블랙 브이넥 가디건 + 실버 셔츠 + 그레이 커브드 데님 (톤온톤)",
+      "why": "레퍼런스: shop_mildmarket Dgj0IT2khxq FORMULA 04. ",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": ""
+        },
+        {
+          "id": "outer-055",
+          "note": ""
+        },
+        {
+          "id": "top-036",
+          "note": ""
+        },
+        {
+          "id": "bottom-028",
+          "note": ""
+        },
+        {
+          "id": "shoes-003",
+          "note": ""
+        }
+      ],
+      "draw": "Black long coat worn open, black V-neck cardigan buttoned over a silvery blue-grey relaxed shirt, grey-blue curved wide jeans, black leather German trainers. Outerwear worn open, top untucked unless buttoned cardigan."
+    },
+    {
+      "pick": false,
+      "title": "⑦ 브라운 무스탕 + 오트밀 모크넥 + 차콜 스트라이프 볼륨 팬츠 + 블랙 더비",
+      "why": "레퍼런스: solito Dgo9-k5kgHy · 퍼카라 숏재킷 DgCOBnCEjLG. ",
+      "items": [
+        {
+          "id": "outer-029",
+          "note": ""
+        },
+        {
+          "id": "top-117",
+          "note": ""
+        },
+        {
+          "id": "bottom-043",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Brown shearling mouton short jacket worn open, oatmeal ribbed mock-neck sweater, charcoal pinstripe voluminous wide trousers, black leather derby shoes. Outerwear worn open, top untucked unless buttoned cardigan."
+    },
+    {
+      "pick": false,
+      "title": "⑧ 블랙 롱코트 + 그레이 캐시미어 니트 + 그레이 슬랙스 + 블랙 가방",
+      "why": "레퍼런스: whtwilludo DgpWRWyEyl7. ",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": ""
+        },
+        {
+          "id": "top-115",
+          "note": ""
+        },
+        {
+          "id": "bottom-041",
+          "note": ""
+        },
+        {
+          "id": "shoes-003",
+          "note": ""
+        },
+        {
+          "id": "acc-003",
+          "note": ""
+        }
+      ],
+      "draw": "Black long coat worn open, medium grey cashmere mock-neck knit, light grey wide slacks, black leather German trainers, black shoulder bag. Outerwear worn open, top untucked unless buttoned cardigan."
+    },
+    {
+      "pick": false,
+      "title": "⑨ 블랙 숏코트 + 네이비 폴로 니트 + 블루 와이드 데님 + 로퍼",
+      "why": "레퍼런스: 해피가이정호 F27TrhnqcHY LOOK1·LOOK7. ",
+      "items": [
+        {
+          "id": "outer-028",
+          "note": ""
+        },
+        {
+          "id": "top-118",
+          "note": ""
+        },
+        {
+          "id": "bottom-011",
+          "note": ""
+        },
+        {
+          "id": "shoes-018",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black wool short coat worn open, dark navy fine-gauge merino polo knit, vintage blue wide jeans, black penny loafers. Outerwear worn open, top untucked unless buttoned cardigan."
+    },
+    {
+      "pick": false,
+      "title": "⑩ 블랙 롱코트 + 차콜 니트 집업 + 블랙 와이드 + 차콜 머플러 + 더비",
+      "why": "레퍼런스: rn__city DgUtBrhuqBM (Vienna). 머플러는 구매 후보 존스톤즈 차콜. ",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": ""
+        },
+        {
+          "id": "outer-044",
+          "note": ""
+        },
+        {
+          "id": "top-035",
+          "note": ""
+        },
+        {
+          "id": "bottom-027",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-011",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black long coat worn open, charcoal knit zip-up closed, black wide trousers, black leather derby shoes, plain charcoal cashmere scarf wrapped once. Outerwear worn open, top untucked unless buttoned cardigan."
     }
   ],
   "refs": [
     {
-      "label": "에스콰이어 코리아 · 셀럽에게 배우는 가을겨울 '남자 니트' 코디법 4",
-      "url": "https://www.esquirekorea.co.kr/article/1911882"
+      "label": "owncolor DgPA_FdkoO2 3번",
+      "url": "https://www.instagram.com/owncolor.kr/p/DgPA_FdkoO2/"
     },
     {
-      "label": "사노 · 남자 겨울 코트 코디 이렇게 입으면 고민 끝나는 5가지 방법",
-      "url": "https://www.sano.co.kr/%EB%82%A8%EC%9E%90%EA%B2%A8%EC%9A%B8%EC%BD%94%ED%8A%B8%EC%BD%94%EB%94%94-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%9E%85%EC%9C%BC%EB%A9%B4-%EA%B3%A0%EB%AF%BC-%EB%81%9D%EB%82%98%EB%8A%94-5%EA%B0%80%EC%A7%80"
+      "label": "solito Dgme35YkofW 2번",
+      "url": "https://www.instagram.com/solito_wd/p/Dgme35YkofW/"
     },
     {
-      "label": "뉴스핌 · [내일날씨] 아침 기온 '뚝'...영하권 추위",
-      "url": "https://www.newspim.com/news/view/20261218000834"
+      "label": "핀터레스트 cardigan-tie-outfit-men",
+      "url": "https://www.pinterest.com/ideas/cardigan-tie-outfit-men/905843617566/"
+    },
+    {
+      "label": "해피가이정호 인스타 DgPaosmNsDn",
+      "url": "https://www.instagram.com/happy_guy_fashion/reel/DgPaosmNsDn/"
+    },
+    {
+      "label": "owncolor DgXZ91XEonx 1번 + 핀터레스트 preppy-christmas (버건디 대신 딥그린)",
+      "url": "https://www.instagram.com/owncolor.kr/p/DgXZ91XEonx/"
+    },
+    {
+      "label": "shop_mildmarket Dgj0IT2khxq FORMULA 04",
+      "url": "https://www.instagram.com/shop_mildmarket/p/Dgj0IT2khxq/"
+    },
+    {
+      "label": "solito Dgo9-k5kgHy · 퍼카라 숏재킷 DgCOBnCEjLG",
+      "url": "https://www.instagram.com/solito_wd/p/Dgo9-k5kgHy/"
+    },
+    {
+      "label": "whtwilludo DgpWRWyEyl7",
+      "url": "https://www.instagram.com/whtwilludo_o/p/DgpWRWyEyl7/"
+    },
+    {
+      "label": "해피가이정호 F27TrhnqcHY LOOK1·LOOK7",
+      "url": "https://www.youtube.com/watch?v=F27TrhnqcHY"
+    },
+    {
+      "label": "rn__city DgUtBrhuqBM (Vienna)",
+      "url": "https://www.instagram.com/rn__city_style_editor/reel/DgUtBrhuqBM/"
     }
   ]
 }
