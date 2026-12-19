@@ -442,6 +442,70 @@
         }
       ],
       "draw": "Black wool balmacaan coat worn open, a long solid charcoal cashmere scarf simply draped around the back of the neck with both ends hanging straight down inside the open coat, charcoal grey fine-knit round-neck cardigan buttoned up over a crisp white shirt with the collar out, charcoal pinstripe wide trousers, black leather derby shoes."
+    },
+    {
+      "pick": false,
+      "title": "[살 옷 비교] 카멜 코트 + 타임옴므 오트밀 가디건 + 흰 셔츠 + 쿠어 다크브라운 투턱 + 블랙 로퍼",
+      "why": "오트밀 가디건을 브라운 톤온톤으로. 가디건은 아직 없음.",
+      "items": [
+        {
+          "id": "outer-023",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "outer-065",
+          "note": "단추 잠그고, 코트 안에"
+        },
+        {
+          "id": "top-010",
+          "note": "깃 보이게"
+        },
+        {
+          "id": "bottom-053",
+          "note": ""
+        },
+        {
+          "id": "shoes-005",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Camel wool double-breasted overcoat worn open, light oatmeal ecru chunky ribbed wool crewneck cardigan with raglan sleeves and brown buttons, buttoned, over a crisp white shirt with the collar out, dark brown pleated wide wool trousers, black leather penny loafers."
+    },
+    {
+      "pick": false,
+      "title": "[살 옷 비교] 브라운 무스탕 + 타임옴므 오트밀 가디건 + 흰 셔츠 + siiido 브라운 커브드 청바지 + 블랙 더비",
+      "why": "오트밀 가디건을 무스탕·브라운 데님과. 가디건은 아직 없음.",
+      "items": [
+        {
+          "id": "outer-029",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "outer-065",
+          "note": "단추 잠그고"
+        },
+        {
+          "id": "top-010",
+          "note": "깃 보이게"
+        },
+        {
+          "id": "bottom-037",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Brown suede shearling mustang jacket worn open, light oatmeal ecru chunky ribbed wool crewneck cardigan with raglan sleeves and brown buttons, buttoned, over a crisp white shirt with the collar out, brown curved wide jeans, black leather derby shoes."
     }
   ],
   "refs": [
