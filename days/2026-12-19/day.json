@@ -104,23 +104,23 @@
     },
     {
       "pick": false,
-      "title": "RECTO 블랙 발마칸 + 폴로 화이트 옥스퍼드 셔츠 + SONGZIO 블랙 와이드 + 블랙 페니 로퍼",
-      "why": "레퍼런스: jinwoobaee DgKI4Z9H4H7(블랙 롱코트 + 화이트 셔츠 + 블랙 와이드), 웹툰 범태하 20화(블랙 롱코트 + 밝은 이너 + 블랙 와이드). 흑백 두 색만 써서 깔끔하고, 실내에서는 흰 셔츠가 얼굴을 밝혀 줌.",
+      "title": "쿠어 카멜 더블 롱코트 + 시도 오트밀 리브 모크넥 + EEC 그레이블루 데님 + 클락스 블랙 데저트",
+      "why": "레퍼런스: YOUIS L-35(카멜 더블 롱코트 + 아이보리 터틀넥 + 회색 데님), 웹툰 범태하 6화(두꺼운 골지 밝은 넥). 오트밀은 카멜과 같은 웜 계열이라 대비가 부드럽고, 넥이 얼굴 아래를 밝혀 줌.",
       "items": [
         {
-          "id": "outer-026",
+          "id": "outer-023",
           "note": ""
         },
         {
-          "id": "top-043",
+          "id": "top-117",
           "note": ""
         },
         {
-          "id": "bottom-027",
+          "id": "bottom-030",
           "note": ""
         },
         {
-          "id": "shoes-005",
+          "id": "shoes-004",
           "note": ""
         },
         {
@@ -128,47 +128,123 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan long coat worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, plain black wide-leg trousers, black leather penny loafers. Outerwear worn open."
+      "draw": "Camel double-breasted long coat worn open, oatmeal chunky rib mock-neck sweater untucked and relaxed, grey-blue straight denim with a slight break, black suede desert boots."
     },
     {
       "pick": false,
-      "title": "RECTO 블랙 발마칸 + 폴로 화이트 옥스퍼드 셔츠 + 쿠어 블루 와이드 데님 + 블랙 페니 로퍼",
-      "why": "레퍼런스: shop_mildmarket 겨울 룩 '블랙 롱코트 + 블루 데님 + 로퍼'. 흰 셔츠와 블루 데님의 기본 조합에 블랙 코트·로퍼로 단정하게.",
-      "items": [
-        {
-          "id": "outer-026",
-          "note": ""
-        },
-        {
-          "id": "top-043",
-          "note": ""
-        },
-        {
-          "id": "bottom-011",
-          "note": ""
-        },
-        {
-          "id": "shoes-005",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Black wool balmacaan long coat worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, vintage-wash blue wide-leg denim, black leather penny loafers. Outerwear worn open."
-    },
-    {
-      "pick": false,
-      "title": "브라운 무스탕 + 폴로 화이트 옥스퍼드 셔츠 + 시도 인디고 카펜터 데님 + 브라운 스웨이드 스니커즈",
-      "why": "레퍼런스: 보내주신 outfitnotes 브라운 레더 + 데님 컷, youth-lab 25FW 브라운 코트 + 데님. 무스탕·흰 셔츠·인디고 데님·브라운 스웨이드의 클래식 아메리칸 캐주얼.",
+      "title": "브라운 무스탕 + 쿠어 베이지 체크 셔츠 + 쿠어 크림 와이드 + 브라운 스웨이드 슬립온",
+      "why": "레퍼런스: YOUIS J-29(브라운 무스탕 + 밝은 상의 + 오프화이트 와이드 + 탄 스웨이드), Pitti FW25 off-white × brown. 브라운·베이지·크림 톤온톤이라 무스탕이 살아남.",
       "items": [
         {
           "id": "outer-029",
           "note": ""
         },
         {
-          "id": "top-043",
+          "id": "top-110",
+          "note": ""
+        },
+        {
+          "id": "bottom-018",
+          "note": ""
+        },
+        {
+          "id": "shoes-001",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Brown shearling aviator jacket worn open, beige check cotton shirt with top button open worn untucked and relaxed, cream wide chinos with a full break, dark brown suede slip-on loafers."
+    },
+    {
+      "pick": false,
+      "title": "RECTO 블랙 발마칸 + DRAW FIT 그레이 하프집 니트 + EEC 그레이블루 데님 + 클락스 블랙 데저트",
+      "why": "레퍼런스: YOUIS E-15(두툼한 니트 집업 한 장) + 롱코트. 셔츠 없이 하프집 한 장이라 깔끔하고, 그레이라 블랙 코트와 대비가 세지 않음.",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": ""
+        },
+        {
+          "id": "top-026",
+          "note": ""
+        },
+        {
+          "id": "bottom-030",
+          "note": ""
+        },
+        {
+          "id": "shoes-004",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black wool balmacaan long coat worn open, thick grey half-zip knit sweater with the zip slightly open, untucked, grey-blue straight denim, black suede desert boots."
+    },
+    {
+      "pick": false,
+      "title": "쿠어 카멜 더블 롱코트 + POTTERY 화이트 셔츠 + 블랭크룸 다크브라운 팬츠 + 브라운 스웨이드 슬립온",
+      "why": "레퍼런스: YOUIS K-33·M-39(밝은 상의 + 다크브라운 하의, 웜 톤온톤). 로고 없는 셔츠를 밖으로 빼 박시하게.",
+      "items": [
+        {
+          "id": "outer-023",
+          "note": ""
+        },
+        {
+          "id": "top-010",
+          "note": ""
+        },
+        {
+          "id": "bottom-034",
+          "note": ""
+        },
+        {
+          "id": "shoes-001",
+          "note": ""
+        }
+      ],
+      "draw": "Camel double-breasted long coat worn open, logo-free white cotton shirt with top button open worn untucked and boxy, sleeves slightly pushed, dark brown straight trousers, dark brown suede slip-on loafers."
+    },
+    {
+      "pick": false,
+      "title": "퍼스트플로어 그레이 싱글 코트 + 쿠어 화이트 핀스트라이프 셔츠 + 시도 워시드 블랙 데님 + 클락스 블랙 데저트",
+      "why": "레퍼런스: Lemaire FW25 Look 09·37(밝은 셔츠 + 블랙 하의 + 데저트 모카신, 광택 없는 신발). 오버핏 셔츠를 밖으로 빼서 힘을 뺌.",
+      "items": [
+        {
+          "id": "outer-004",
+          "note": ""
+        },
+        {
+          "id": "top-039",
+          "note": ""
+        },
+        {
+          "id": "bottom-036",
+          "note": ""
+        },
+        {
+          "id": "shoes-004",
+          "note": ""
+        }
+      ],
+      "draw": "Grey single-breasted wool coat worn open, oversized white pinstripe shirt worn loose and untucked with top two buttons open, washed black curved jeans, black suede desert boots."
+    },
+    {
+      "pick": false,
+      "title": "브라운 무스탕 + DRAW FIT 그레이 하프집 니트 + 시도 인디고 카펜터 데님 + 브라운 스웨이드 스니커즈",
+      "why": "레퍼런스: 에스콰이어 코리아 무스탕 기사(그레이 하프집 + 진청 데님 + 브라운 스웨이드), 보내주신 fashionnam 무스탕 컷. 그레이·인디고·브라운이라 무스탕과 맞음.",
+      "items": [
+        {
+          "id": "outer-029",
+          "note": ""
+        },
+        {
+          "id": "top-026",
           "note": ""
         },
         {
@@ -184,35 +260,7 @@
           "note": ""
         }
       ],
-      "draw": "Dark brown leather shearling aviator jacket with cream shearling collar and cuffs worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, dark indigo wide carpenter jeans, brown suede German trainers. Outerwear worn open."
-    },
-    {
-      "pick": false,
-      "title": "RECTO 블랙 레더 봄버 + 폴로 화이트 옥스퍼드 셔츠 + 시도 워시드 블랙 커브드 데님 + 로크 블랙 캡토",
-      "why": "레퍼런스: shop_mildmarket DUnhWJWE6jK 블랙진 7룩(블랙 레더 재킷 + 블랙 와이드진 + 블랙 구두). 블랙 위아래에 흰 셔츠 하나만 밝게.",
-      "items": [
-        {
-          "id": "outer-039",
-          "note": ""
-        },
-        {
-          "id": "top-043",
-          "note": ""
-        },
-        {
-          "id": "bottom-036",
-          "note": ""
-        },
-        {
-          "id": "shoes-017",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Black leather bomber jacket worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, washed black curved wide jeans, black leather cap-toe shoes. Outerwear worn open."
+      "draw": "Brown shearling aviator jacket worn open, thick grey half-zip knit sweater with the zip slightly open, untucked, dark indigo wide carpenter jeans, brown suede German trainers."
     }
   ],
   "refs": [
