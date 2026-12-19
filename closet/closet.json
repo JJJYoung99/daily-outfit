@@ -3921,17 +3921,17 @@
  {
   "id": "bottom-059",
   "cat": "bottom",
-  "name": "룰루레몬 블랙 조거",
+  "name": "룰루레몬 스무드 스페이서 릴랙스드 조거 블랙",
   "sub": "jogger",
   "color": "black",
   "formal": 0,
   "sleeve": "l",
   "warmth": 2,
   "exclude": "sport",
-  "desc": "블랙 조거 팬츠, 발목으로 좁아지는 핏. 운동용. 정확한 상품명 확인 못 함",
+  "desc": "블랙 스무드 스페이서 릴랙스드 조거 레귤러(2XL), 발목으로 좁아지는 핏. 운동용",
   "brand": "LULULEMON",
   "acloset_cat": "트레이닝 바지",
-  "detail": "black lululemon jogger pants tapering to the ankle",
-  "photo": "사용자 착용 사진(2026-12-19)에서 바지 부분만 잘라냄. 제품 사진으로 바꿀 것"
+  "detail": "black lululemon Smooth Spacer relaxed-fit jogger, soft matte knit, tapered to the ankle",
+  "photo": "공식 사이트 제품 사진(lululemon.co.kr 스무드 스페이서 릴랙스드 조거 레귤러, 블랙 0001). 모델명은 사용자 확인('아마'), 2XL"
  }
 ]
