@@ -506,6 +506,126 @@
         }
       ],
       "draw": "Brown suede shearling mustang jacket worn open, light oatmeal ecru chunky ribbed wool crewneck cardigan with raglan sleeves and brown buttons, buttoned, over a crisp white shirt with the collar out, brown curved wide jeans, black leather derby shoes."
+    },
+    {
+      "pick": false,
+      "title": "[오트밀 가디건] 카멜 코트 + 오트밀 가디건 + 흰 셔츠 + 송지오 블루 데님 + 블랙 로퍼",
+      "why": "카멜 + 선명한 블루 데님(사용자가 좋다고 한 조합)에 오트밀 가디건으로 밝기를 이어 줌. 가디건은 아직 없음.",
+      "items": [
+        {
+          "id": "outer-023",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "outer-065",
+          "note": "단추 잠그고"
+        },
+        {
+          "id": "top-010",
+          "note": "깃 보이게"
+        },
+        {
+          "id": "bottom-026",
+          "note": ""
+        },
+        {
+          "id": "shoes-005",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Camel wool double-breasted overcoat worn open, light oatmeal ecru chunky ribbed wool crewneck cardigan with raglan sleeves and brown buttons, buttoned, over a crisp white shirt with the collar out, vivid true mid-blue very wide straight-leg jeans with a long full break, black leather penny loafers."
+    },
+    {
+      "pick": false,
+      "title": "[오트밀 가디건] 오트밀 가디건(아우터) + 쿠어 베이지 체크 셔츠 + 쿠어 다크브라운 와이드 + 브라운 스웨이드 스니커즈",
+      "why": "덜 추운 날(봄·가을) 가디건 단독 아우터. 베이지·브라운 톤온톤. 가디건은 아직 없음.",
+      "items": [
+        {
+          "id": "outer-065",
+          "note": "단추 하나 풀고 단독 아우터"
+        },
+        {
+          "id": "top-110",
+          "note": "깃 보이게"
+        },
+        {
+          "id": "bottom-013",
+          "note": ""
+        },
+        {
+          "id": "shoes-013",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Light oatmeal ecru chunky ribbed wool crewneck cardigan with raglan sleeves and brown buttons, worn as the outer layer with the top button open, over a beige check button-down shirt with the collar out, dark brown wide trousers, brown suede sneakers."
+    },
+    {
+      "pick": false,
+      "title": "[오트밀 가디건] 오트밀 가디건(아우터) + 포터리 실버 셔츠 + 블랭크룸 그레이브라운 투턱 + 블랙 로퍼",
+      "why": "그레이빛 브라운 투턱과 셔츠로 단정하게. 봄·가을 약속용. 가디건은 아직 없음.",
+      "items": [
+        {
+          "id": "outer-065",
+          "note": "단독 아우터"
+        },
+        {
+          "id": "top-036",
+          "note": "깃 보이게, 넣어 입기"
+        },
+        {
+          "id": "bottom-007",
+          "note": ""
+        },
+        {
+          "id": "shoes-005",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Light oatmeal ecru chunky ribbed wool crewneck cardigan with raglan sleeves and brown buttons, buttoned, worn as the outer layer over a light silver-grey shirt with the collar out, greyish brown pleated wide wool trousers, black leather penny loafers."
+    },
+    {
+      "pick": false,
+      "title": "[오트밀 가디건] 브라운 무스탕 + 오트밀 가디건 + 흰 셔츠 + 쿠어 베이지 투턱 + 브라운 스웨이드 스니커즈",
+      "why": "무스탕 아래를 밝은 베이지로 이어 전체를 부드럽게. 가디건은 아직 없음.",
+      "items": [
+        {
+          "id": "outer-029",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "outer-065",
+          "note": "단추 잠그고"
+        },
+        {
+          "id": "top-010",
+          "note": "깃 보이게"
+        },
+        {
+          "id": "bottom-054",
+          "note": ""
+        },
+        {
+          "id": "shoes-013",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Brown suede shearling mustang jacket worn open, light oatmeal ecru chunky ribbed wool crewneck cardigan with raglan sleeves and brown buttons, buttoned, over a crisp white shirt with the collar out, beige pleated wide trousers, brown suede sneakers."
     }
   ],
   "refs": [
