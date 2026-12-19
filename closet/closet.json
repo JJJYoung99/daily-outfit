@@ -3869,10 +3869,10 @@
     "name": "타임옴므 캐시미어 프린지 머플러 다크 그레이",
     "color": "charcoal",
     "warmth": 2,
-    "desc": "구매 예정(아직 없음, 2026-12-19 결정). 캐시미어 100% 무지 다크 그레이, 192×32cm, 끝 술 장식, 작은 블랙 TIME 라벨. 목에 걸쳐 길게 늘어뜨리는 용도",
+    "desc": "주문 완료(2026-12-19, 더한섬). 캐시미어 100% 무지 다크 그레이, 192×32cm, 끝 술 장식, 작은 블랙 TIME 라벨. 목에 걸쳐 길게 늘어뜨리는 용도",
     "brand": "TIME HOMME",
     "detail": "plain solid dark charcoal grey 100% cashmere scarf, 192cm long, soft brushed surface, fringe at both ends, tiny black label",
-    "exclude": "not_owned",
+    "exclude": "not_arrived",
     "photo": "더한섬 공식 상품 사진(TH2G9AMF294M)"
   },
   {
@@ -3937,16 +3937,16 @@
     "id": "top-120",
     "cat": "top",
     "sub": "knit",
-    "name": "타임옴므 캐시미어 크루넥 니트 차콜 그레이",
+    "name": "포터리 캐시미어 컴팩트 크루넥 니트 차콜",
     "color": "charcoal",
     "formal": 3,
     "sleeve": "l",
     "warmth": 2,
-    "brand": "TIME HOMME",
-    "desc": "구매 후보(아직 없음). 캐시미어 100%, 레귤러핏, 두께 보통(후기: 지나치게 두껍지 않음·맨살에도 안 까슬거림). 110 사이즈 가슴단면 58",
-    "detail": "charcoal grey heather 100% cashmere crewneck sweater, fine smooth knit, thin clean ribbed neckline, regular fit",
-    "exclude": "not_owned",
-    "photo": "더한섬 공식 모델 사진(TH2G9KRN600M KG) 몸통만 자름"
+    "brand": "POTTERY",
+    "desc": "주문 완료(2026-12-19, 무신사, 5 사이즈). 몽골리아 베이비 캐시미어 블렌드, 릴랙스드 핏, 얇은 넥라인. 5 사이즈 가슴단면 63·총장 72",
+    "detail": "charcoal grey heather cashmere-blend crewneck sweater, fine smooth knit, thin clean ribbed neckline, relaxed fit",
+    "exclude": "not_arrived",
+    "photo": "포터리 공식 상세 이미지(PCG4MKN326CC) 제품 단독 컷"
   },
   {
     "id": "outer-064",
@@ -3957,9 +3957,9 @@
     "formal": 2,
     "warmth": 2,
     "brand": "TIME HOMME",
-    "desc": "구매 후보(아직 없음). 울82·나일론16·폴리우레탄2, 두툼하고 탄탄한 골지 조직, 살짝 오버핏, 래글런 소매. 105 사이즈 가슴단면 63.5(후기 182cm·105). 살짝 까슬하다는 후기 1건 → 셔츠 위에",
+    "desc": "주문 완료(2026-12-19, 더한섬, 다크 그레이). 울82·나일론16·폴리우레탄2, 두툼하고 탄탄한 골지 조직, 살짝 오버핏, 래글런 소매. 105 사이즈 가슴단면 63.5(후기 182cm·105). 살짝 까슬하다는 후기 1건 → 셔츠 위에",
     "detail": "dark grey heather chunky ribbed wool-blend crewneck button cardigan, raglan sleeves, slightly oversized, sturdy thick knit",
-    "exclude": "not_owned",
+    "exclude": "not_arrived",
     "photo": "더한섬 공식 모델 사진(TH2GBKCD073N DG) 몸통만 자름"
   },
   {
