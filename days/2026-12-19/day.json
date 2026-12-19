@@ -104,36 +104,8 @@
     },
     {
       "pick": false,
-      "title": "브라운 무스탕 + 폴로 화이트 옥스퍼드 셔츠 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
-      "why": "밝은 상의 안. 무스탕 안에 셔츠 단독으로 캐주얼하지만 단정하게. 실내에서는 흰 셔츠 + 차콜 와이드라 깔끔함.",
-      "items": [
-        {
-          "id": "outer-029",
-          "note": ""
-        },
-        {
-          "id": "top-043",
-          "note": ""
-        },
-        {
-          "id": "bottom-043",
-          "note": ""
-        },
-        {
-          "id": "shoes-022",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Dark brown leather shearling aviator jacket with cream shearling collar and cuffs worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, untucked, structured fabric, charcoal pinstripe wide trousers, black leather derby shoes. Outerwear worn open."
-    },
-    {
-      "pick": false,
-      "title": "RECTO 블랙 발마칸 + 폴로 화이트 옥스퍼드 셔츠 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
-      "why": "7번에서 아우터만 블랙 발마칸으로. 범태하 롱코트 + 밝은 이너(20화), 실내에서는 흰 셔츠 + 차콜 와이드로 깔끔.",
+      "title": "RECTO 블랙 발마칸 + 폴로 화이트 옥스퍼드 셔츠 + SONGZIO 블랙 와이드 + 블랙 페니 로퍼",
+      "why": "레퍼런스: jinwoobaee DgKI4Z9H4H7(블랙 롱코트 + 화이트 셔츠 + 블랙 와이드), 웹툰 범태하 20화(블랙 롱코트 + 밝은 이너 + 블랙 와이드). 흑백 두 색만 써서 깔끔하고, 실내에서는 흰 셔츠가 얼굴을 밝혀 줌.",
       "items": [
         {
           "id": "outer-026",
@@ -144,11 +116,11 @@
           "note": ""
         },
         {
-          "id": "bottom-043",
+          "id": "bottom-027",
           "note": ""
         },
         {
-          "id": "shoes-022",
+          "id": "shoes-005",
           "note": ""
         },
         {
@@ -156,12 +128,68 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan long coat worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, untucked, structured fabric, charcoal pinstripe wide trousers, black leather derby shoes. Outerwear worn open."
+      "draw": "Black wool balmacaan long coat worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, plain black wide-leg trousers, black leather penny loafers. Outerwear worn open."
     },
     {
       "pick": false,
-      "title": "RECTO 블랙 레더 봄버 + 폴로 화이트 옥스퍼드 셔츠 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
-      "why": "7번에서 아우터만 블랙 레더 봄버로. 레더 + 흰 셔츠 + 차콜 와이드, 캐주얼하지만 단정(outfitnotes 블랙 레더 레퍼런스).",
+      "title": "RECTO 블랙 발마칸 + 폴로 화이트 옥스퍼드 셔츠 + 쿠어 블루 와이드 데님 + 블랙 페니 로퍼",
+      "why": "레퍼런스: shop_mildmarket 겨울 룩 '블랙 롱코트 + 블루 데님 + 로퍼'. 흰 셔츠와 블루 데님의 기본 조합에 블랙 코트·로퍼로 단정하게.",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": ""
+        },
+        {
+          "id": "top-043",
+          "note": ""
+        },
+        {
+          "id": "bottom-011",
+          "note": ""
+        },
+        {
+          "id": "shoes-005",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black wool balmacaan long coat worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, vintage-wash blue wide-leg denim, black leather penny loafers. Outerwear worn open."
+    },
+    {
+      "pick": false,
+      "title": "브라운 무스탕 + 폴로 화이트 옥스퍼드 셔츠 + 시도 인디고 카펜터 데님 + 브라운 스웨이드 스니커즈",
+      "why": "레퍼런스: 보내주신 outfitnotes 브라운 레더 + 데님 컷, youth-lab 25FW 브라운 코트 + 데님. 무스탕·흰 셔츠·인디고 데님·브라운 스웨이드의 클래식 아메리칸 캐주얼.",
+      "items": [
+        {
+          "id": "outer-029",
+          "note": ""
+        },
+        {
+          "id": "top-043",
+          "note": ""
+        },
+        {
+          "id": "bottom-024",
+          "note": ""
+        },
+        {
+          "id": "shoes-002",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Dark brown leather shearling aviator jacket with cream shearling collar and cuffs worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, dark indigo wide carpenter jeans, brown suede German trainers. Outerwear worn open."
+    },
+    {
+      "pick": false,
+      "title": "RECTO 블랙 레더 봄버 + 폴로 화이트 옥스퍼드 셔츠 + 시도 워시드 블랙 커브드 데님 + 로크 블랙 캡토",
+      "why": "레퍼런스: shop_mildmarket DUnhWJWE6jK 블랙진 7룩(블랙 레더 재킷 + 블랙 와이드진 + 블랙 구두). 블랙 위아래에 흰 셔츠 하나만 밝게.",
       "items": [
         {
           "id": "outer-039",
@@ -172,39 +200,11 @@
           "note": ""
         },
         {
-          "id": "bottom-043",
+          "id": "bottom-036",
           "note": ""
         },
         {
-          "id": "shoes-022",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Black leather bomber jacket worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, untucked, structured fabric, charcoal pinstripe wide trousers, black leather derby shoes. Outerwear worn open."
-    },
-    {
-      "pick": false,
-      "title": "쿠어 카멜 더블 롱코트 + 폴로 화이트 옥스퍼드 셔츠 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
-      "why": "7번에서 아우터만 카멜 롱코트로. 카멜·흰 셔츠·차콜의 클래식 조합(YOUIS Look 9 오른쪽 카멜 롱코트).",
-      "items": [
-        {
-          "id": "outer-023",
-          "note": ""
-        },
-        {
-          "id": "top-043",
-          "note": ""
-        },
-        {
-          "id": "bottom-043",
-          "note": ""
-        },
-        {
-          "id": "shoes-022",
+          "id": "shoes-017",
           "note": ""
         },
         {
@@ -212,7 +212,7 @@
           "note": ""
         }
       ],
-      "draw": "Camel double-breasted wool long coat worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, untucked, structured fabric, charcoal pinstripe wide trousers, black leather derby shoes. Outerwear worn open."
+      "draw": "Black leather bomber jacket worn open, crisp white cotton oxford button-down shirt worn alone (no layering), top button open, only the front hem lightly tucked in, neat and clean, washed black curved wide jeans, black leather cap-toe shoes. Outerwear worn open."
     }
   ],
   "refs": [
