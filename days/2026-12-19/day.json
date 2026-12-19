@@ -402,6 +402,42 @@
         }
       ],
       "draw": "Black wool balmacaan coat worn open, a long solid charcoal cashmere scarf wrapped loosely once around the neck (thin, flat, sitting low below the jaw) with both ends hanging long down the front to the waist, thick chunky dark heather grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
+    },
+    {
+      "pick": false,
+      "title": "[1번 변형 E] 블랙 발마칸 + 무신사 차콜 가디건 + 흰 셔츠 + 차콜 핀스트라이프 + 블랙 더비 (+차콜 머플러)",
+      "why": "ZARA 니트 대신 니트 가디건을 코트 안 중간층으로. 블랙 코트 한 번만 누르고, 가디건 브이 사이로 흰 셔츠가 보여 얼굴 쪽이 밝음. 머플러는 구매 후보(아직 없음).",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "acc-011",
+          "note": "목에 걸치고 양 끝을 길게 늘어뜨리기"
+        },
+        {
+          "id": "outer-060",
+          "note": "단추 잠그고, 코트 안에"
+        },
+        {
+          "id": "top-010",
+          "note": "깃 보이게, 밑단은 바지에 넣기"
+        },
+        {
+          "id": "bottom-043",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black wool balmacaan coat worn open, a long solid charcoal cashmere scarf simply draped around the back of the neck with both ends hanging straight down inside the open coat, charcoal grey fine-knit round-neck cardigan buttoned up over a crisp white shirt with the collar out, charcoal pinstripe wide trousers, black leather derby shoes."
     }
   ],
   "refs": [
