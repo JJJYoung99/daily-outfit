@@ -301,35 +301,7 @@
     },
     {
       "pick": false,
-      "title": "[1번 변형 C] 블랙 발마칸 + 오트밀 골지 모크넥 + 차콜 핀스트라이프 + 블랙 더비",
-      "why": "블랙 코트로 한 번만 누르고 안은 밝게(블랙 니트까지 두 번 누르면 답답하다는 의견). 두께감 있는 골지 모크넥이라 두툼한 소재 선호에 맞고 목이 덮여 따뜻함. 따라 한 원본 룩 없음.",
-      "items": [
-        {
-          "id": "outer-026",
-          "note": "앞을 열고"
-        },
-        {
-          "id": "top-117",
-          "note": ""
-        },
-        {
-          "id": "bottom-043",
-          "note": ""
-        },
-        {
-          "id": "shoes-022",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Black wool balmacaan coat worn open, oatmeal grey-beige chunky ribbed wool mock-neck sweater (thick, comfort fit, saddle shoulders) untucked, charcoal pinstripe wide trousers, black leather derby shoes."
-    },
-    {
-      "pick": false,
-      "title": "[1번 변형 D] 블랙 발마칸 + 그레이 멜란지 크루넥 + 흰 셔츠 깃 + 차콜 핀스트라이프 + 블랙 더비",
+      "title": "[1번 변형 D] 블랙 발마칸 + 진회색 멜란지 크루넥 + 흰 셔츠 깃 + 차콜 핀스트라이프 + 블랙 더비",
       "why": "블랙 코트는 그대로, 안 니트만 그레이 멜란지로 밝힘. 흰 셔츠 깃은 원래 1번처럼 유지해 단정함. 따라 한 원본 룩 없음.",
       "items": [
         {
@@ -357,7 +329,79 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan coat worn open, medium grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
+      "draw": "Black wool balmacaan coat worn open, thick chunky dark heather grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
+    },
+    {
+      "pick": false,
+      "title": "[머플러 예시 1] D + 차콜 머플러 걸쳐 늘어뜨리기",
+      "why": "머플러를 감지 않고 목에 걸쳐 양 끝을 코트 안쪽으로 길게 내림. 세로선이 생기고 턱 밑에 부피가 쌓이지 않음. 머플러는 구매 후보(아직 없음).",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "acc-011",
+          "note": "목에 걸치고 양 끝을 앞으로 길게 늘어뜨리기"
+        },
+        {
+          "id": "top-031",
+          "note": "셔츠 위에"
+        },
+        {
+          "id": "top-010",
+          "note": "깃만 보이게, 밑단은 바지에 넣기"
+        },
+        {
+          "id": "bottom-043",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black wool balmacaan coat worn open, a long solid charcoal cashmere scarf simply draped around the back of the neck with both ends hanging straight down the front inside the open coat to mid-thigh (not wrapped, nothing bunched under the chin), thick chunky dark heather grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
+    },
+    {
+      "pick": false,
+      "title": "[머플러 예시 2] D + 차콜 머플러 한 바퀴 감고 늘어뜨리기",
+      "why": "추울 때: 목에 한 바퀴만 느슨하게 감고 양 끝은 앞으로 길게. 턱 밑은 얇게, 아래로 세로선 유지. 머플러는 구매 후보(아직 없음).",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "acc-011",
+          "note": "한 바퀴만 감고 양 끝을 앞으로 늘어뜨리기"
+        },
+        {
+          "id": "top-031",
+          "note": "셔츠 위에"
+        },
+        {
+          "id": "top-010",
+          "note": "깃만 보이게, 밑단은 바지에 넣기"
+        },
+        {
+          "id": "bottom-043",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black wool balmacaan coat worn open, a long solid charcoal cashmere scarf wrapped loosely once around the neck (thin, flat, sitting low below the jaw) with both ends hanging long down the front to the waist, thick chunky dark heather grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
     }
   ],
   "refs": [
