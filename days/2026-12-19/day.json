@@ -15,7 +15,7 @@
   },
   "outfits": [
     {
-      "pick": true,
+      "pick": false,
       "title": "[오늘 확정] 카멜 코트 + Millo Archive 네이비 가디건 + 흰 셔츠 + 차콜 스트라이프 + 블랙 로퍼",
       "why": "사용자가 네이비 가디건 + 흰 셔츠로 직접 정함(착용 사진 확인). 카멜·네이비·그레이 클래식 조합, 어두운 색이 겹치지 않음.",
       "items": [
@@ -47,7 +47,7 @@
       "draw": "Camel wool double-breasted overcoat worn open, dark navy crewneck button cardigan buttoned over a crisp white shirt with the collar out, charcoal pinstripe wide trousers, black leather penny loafers."
     },
     {
-      "pick": false,
+      "pick": true,
       "title": "[오늘 비교] 그레이 싱글 코트 + 네이비 가디건 + 흰 셔츠 + 차콜 스트라이프 + 블랙 더비",
       "why": "사용자가 네이비 가디건 + 흰 셔츠로 직접 정함(착용 사진 확인). 카멜·네이비·그레이 클래식 조합, 어두운 색이 겹치지 않음.",
       "items": [
