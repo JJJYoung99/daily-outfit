@@ -3844,8 +3844,7 @@
     "acloset_cat": "모자",
     "detail": "dark smoke charcoal crinkled nylon 5-panel running cap with tonal 'NEWTAPE RUN!' running dog embroidery",
     "casual_only": true,
-    "photo": "공식 제품 사진(뉴테입 205 다크 스모크)",
-    "exclude": "not_arrived"
+    "photo": "공식 제품 사진(뉴테입 205 다크 스모크)"
   },
   {
     "id": "top-119",
@@ -3856,11 +3855,11 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 하프집 롱슬리브, 안쪽 기모 Rulu 원단, 엄지 구멍. 운동용(2026-12-17 주문, 배송 전)",
+    "desc": "블랙 하프집 롱슬리브, 안쪽 기모 Rulu 원단, 엄지 구멍. 운동용(2026-12-17 주문, 배송 전) 도착(2026-12-19), 두께·핏 모두 마음에 들어함",
     "detail": "black fitted half-zip long-sleeve running top with stand collar, smooth brushed-back fabric, thumbholes at cuffs, tiny tonal logo",
     "brand": "lululemon",
     "acloset_cat": "티셔츠",
-    "exclude": "not_arrived",
+    "exclude": "sport",
     "photo": "무신사 상품 사진(5732790)"
   },
   {
