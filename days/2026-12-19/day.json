@@ -10,21 +10,21 @@
     "note": "기상청 예보(12/18 22:30 기준): 흐림, 강수확률 30%. 18시 -1°(체감 -4°), 21시 -3°(체감 -6°). 밤 늦게 귀가해서 보온을 챙겼어요."
   },
   "tpo": {
-    "label": "낮 약속 → 저녁 모임",
+    "label": "저녁 모임",
     "source": "근무 없는 휴일. 개인 캘린더 확인: 낮 약속(서대문구) 후 저녁 모임(중구)까지 이어지고 밤 10시 넘어 귀가해요. 단정한 차림이 필요한 자리라 하나의 코디로 다 소화하게 골랐어요."
   },
   "outfits": [
     {
       "pick": true,
-      "title": "블랙 발마칸 + 블랙 니트 + 흰 셔츠 깃 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비",
-      "why": "레퍼런스: solito Dgo9-k5kgHy(차콜 핀스트라이프 와이드 + 블랙 더비)·웹툰 범태하(블랙 롱코트 + 블랙 이너)·핀터레스트 프레피(크루 니트 + 셔츠 깃). 블랙·차콜·화이트 무채색 톤온톤이에요. 실내에서는 블랙 니트 위로 흰 셔츠 깃이 얼굴 가까이를 밝히고, 핀스트라이프 볼륨 바지가 실루엣 포인트예요.",
+      "title": "블랙 발마칸 + 블랙 브이넥 니트 + 흰 셔츠 깃 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비",
+      "why": "레퍼런스: solito Dgo9-k5kgHy(차콜 핀스트라이프 와이드 + 블랙 더비)·웹툰 범태하(블랙 롱코트 + 블랙 이너)·핀터레스트 프레피(크루 니트 + 셔츠 깃). 블랙·차콜·화이트 무채색 톤온톤이에요. 실내에서는 블랙 니트 위로 흰 셔츠 깃이 얼굴 가까이를 밝히고, 핀스트라이프 볼륨 바지가 실루엣 포인트예요. (어제 입은 블랙 크루넥 대신 블랙 브이넥 니트)",
       "items": [
         {
           "id": "outer-026",
           "note": "앞을 열고"
         },
         {
-          "id": "top-029",
+          "id": "top-032",
           "note": ""
         },
         {
@@ -44,19 +44,19 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan long coat worn open, relaxed black crewneck knit with a crisp white shirt collar and 1cm hem peeking out, charcoal pinstripe voluminous wide trousers, glossy black derby shoes. Monochrome black-charcoal-white. Outerwear worn open, top untucked."
+      "draw": "Black wool balmacaan long coat worn open, relaxed black V-neck knit with a crisp white shirt collar and 1cm hem peeking out, charcoal pinstripe voluminous wide trousers, glossy black derby shoes. Monochrome black-charcoal-white. Outerwear worn open, top untucked."
     },
     {
       "pick": false,
-      "title": "블랙 발마칸 + 블랙 니트 + 블랙 초콜릿 투턱 + 아이보리 레더 스니커즈",
-      "why": "레퍼런스: 웹툰 범태하(롱코트 + 블랙 이너)·whtwilludo DgjbJrxk8BR(초콜릿 브라운 와이드 하의 포인트).",
+      "title": "블랙 발마칸 + 블랙 브이넥 니트 + 블랙 초콜릿 투턱 + 아이보리 레더 스니커즈",
+      "why": "레퍼런스: 웹툰 범태하(롱코트 + 블랙 이너)·whtwilludo DgjbJrxk8BR(초콜릿 브라운 와이드 하의 포인트). (어제 입은 블랙 크루넥 대신 블랙 브이넥 니트)",
       "items": [
         {
           "id": "outer-026",
           "note": ""
         },
         {
-          "id": "top-029",
+          "id": "top-032",
           "note": ""
         },
         {
@@ -72,19 +72,19 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan long coat worn open, relaxed black crewneck knit, very dark chocolate-brown two-pleat wide trousers, ivory leather German trainers. Outerwear worn open, top untucked."
+      "draw": "Black wool balmacaan long coat worn open, relaxed black V-neck knit, very dark chocolate-brown two-pleat wide trousers, ivory leather German trainers. Outerwear worn open, top untucked."
     },
     {
       "pick": false,
-      "title": "브라운 무스탕 + 블랙 니트 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
-      "why": "무스탕 브라운 + 블랙 니트 + 차콜 그레이 와이드. 레이어드 없이 깔끔하게, 신발은 블랙 더비로 단정하게(사용자 요청).",
+      "title": "브라운 무스탕 + 블랙 브이넥 니트 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
+      "why": "무스탕 브라운 + 블랙 니트 + 차콜 그레이 와이드. 레이어드 없이 깔끔하게, 신발은 블랙 더비로 단정하게(사용자 요청). (어제 입은 블랙 크루넥 대신 블랙 브이넥 니트)",
       "items": [
         {
           "id": "outer-029",
           "note": "앞을 열고"
         },
         {
-          "id": "top-029",
+          "id": "top-032",
           "note": ""
         },
         {
@@ -100,7 +100,7 @@
           "note": ""
         }
       ],
-      "draw": "Dark brown leather shearling aviator jacket with cream shearling collar and cuffs worn open, relaxed black crewneck knit with no layering underneath, charcoal pinstripe wide trousers, black leather derby shoes. Outerwear worn open, top untucked."
+      "draw": "Dark brown leather shearling aviator jacket with cream shearling collar and cuffs worn open, relaxed black V-neck knit with no layering underneath, charcoal pinstripe wide trousers, black leather derby shoes. Outerwear worn open, top untucked."
     },
     {
       "pick": false,
