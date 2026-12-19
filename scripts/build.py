@@ -284,6 +284,9 @@ h3 { margin:0; font-size:20px; line-height:1.3; }
 .badge { font-size:12px; font-weight:700; padding:2px 10px; border-radius:999px; background:var(--accent); color:var(--bg); }
 .badge.alt { background:transparent; color:var(--muted); border:1px solid var(--line); }
 .why { margin:0; }
+.reftab { width:100%; border-collapse:collapse; font-size:12px; margin:8px 0; }
+.reftab th, .reftab td { border-top:1px solid #e5e1da; padding:4px 3px; text-align:left; vertical-align:top; }
+.reftab th { color:#888; font-weight:500; }
 .items { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; }
 .items li { display:grid; grid-template-columns:76px minmax(0,1fr); gap:12px; padding:10px 0; border-top:1px solid var(--line); }
 .items li p { margin:2px 0 0; color:var(--muted); font-size:14px; }
@@ -434,7 +437,7 @@ def outfit_block(d, o, idx, prefix):
     char = (f'<img class="charimg" src="{prefix}img/char/{cimg.name}" alt="코디를 입은 캐릭터 일러스트" loading="lazy">' if cimg.exists()
             else avatar.svg([CLOSET[it["id"]] for it in o["items"]], f'd{d["date"].replace("-", "")}o{idx}'))
     return (f'<article class="outfit main" data-i="{idx}"{hidden}>{board(d, o, idx, prefix, char)}'
-            f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>'
+            f'<div class="desc"><div class="otitle">{badge}<h3>{e(o["title"])}</h3></div><p class="why">{e(o["why"])}</p>{ref_table(o)}'
             f'<ul class="items">{rows}</ul><button type="button" class="save" data-fav="{e(fav)}">이 코디 저장</button></div></article>')
 
 
@@ -766,10 +769,55 @@ def build_favorites():
 <footer>사진은 Acloset에 등록한 내 옷이에요.</footer></div><script>{FAV_JS}</script></body></html>""", encoding="utf-8")
 
 
+def ref_table(o):
+    """레퍼런스 대조표: 원본 옷 → 내 옷, 같음/바꿈을 카드에 그대로 보여 준다."""
+    r = o.get("ref")
+    if not r:
+        return ""
+    rows = "".join(
+        f'<tr><td>{e(x.get("part"))}</td><td>{e(x.get("ref"))}</td>'
+        f'<td>{e(CLOSET[x["mine"]]["name"]) if x.get("mine") in CLOSET else "—"}</td>'
+        f'<td><b>{e(x.get("status"))}</b>{(" · " + e(x["why"])) if x.get("why") else ""}</td></tr>'
+        for x in r.get("map", []))
+    return (f'<p class="note">원본: {e(r.get("src"))}</p><table class="reftab"><tr><th>부위</th><th>원본</th><th>내 옷</th><th>대조</th></tr>{rows}</table>')
+
+
+REF_CHECK_FROM = "2026-12-19"
+REF_STATUS = {"같음", "바꿈", "없음", "확인 못 함"}
+
+
+def check_refs(days):
+    """근거 검사: 2026-12-19 이후 코디가 '레퍼런스'를 말하면 원본 출처(ref.src)와 옷별 대조표(ref.map)가 있어야 한다.
+    아우터·상의·하의·신발 칸이 모두 있고, '바꿈'은 이유가 있어야 한다. 없으면 빌드를 멈춘다(근거 없는 출처 금지)."""
+    bad = []
+    for d in days:
+        if d["date"] < REF_CHECK_FROM:
+            continue
+        for i, o in enumerate(d.get("outfits", [])):
+            if "레퍼런스" not in (o.get("why") or "") and "ref" not in o:
+                continue
+            r, tag = o.get("ref") or {}, f'{d["date"]} #{i + 1} {o.get("title", "")[:30]}'
+            m = r.get("map") or []
+            parts = {x.get("part") for x in m}
+            if not r.get("src"):
+                bad.append(f"{tag}: ref.src(원본 출처) 없음")
+            for need in ("상의", "하의", "신발") + (("아우터",) if any(it["id"].startswith("outer") for it in o["items"]) else ()):
+                if need not in parts:
+                    bad.append(f"{tag}: 대조표에 {need} 없음")
+            for x in m:
+                if x.get("status") not in REF_STATUS:
+                    bad.append(f'{tag}: {x.get("part")} 상태값 "{x.get("status")}"')
+                if x.get("status") == "바꿈" and not x.get("why"):
+                    bad.append(f'{tag}: {x.get("part")} 바꾼 이유 없음')
+    if bad:
+        raise SystemExit("근거 검사 실패:\n" + "\n".join(bad))
+
+
 def build():
     days = load_days()
     if not days:
         raise SystemExit("no days")
+    check_refs(days)
     (DOCS / "archive").mkdir(parents=True, exist_ok=True)
     mf = DOCS / "img" / "manifest.json"
     manifest = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else {}

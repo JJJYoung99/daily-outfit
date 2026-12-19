@@ -17,7 +17,7 @@
     {
       "pick": true,
       "title": "블랙 발마칸 + 블랙 브이넥 니트 + 흰 셔츠 깃 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비",
-      "why": "레퍼런스: solito Dgo9-k5kgHy(차콜 핀스트라이프 와이드 + 블랙 더비)·웹툰 범태하(블랙 롱코트 + 블랙 이너)·핀터레스트 프레피(크루 니트 + 셔츠 깃). 블랙·차콜·화이트 무채색 톤온톤이에요. 실내에서는 블랙 니트 위로 흰 셔츠 깃이 얼굴 가까이를 밝히고, 핀스트라이프 볼륨 바지가 실루엣 포인트예요. (어제 입은 블랙 크루넥 대신 블랙 브이넥 니트)",
+      "why": "사용자가 고른 조합(따라 한 원본 룩 없음). 블랙·차콜·화이트 무채색, 실내에서 흰 셔츠 깃이 얼굴 가까이를 밝히고 핀스트라이프 볼륨 바지가 실루엣 포인트. 어제 입은 블랙 크루넥 대신 블랙 브이넥 니트.",
       "items": [
         {
           "id": "outer-026",
@@ -49,7 +49,7 @@
     {
       "pick": false,
       "title": "블랙 발마칸 + 블랙 브이넥 니트 + 블랙 초콜릿 투턱 + 아이보리 레더 스니커즈",
-      "why": "레퍼런스: 웹툰 범태하(롱코트 + 블랙 이너)·whtwilludo DgjbJrxk8BR(초콜릿 브라운 와이드 하의 포인트). (어제 입은 블랙 크루넥 대신 블랙 브이넥 니트)",
+      "why": "사용자가 고른 조합(따라 한 원본 룩 없음). 블랙 롱코트 + 블랙 이너에 아이보리 신발 포인트. 어제 입은 블랙 크루넥 대신 블랙 브이넥 니트.",
       "items": [
         {
           "id": "outer-026",
@@ -77,7 +77,7 @@
     {
       "pick": false,
       "title": "브라운 무스탕 + 블랙 브이넥 니트 + BEGIN 차콜 스트라이프 와이드 + 블랙 더비",
-      "why": "무스탕 브라운 + 블랙 니트 + 차콜 그레이 와이드. 레이어드 없이 깔끔하게, 신발은 블랙 더비로 단정하게(사용자 요청). (어제 입은 블랙 크루넥 대신 블랙 브이넥 니트)",
+      "why": "사용자가 고른 조합(따라 한 원본 룩 없음). 무스탕 브라운 + 블랙 니트 + 차콜 와이드, 레이어드 없이 블랙 더비. 어제 입은 블랙 크루넥 대신 블랙 브이넥 니트.",
       "items": [
         {
           "id": "outer-029",
@@ -104,8 +104,8 @@
     },
     {
       "pick": false,
-      "title": "쿠어 카멜 더블 롱코트 + 시도 오트밀 리브 모크넥 + EEC 그레이블루 데님 + 클락스 블랙 데저트",
-      "why": "레퍼런스: YOUIS L-35(카멜 더블 롱코트 + 아이보리 터틀넥 + 회색 데님), 웹툰 범태하 6화(두꺼운 골지 밝은 넥). 오트밀은 카멜과 같은 웜 계열이라 대비가 부드럽고, 넥이 얼굴 아래를 밝혀 줌.",
+      "title": "[YOUIS Look 9 오른쪽] 카멜 더블 롱코트 + 오트밀 골지 모크넥(넣어 입기) + 쿠어 블루 와이드 데님 + 아디다스 화이트 삼바",
+      "why": "레퍼런스: 사용자가 보낸 YOUIS 'Winter Modern Outfits' Look 9 오른쪽 캡처. 바꾼 점: 코트 싱글→더블(카멜 싱글 롱코트 없음), 흰 터틀넥→오트밀 골지 모크넥(두꺼운 흰 터틀넥 없음), 신발 그레이 스니커즈→화이트 삼바(그레이 레더는 최근 3일 착용). 상의는 원본처럼 바지 안에 넣음. 원본의 벨트는 옷장에 없음.",
       "items": [
         {
           "id": "outer-023",
@@ -116,11 +116,11 @@
           "note": ""
         },
         {
-          "id": "bottom-030",
+          "id": "bottom-011",
           "note": ""
         },
         {
-          "id": "shoes-004",
+          "id": "shoes-012",
           "note": ""
         },
         {
@@ -128,19 +128,59 @@
           "note": ""
         }
       ],
-      "draw": "Camel double-breasted long coat worn open, oatmeal chunky rib mock-neck sweater untucked and relaxed, grey-blue straight denim with a slight break, black suede desert boots."
+      "draw": "Camel double-breasted long coat worn open, oatmeal chunky rib mock-neck sweater fully tucked into the jeans (no belt), mid-blue wide-leg jeans with a long break, white Adidas Samba sneakers.",
+      "ref": {
+        "src": "사용자 캡처: YouTube @YOUIS. 쇼츠 'Winter Modern Outfits. By Youis.' Look 9(오른쪽)",
+        "map": [
+          {
+            "part": "아우터",
+            "ref": "카멜 싱글 롱코트",
+            "mine": "outer-023",
+            "status": "바꿈",
+            "why": "카멜 롱코트는 더블만 있음"
+          },
+          {
+            "part": "상의",
+            "ref": "흰 터틀넥, 바지에 넣음",
+            "mine": "top-117",
+            "status": "바꿈",
+            "why": "두꺼운 흰 터틀넥 없음, 얇은 크림 모크넥은 라인이 보여 제외"
+          },
+          {
+            "part": "하의",
+            "ref": "미드블루 와이드 데님",
+            "mine": "bottom-011",
+            "status": "같음",
+            "why": ""
+          },
+          {
+            "part": "신발",
+            "ref": "그레이·화이트 스니커즈",
+            "mine": "shoes-012",
+            "status": "바꿈",
+            "why": "그레이 레더 스니커즈는 12/17·18 착용"
+          },
+          {
+            "part": "소품",
+            "ref": "블랙 벨트",
+            "mine": null,
+            "status": "없음",
+            "why": "옷장에 벨트 없음"
+          }
+        ]
+      }
     },
     {
       "pick": false,
-      "title": "브라운 무스탕 + 쿠어 베이지 체크 셔츠 + 쿠어 크림 와이드 + 브라운 스웨이드 슬립온",
-      "why": "레퍼런스: YOUIS J-29(브라운 무스탕 + 밝은 상의 + 오프화이트 와이드 + 탄 스웨이드), Pitti FW25 off-white × brown. 브라운·베이지·크림 톤온톤이라 무스탕이 살아남.",
+      "title": "[fashionnam 무스탕] 브라운 무스탕 + DRAW FIT 그레이 하프집 + 쿠어 크림 와이드 + 브라운 스웨이드 스니커즈",
+      "why": "레퍼런스: 사용자가 보낸 @fashionnam '무스탕 코디 모음' 캡처. 바꾼 점: 라이트그레이 크루 니트→그레이 하프집(두꺼운 라이트그레이 크루 니트 없음), 에크루 와이드 데님→크림 와이드 치노(에크루 데님 없음), 비니 없음. 신발은 원본 캡처에서 안 보임.",
       "items": [
         {
           "id": "outer-029",
           "note": ""
         },
         {
-          "id": "top-110",
+          "id": "top-026",
           "note": ""
         },
         {
@@ -148,7 +188,7 @@
           "note": ""
         },
         {
-          "id": "shoes-001",
+          "id": "shoes-002",
           "note": ""
         },
         {
@@ -156,95 +196,59 @@
           "note": ""
         }
       ],
-      "draw": "Brown shearling aviator jacket worn open, beige check cotton shirt with top button open worn untucked and relaxed, cream wide chinos with a full break, dark brown suede slip-on loafers."
+      "draw": "Brown leather shearling aviator jacket worn open, thick grey half-zip knit sweater with the zip closed, hem resting at the waistband, cream wide chinos with a full break, brown suede German trainers.",
+      "ref": {
+        "src": "사용자 캡처: Instagram @fashionnam 릴스 '무스탕 코디 모음'",
+        "map": [
+          {
+            "part": "아우터",
+            "ref": "브라운 시어링 무스탕",
+            "mine": "outer-029",
+            "status": "같음",
+            "why": ""
+          },
+          {
+            "part": "상의",
+            "ref": "라이트그레이 니트",
+            "mine": "top-026",
+            "status": "바꿈",
+            "why": "두꺼운 라이트그레이 크루 니트 없음"
+          },
+          {
+            "part": "하의",
+            "ref": "에크루 와이드 데님",
+            "mine": "bottom-018",
+            "status": "바꿈",
+            "why": "에크루 데님 없음, 크림 와이드 치노로"
+          },
+          {
+            "part": "신발",
+            "ref": "캡처에서 안 보임",
+            "mine": "shoes-002",
+            "status": "확인 못 함",
+            "why": ""
+          },
+          {
+            "part": "소품",
+            "ref": "그레이 비니",
+            "mine": null,
+            "status": "없음",
+            "why": "옷장에 비니 없음"
+          }
+        ]
+      }
     },
     {
       "pick": false,
-      "title": "RECTO 블랙 발마칸 + DRAW FIT 그레이 하프집 니트 + EEC 그레이블루 데님 + 클락스 블랙 데저트",
-      "why": "레퍼런스: YOUIS E-15(두툼한 니트 집업 한 장) + 롱코트. 셔츠 없이 하프집 한 장이라 깔끔하고, 그레이라 블랙 코트와 대비가 세지 않음.",
-      "items": [
-        {
-          "id": "outer-026",
-          "note": ""
-        },
-        {
-          "id": "top-026",
-          "note": ""
-        },
-        {
-          "id": "bottom-030",
-          "note": ""
-        },
-        {
-          "id": "shoes-004",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Black wool balmacaan long coat worn open, thick grey half-zip knit sweater with the zip slightly open, untucked, grey-blue straight denim, black suede desert boots."
-    },
-    {
-      "pick": false,
-      "title": "쿠어 카멜 더블 롱코트 + POTTERY 화이트 셔츠 + 블랭크룸 다크브라운 팬츠 + 브라운 스웨이드 슬립온",
-      "why": "레퍼런스: YOUIS K-33·M-39(밝은 상의 + 다크브라운 하의, 웜 톤온톤). 로고 없는 셔츠를 밖으로 빼 박시하게.",
-      "items": [
-        {
-          "id": "outer-023",
-          "note": ""
-        },
-        {
-          "id": "top-010",
-          "note": ""
-        },
-        {
-          "id": "bottom-034",
-          "note": ""
-        },
-        {
-          "id": "shoes-001",
-          "note": ""
-        }
-      ],
-      "draw": "Camel double-breasted long coat worn open, logo-free white cotton shirt with top button open worn untucked and boxy, sleeves slightly pushed, dark brown straight trousers, dark brown suede slip-on loafers."
-    },
-    {
-      "pick": false,
-      "title": "퍼스트플로어 그레이 싱글 코트 + 쿠어 화이트 핀스트라이프 셔츠 + 시도 워시드 블랙 데님 + 클락스 블랙 데저트",
-      "why": "레퍼런스: Lemaire FW25 Look 09·37(밝은 셔츠 + 블랙 하의 + 데저트 모카신, 광택 없는 신발). 오버핏 셔츠를 밖으로 빼서 힘을 뺌.",
-      "items": [
-        {
-          "id": "outer-004",
-          "note": ""
-        },
-        {
-          "id": "top-039",
-          "note": ""
-        },
-        {
-          "id": "bottom-036",
-          "note": ""
-        },
-        {
-          "id": "shoes-004",
-          "note": ""
-        }
-      ],
-      "draw": "Grey single-breasted wool coat worn open, oversized white pinstripe shirt worn loose and untucked with top two buttons open, washed black curved jeans, black suede desert boots."
-    },
-    {
-      "pick": false,
-      "title": "브라운 무스탕 + DRAW FIT 그레이 하프집 니트 + 시도 인디고 카펜터 데님 + 브라운 스웨이드 스니커즈",
-      "why": "레퍼런스: 에스콰이어 코리아 무스탕 기사(그레이 하프집 + 진청 데님 + 브라운 스웨이드), 보내주신 fashionnam 무스탕 컷. 그레이·인디고·브라운이라 무스탕과 맞음.",
+      "title": "[outfitnotes 무스탕] 브라운 무스탕(지퍼 잠금) + 오트밀 골지 모크넥 + 시도 인디고 카펜터 데님 + 브라운 스웨이드 스니커즈",
+      "why": "레퍼런스: 사용자가 보낸 @outfitnotesstyle '남자 무스탕 코디 모음' 캡처(캡 쓴 컷). 바꾼 점: 크림 크루 니트→오트밀 골지 모크넥, 진한 인디고 와이드 데님→인디고 카펜터 데님, 캡 없음(주문한 캡 미도착). 신발은 캡처에서 안 보임.",
       "items": [
         {
           "id": "outer-029",
           "note": ""
         },
         {
-          "id": "top-026",
+          "id": "top-117",
           "note": ""
         },
         {
@@ -260,7 +264,47 @@
           "note": ""
         }
       ],
-      "draw": "Brown shearling aviator jacket worn open, thick grey half-zip knit sweater with the zip slightly open, untucked, dark indigo wide carpenter jeans, brown suede German trainers."
+      "draw": "Brown leather shearling aviator jacket zipped up, oatmeal chunky rib mock-neck collar showing at the neck and hem just below the jacket, dark indigo wide carpenter jeans, brown suede German trainers.",
+      "ref": {
+        "src": "사용자 캡처: Instagram @outfitnotesstyle 릴스 '남자 무스탕 코디 모음'(NY 캡 컷)",
+        "map": [
+          {
+            "part": "아우터",
+            "ref": "브라운 시어링 무스탕, 지퍼 잠금",
+            "mine": "outer-029",
+            "status": "같음",
+            "why": ""
+          },
+          {
+            "part": "상의",
+            "ref": "크림 크루 니트",
+            "mine": "top-117",
+            "status": "바꿈",
+            "why": "두꺼운 크림 크루 니트 없음"
+          },
+          {
+            "part": "하의",
+            "ref": "진한 인디고 와이드 데님",
+            "mine": "bottom-024",
+            "status": "바꿈",
+            "why": "카펜터 디테일이 있는 인디고 데님"
+          },
+          {
+            "part": "신발",
+            "ref": "캡처에서 안 보임",
+            "mine": "shoes-002",
+            "status": "확인 못 함",
+            "why": ""
+          },
+          {
+            "part": "소품",
+            "ref": "NY 볼캡",
+            "mine": null,
+            "status": "없음",
+            "why": "캡 미도착"
+          }
+        ]
+      }
     }
   ],
   "refs": [
