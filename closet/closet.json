@@ -3880,15 +3880,15 @@
   "id": "acc-012",
   "cat": "acc",
   "sub": "glasses",
-  "name": "모스콧 렘토쉬 블랙 안경",
+  "name": "모스콧 렘토쉬 매트 블랙 안경",
   "color": "black",
   "formal": 2,
   "rain_ok": true,
   "brand": "MOSCOT",
   "acloset_cat": "안경",
-  "desc": "블랙 아세테이트 두꺼운 판토 테, 52 사이즈",
-  "detail": "MOSCOT Lemtosh glasses in glossy black acetate, thick rounded panto frame with silver diamond rivets",
-  "photo": "공식 사이트 제품 사진(moscot.com Lemtosh, Black). 사용자 테가 유광 Black인지 Matte Black인지 확인 못 함"
+  "desc": "무광 블랙 아세테이트 두꺼운 판토 테, 52 사이즈. 한국(서울) 한정 특별판으로 기억(사용자) — 에디션 이름 확인 못 함",
+  "detail": "MOSCOT Lemtosh glasses in matte black acetate, thick rounded panto frame with silver diamond rivets",
+  "photo": "공식 사이트 제품 사진(moscot.com Lemtosh, Matte Black). 한정판 실물과 세부가 다를 수 있음"
  },
  {
   "id": "acc-013",
@@ -3902,7 +3902,7 @@
   "acloset_cat": "안경",
   "desc": "블랙 티타늄 와이어 라운드 판토 테(air titanium rim), 52 사이즈",
   "detail": "LINDBERG Morten thin black titanium wire round panto glasses",
-  "photo": "판매처(giarre.com) 제품 사진, 색 PU9(Polished Black). 공식 사이트 제품 페이지는 못 찾음. 사용자 테 색 코드(PU9/U9) 확인 못 함"
+  "photo": "판매처(giarre.com) 제품 사진, 색 PU9(Polished Black). 린드버그 공식 사이트는 모델별 제품 페이지가 없음(컬렉션 페이지에 Morten U13 예시만). 사용자 테 색 코드 확인 못 함"
  },
  {
   "id": "acc-014",
