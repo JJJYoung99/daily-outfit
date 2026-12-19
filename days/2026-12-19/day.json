@@ -301,48 +301,16 @@
     },
     {
       "pick": false,
-      "title": "[1번 변형 A] 그레이 싱글 코트 + 블랙 브이넥 니트 + 흰 셔츠 깃 + 차콜 핀스트라이프 + 블랙 더비",
-      "why": "사용자가 고른 1번에서 블랙 코트만 그레이 싱글 코트로 바꿈(블랙 니트 + 블랙 코트가 답답하다는 의견). 그레이 코트 → 블랙 니트 → 흰 깃 → 차콜 바지로 밝기 단계가 생김. 따라 한 원본 룩 없음.",
-      "items": [
-        {
-          "id": "outer-004",
-          "note": "앞을 열고"
-        },
-        {
-          "id": "top-032",
-          "note": ""
-        },
-        {
-          "id": "top-010",
-          "note": "깃과 밑단만 살짝"
-        },
-        {
-          "id": "bottom-043",
-          "note": ""
-        },
-        {
-          "id": "shoes-022",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Medium grey wool single-breasted overcoat worn open, black V-neck knit sweater over a white shirt with the collar showing, shirt tucked, charcoal pinstripe wide trousers, black leather derby shoes."
-    },
-    {
-      "pick": false,
-      "title": "[1번 변형 B] 블랙 발마칸 + 그레이 캐시미어 모크넥 + 차콜 핀스트라이프 + 블랙 더비",
-      "why": "사용자가 고른 1번에서 블랙 니트·셔츠를 미디엄 그레이 모크넥으로 바꿈(블랙 니트 + 블랙 코트가 답답하다는 의견). 블랙 코트 안이 한 단계 밝아지고 목이 덮여 따뜻해 보임. 얇은 니트라 안에 흰 티. 따라 한 원본 룩 없음.",
+      "title": "[1번 변형 C] 블랙 발마칸 + 오트밀 골지 모크넥 + 차콜 핀스트라이프 + 블랙 더비",
+      "why": "블랙 코트로 한 번만 누르고 안은 밝게(블랙 니트까지 두 번 누르면 답답하다는 의견). 두께감 있는 골지 모크넥이라 두툼한 소재 선호에 맞고 목이 덮여 따뜻함. 따라 한 원본 룩 없음.",
       "items": [
         {
           "id": "outer-026",
           "note": "앞을 열고"
         },
         {
-          "id": "top-115",
-          "note": "안에 흰 티 받쳐 입기, 바지에 넣기"
+          "id": "top-117",
+          "note": ""
         },
         {
           "id": "bottom-043",
@@ -357,7 +325,39 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan coat worn open, neutral medium grey fine cashmere mock-neck sweater tucked into the trousers, charcoal pinstripe wide trousers, black leather derby shoes."
+      "draw": "Black wool balmacaan coat worn open, oatmeal grey-beige chunky ribbed wool mock-neck sweater (thick, comfort fit, saddle shoulders) untucked, charcoal pinstripe wide trousers, black leather derby shoes."
+    },
+    {
+      "pick": false,
+      "title": "[1번 변형 D] 블랙 발마칸 + 그레이 멜란지 크루넥 + 흰 셔츠 깃 + 차콜 핀스트라이프 + 블랙 더비",
+      "why": "블랙 코트는 그대로, 안 니트만 그레이 멜란지로 밝힘. 흰 셔츠 깃은 원래 1번처럼 유지해 단정함. 따라 한 원본 룩 없음.",
+      "items": [
+        {
+          "id": "outer-026",
+          "note": "앞을 열고"
+        },
+        {
+          "id": "top-031",
+          "note": "셔츠 위에"
+        },
+        {
+          "id": "top-010",
+          "note": "깃만 보이게, 밑단은 바지에 넣기"
+        },
+        {
+          "id": "bottom-043",
+          "note": ""
+        },
+        {
+          "id": "shoes-022",
+          "note": ""
+        },
+        {
+          "id": "acc-008",
+          "note": ""
+        }
+      ],
+      "draw": "Black wool balmacaan coat worn open, medium grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
     }
   ],
   "refs": [
