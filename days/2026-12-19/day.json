@@ -128,7 +128,7 @@
           "note": ""
         }
       ],
-      "draw": "Camel long coat worn open, off-white cream high mock-neck knit sweater (neck reaching up the throat, smooth fine gauge) fully tucked into the jeans, vivid true mid-blue (saturated denim blue, not faded, no whiskering) very wide straight-leg jeans with a long full break, waistband drawstring hidden, black leather penny loafers.",
+      "draw": "Camel long coat worn open, off-white almost pure white (not beige, not cream) very thin soft drapey fine-gauge cashmere sweater with a low mock neck, fully tucked into the jeans, vivid true mid-blue (saturated denim blue, not faded, no whiskering) very wide straight-leg jeans with a long full break, waistband drawstring hidden, black leather penny loafers.",
       "ref": {
         "src": "사용자 캡처: YouTube @YOUIS. 'Winter Modern Outfits' Look 9(오른쪽)",
         "map": [
@@ -136,15 +136,15 @@
             "part": "아우터",
             "ref": "카멜 싱글 롱코트",
             "mine": "outer-023",
-            "status": "바꿈",
-            "why": "색은 비슷, 옷장 카멜 롱코트는 더블"
+            "status": "같음",
+            "why": ""
           },
           {
             "part": "상의",
             "ref": "아이보리·오프화이트 하이넥(모크넥~터틀넥), 넣어 입음",
             "mine": "top-114",
             "status": "바꿈",
-            "why": "색·넥라인이 가장 가까운 크림 캐시미어 모크넥. 원본보다 목이 조금 낮고 원단이 얇음(안에 흰 티)"
+            "why": "색은 거의 화이트에 가까운 오프화이트로 비슷. 원본보다 목이 낮은 모크넥이고 원단이 얇음(안에 흰 티)"
           },
           {
             "part": "하의",
