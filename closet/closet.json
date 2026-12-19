@@ -2144,17 +2144,18 @@
  {
   "id": "bottom-040",
   "cat": "bottom",
-  "name": "블랭크룸 블랙 초콜릿 투턱 정장바지",
+  "name": "쿠어 그레이 여름바지",
   "sub": "slacks",
-  "color": "black",
-  "formal": 3,
+  "color": "gray",
+  "formal": 2,
   "sleeve": "l",
-  "warmth": 2,
-  "desc": "블랭크룸 MARTY TROUSERS_BLACK CHOCOLATE. 블랙에 가까운 아주 진한 초콜릿 브라운 투턱 세미와이드(허벅지 단면 36.5cm). 코튼·레이온 사계절 두께(사용자 확인 12/9)",
-  "brand": "블랭크룸",
+  "warmth": 1,
+  "desc": "사진은 쿠어 그레이 얇은 여름바지(사용자 확인 12/19, 여러 번 지적). 블랭크룸 블랙 초콜릿 바지로 잘못 올라가 있었음. 겨울 추천 금지",
+  "brand": "쿠어",
   "acloset_cat": "정장바지",
   "low_priority": true,
-  "detail": "near-black (reads as black, only a faint chocolate cast in bright light) plain smooth cotton-rayon two-tuck wide trousers, no pattern, no texture lines"
+  "detail": "thin mid-grey summer trousers",
+  "season": "summer"
  },
  {
   "id": "bottom-041",
