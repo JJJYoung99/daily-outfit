@@ -104,7 +104,7 @@
     },
     {
       "pick": false,
-      "title": "[YOUIS Look 9 오른쪽] 카멜 롱코트 + 화이트 긴팔 티(넣어 입기) + SONGZIO 블루 와이드 데님 + 블랙 페니 로퍼",
+      "title": "[YOUIS Look 9 오른쪽] 카멜 롱코트 + 크림 캐시미어 모크넥(넣어 입기) + SONGZIO 블루 와이드 데님 + 블랙 페니 로퍼",
       "why": "레퍼런스: 사용자 캡처 YOUIS Look 9 오른쪽. 원본 옆에 옷장 사진을 놓고 색·핏을 눈으로 대조해 고름. 상의는 원본처럼 바지 안에 넣음.",
       "items": [
         {
@@ -112,8 +112,8 @@
           "note": ""
         },
         {
-          "id": "top-070",
-          "note": ""
+          "id": "top-114",
+          "note": "바지 안에 넣기(얇아서 안에 흰 티 받쳐 입기)"
         },
         {
           "id": "bottom-026",
@@ -128,7 +128,7 @@
           "note": ""
         }
       ],
-      "draw": "Camel long coat worn open, plain white long-sleeve crew t-shirt fully tucked into the jeans, vivid true mid-blue (saturated denim blue, not faded, no whiskering) very wide straight-leg jeans with a long full break, waistband drawstring hidden, black leather penny loafers.",
+      "draw": "Camel long coat worn open, off-white cream high mock-neck knit sweater (neck reaching up the throat, smooth fine gauge) fully tucked into the jeans, vivid true mid-blue (saturated denim blue, not faded, no whiskering) very wide straight-leg jeans with a long full break, waistband drawstring hidden, black leather penny loafers.",
       "ref": {
         "src": "사용자 캡처: YouTube @YOUIS. 'Winter Modern Outfits' Look 9(오른쪽)",
         "map": [
@@ -141,10 +141,10 @@
           },
           {
             "part": "상의",
-            "ref": "흰 티셔츠, 넣어 입음",
-            "mine": "top-070",
-            "status": "같음",
-            "why": ""
+            "ref": "아이보리·오프화이트 하이넥(모크넥~터틀넥), 넣어 입음",
+            "mine": "top-114",
+            "status": "바꿈",
+            "why": "색·넥라인이 가장 가까운 크림 캐시미어 모크넥. 원본보다 목이 조금 낮고 원단이 얇음(안에 흰 티)"
           },
           {
             "part": "하의",
@@ -295,67 +295,6 @@
             "mine": null,
             "status": "없음",
             "why": "캡 미도착"
-          }
-        ]
-      }
-    },
-    {
-      "pick": false,
-      "title": "[YOUIS Look 9 오른쪽·신발 다른 안] 카멜 롱코트 + 화이트 긴팔 티 + SONGZIO 블루 와이드 데님 + PEMONT 브라운 스웨이드 스니커즈",
-      "why": "레퍼런스: 사용자 캡처 YOUIS Look 9 오른쪽. 원본 옆에 옷장 사진을 놓고 색·핏을 눈으로 대조해 고름. 상의는 원본처럼 바지 안에 넣음.",
-      "items": [
-        {
-          "id": "outer-023",
-          "note": ""
-        },
-        {
-          "id": "top-070",
-          "note": ""
-        },
-        {
-          "id": "bottom-026",
-          "note": ""
-        },
-        {
-          "id": "shoes-013",
-          "note": ""
-        },
-        {
-          "id": "acc-008",
-          "note": ""
-        }
-      ],
-      "draw": "Camel long coat worn open, plain white long-sleeve crew t-shirt fully tucked into the jeans, vivid true mid-blue (saturated denim blue, not faded, no whiskering) very wide straight-leg jeans with a long full break, waistband drawstring hidden, brown suede low-top German trainers.",
-      "ref": {
-        "src": "사용자 캡처: YouTube @YOUIS. 'Winter Modern Outfits' Look 9(오른쪽)",
-        "map": [
-          {
-            "part": "아우터",
-            "ref": "카멜 싱글 롱코트",
-            "mine": "outer-023",
-            "status": "바꿈",
-            "why": "색은 비슷, 옷장 카멜 롱코트는 더블"
-          },
-          {
-            "part": "상의",
-            "ref": "흰 티셔츠, 넣어 입음",
-            "mine": "top-070",
-            "status": "같음",
-            "why": ""
-          },
-          {
-            "part": "하의",
-            "ref": "미드블루 와이드 데님, 길게",
-            "mine": "bottom-026",
-            "status": "바꿈",
-            "why": "색·폭이 가장 가까운 SONGZIO(실물은 사진보다 더 와이드하고 파란 청, 사용자 확인). 허리 밴딩"
-          },
-          {
-            "part": "신발",
-            "ref": "라이트그레이 로우 스니커즈",
-            "mine": "shoes-013",
-            "status": "바꿈",
-            "why": "원본 그레이 스니커즈 대신 카멜과 같은 계열의 브라운 스웨이드 스니커즈"
           }
         ]
       }
