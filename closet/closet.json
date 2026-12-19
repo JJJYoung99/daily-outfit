@@ -3867,14 +3867,14 @@
     "id": "acc-011",
     "cat": "acc",
     "sub": "scarf",
-    "name": "존스톤즈 오브 엘긴 차콜 캐시미어 머플러",
+    "name": "타임옴므 캐시미어 프린지 머플러 다크 그레이",
     "color": "charcoal",
     "warmth": 2,
-    "desc": "구매 후보(아직 없음). 캐시미어 100% 무지 차콜, 180×25cm, 끝 술 장식",
-    "brand": "Johnstons of Elgin",
-    "detail": "plain solid charcoal grey 100% cashmere scarf, soft brushed surface, short fringe at both ends, no logo or visible label",
+    "desc": "구매 예정(아직 없음, 2026-12-19 결정). 캐시미어 100% 무지 다크 그레이, 192×32cm, 끝 술 장식, 작은 블랙 TIME 라벨. 목에 걸쳐 길게 늘어뜨리는 용도",
+    "brand": "TIME HOMME",
+    "detail": "plain solid dark charcoal grey 100% cashmere scarf, 192cm long, soft brushed surface, fringe at both ends, tiny black label",
     "exclude": "not_owned",
-    "photo": "공식몰 상품 사진(WA000016HA0700N)"
+    "photo": "더한섬 공식 상품 사진(TH2G9AMF294M)"
   },
   {
     "id": "acc-012",
@@ -3933,5 +3933,34 @@
     "acloset_cat": "트레이닝 바지",
     "detail": "black lululemon Smooth Spacer relaxed-fit jogger, soft matte knit, tapered to the ankle",
     "photo": "공식 사이트 제품 사진(lululemon.co.kr 스무드 스페이서 릴랙스드 조거 레귤러, 블랙 0001). 모델명은 사용자 확인('아마'), 2XL — 모델 착용 사진에서 바지 부분만 잘라냄"
+  },
+  {
+    "id": "top-120",
+    "cat": "top",
+    "sub": "knit",
+    "name": "타임옴므 캐시미어 크루넥 니트 차콜 그레이",
+    "color": "charcoal",
+    "formal": 3,
+    "sleeve": "l",
+    "warmth": 2,
+    "brand": "TIME HOMME",
+    "desc": "구매 후보(아직 없음). 캐시미어 100%, 레귤러핏, 두께 보통(후기: 지나치게 두껍지 않음·맨살에도 안 까슬거림). 110 사이즈 가슴단면 58",
+    "detail": "charcoal grey heather 100% cashmere crewneck sweater, fine smooth knit, thin clean ribbed neckline, regular fit",
+    "exclude": "not_owned",
+    "photo": "더한섬 공식 모델 사진(TH2G9KRN600M KG) 몸통만 자름"
+  },
+  {
+    "id": "outer-064",
+    "cat": "outer",
+    "sub": "cardigan",
+    "name": "타임옴므 울 블렌드 크루넥 니트 가디건 다크 그레이",
+    "color": "charcoal",
+    "formal": 2,
+    "warmth": 2,
+    "brand": "TIME HOMME",
+    "desc": "구매 후보(아직 없음). 울82·나일론16·폴리우레탄2, 두툼하고 탄탄한 골지 조직, 살짝 오버핏, 래글런 소매. 105 사이즈 가슴단면 63.5(후기 182cm·105). 살짝 까슬하다는 후기 1건 → 셔츠 위에",
+    "detail": "dark grey heather chunky ribbed wool-blend crewneck button cardigan, raglan sleeves, slightly oversized, sturdy thick knit",
+    "exclude": "not_owned",
+    "photo": "더한섬 공식 모델 사진(TH2GBKCD073N DG) 몸통만 자름"
   }
 ]

@@ -301,15 +301,19 @@
     },
     {
       "pick": false,
-      "title": "[1번 변형 D] 블랙 발마칸 + 진회색 멜란지 크루넥 + 흰 셔츠 깃 + 차콜 핀스트라이프 + 블랙 더비",
-      "why": "블랙 코트는 그대로, 안 니트만 그레이 멜란지로 밝힘. 흰 셔츠 깃은 원래 1번처럼 유지해 단정함. 따라 한 원본 룩 없음.",
+      "title": "[살 옷으로] 블랙 발마칸 + 타임옴므 차콜 캐시미어 크루넥 + 흰 셔츠 깃 + 차콜 핀스트라이프 + 타임옴므 머플러",
+      "why": "마음에 든 니트 코디를 ZARA 니트 대신 구매 후보 니트로. 넥라인이 얇고 매끈해 단정함. 니트·머플러는 아직 없음.",
       "items": [
         {
           "id": "outer-026",
           "note": "앞을 열고"
         },
         {
-          "id": "top-031",
+          "id": "acc-011",
+          "note": "목에 걸치고 양 끝을 길게"
+        },
+        {
+          "id": "top-120",
           "note": "셔츠 위에"
         },
         {
@@ -329,7 +333,7 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan coat worn open, thick chunky dark heather grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
+      "draw": "Black wool balmacaan coat worn open, a long solid dark charcoal cashmere scarf with fringe simply draped around the back of the neck with both ends hanging straight down inside the open coat, smooth fine-knit charcoal grey heather cashmere crewneck sweater with a thin clean neckline over a white shirt with only the collar showing, charcoal pinstripe wide trousers, black leather derby shoes."
     },
     {
       "pick": false,
@@ -369,8 +373,8 @@
     },
     {
       "pick": false,
-      "title": "[머플러 예시 2] D + 차콜 머플러 한 바퀴 감고 늘어뜨리기",
-      "why": "추울 때: 목에 한 바퀴만 느슨하게 감고 양 끝은 앞으로 길게. 턱 밑은 얇게, 아래로 세로선 유지. 머플러는 구매 후보(아직 없음).",
+      "title": "[살 옷으로] 블랙 발마칸 + 타임옴므 다크그레이 골지 가디건 + 흰 셔츠 + 차콜 핀스트라이프 + 타임옴므 머플러",
+      "why": "마음에 든 가디건 코디를 무신사 가디건 대신 구매 후보 가디건으로. 두툼한 골지라 두꺼운 소재 취향에 맞음. 가디건·머플러는 아직 없음.",
       "items": [
         {
           "id": "outer-026",
@@ -378,15 +382,15 @@
         },
         {
           "id": "acc-011",
-          "note": "한 바퀴만 감고 양 끝을 앞으로 늘어뜨리기"
+          "note": "목에 걸치고 양 끝을 길게"
         },
         {
-          "id": "top-031",
-          "note": "셔츠 위에"
+          "id": "outer-064",
+          "note": "단추 잠그고, 코트 안에"
         },
         {
           "id": "top-010",
-          "note": "깃만 보이게, 밑단은 바지에 넣기"
+          "note": "깃 보이게, 밑단은 바지에 넣기"
         },
         {
           "id": "bottom-043",
@@ -401,7 +405,7 @@
           "note": ""
         }
       ],
-      "draw": "Black wool balmacaan coat worn open, a long solid charcoal cashmere scarf wrapped loosely once around the neck (thin, flat, sitting low below the jaw) with both ends hanging long down the front to the waist, thick chunky dark heather grey marled crewneck sweater over a white shirt with only the collar showing (shirt hem tucked in, not visible), charcoal pinstripe wide trousers, black leather derby shoes."
+      "draw": "Black wool balmacaan coat worn open, a long solid dark charcoal cashmere scarf with fringe simply draped around the back of the neck with both ends hanging straight down inside the open coat, chunky dark grey heather ribbed wool crewneck cardigan with raglan sleeves buttoned up over a crisp white shirt with the collar out, charcoal pinstripe wide trousers, black leather derby shoes."
     },
     {
       "pick": false,
