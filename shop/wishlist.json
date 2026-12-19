@@ -111,5 +111,75 @@
         ]
       }
     ]
+  },
+  {
+    "id": "recto-hn",
+    "cat": "top",
+    "sub": "knit",
+    "color": "brown",
+    "name": "High Neck Wool Jersey Top (Taupe Brown)",
+    "brand": "RECTO",
+    "shop": "recto.co",
+    "price": "335,000원",
+    "url": "https://recto.co/product/high-neck-wool-jersey-top-men-taupe-brown",
+    "why": "후보(2026-12-19 조사). 울46·면44·폴리10 이중지 저지(니트 아님, 까슬함 덜할 가능성). 여유 핏·볼륨 소매, L 추천(가슴단면 61). 주의: 하이넥이 턱 밑을 덮음 → 매장에서 턱선 확인.",
+    "detail": "taupe brown wool-cotton double jersey high-neck long-sleeve top, relaxed fit, voluminous sleeves",
+    "looks": [
+      {
+        "title": "RECTO 다크 멜란지 코트 + 토프 하이넥 + 다크브라운 투턱",
+        "why": "그레이·브라운 톤",
+        "items": [
+          "outer-024",
+          "recto-hn",
+          "bottom-053",
+          "shoes-005"
+        ]
+      },
+      {
+        "title": "블랙 발마칸 + 토프 하이넥 + 블랙초콜릿 투턱",
+        "why": "블랙 코트 안을 한 단계 밝게",
+        "items": [
+          "outer-026",
+          "recto-hn",
+          "bottom-040",
+          "shoes-022"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recto-hz",
+    "cat": "top",
+    "sub": "knit",
+    "color": "navy",
+    "name": "Half Zip Knit Jumper (Dark Navy)",
+    "brand": "RECTO",
+    "shop": "recto.co",
+    "price": "595,000원",
+    "url": "https://recto.co/product/half-zip-knit-jumper-men-dark-navy",
+    "why": "후보(2026-12-19 조사). 울 100%(원사 표기 없음), 로고 없음, L 추천(가슴단면 60, 총장 64.5). 주의: 밑단 리브 블루종 실루엣이라 짧아 보일 수 있음 → 기장 확인.",
+    "detail": "dark navy wool high-neck half-zip knit jumper with leather zip puller, blouson silhouette with ribbed hem",
+    "looks": [
+      {
+        "title": "그레이 싱글 코트 + 네이비 하프집 + 차콜 스트라이프",
+        "why": "네이비·그레이",
+        "items": [
+          "outer-004",
+          "recto-hz",
+          "bottom-043",
+          "shoes-022"
+        ]
+      },
+      {
+        "title": "블랙 레더 재킷 + 네이비 하프집 + 아이보리 와이드",
+        "why": "소재 대비",
+        "items": [
+          "outer-039",
+          "recto-hz",
+          "bottom-010",
+          "shoes-005"
+        ]
+      }
+    ]
   }
 ]
