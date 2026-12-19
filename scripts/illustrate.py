@@ -154,6 +154,8 @@ def main():
     ref_b64 = b64img(Image.open(io.BytesIO(base64.b64decode(ref))))
     today = dt.datetime.now(ZoneInfo("Asia/Seoul")).date().isoformat()
     only = sys.argv[1:]  # 날짜를 지정하면 그 날짜만
+    if not only:
+        redraw_saved(key, ref_b64)
     fav_file = ROOT / "favorites.json"
     fav_dates = {v["date"] for v in json.loads(fav_file.read_text(encoding="utf-8"))} if fav_file.exists() else set()
     for f in sorted((ROOT / "days").glob("*/day.json")):
@@ -179,6 +181,42 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"  failed: {e}")
             time.sleep(2)
+
+
+def redraw_saved(key, ref_b64):
+    """favorites_redraw.json에 적은 저장 코디(날짜-번호)를 지금 캐릭터로 다시 그린다.
+    지난 날짜라 그림이 없거나 옛 화풍으로 그려진 저장 코디용. 한 번 그리면 표시 파일을 남겨 다시 안 그린다."""
+    f = ROOT / "favorites_redraw.json"
+    if not f.exists():
+        return
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build as B  # 플랫레이(콜라주) 생성 함수를 그대로 쓴다
+    for sid in json.loads(f.read_text(encoding="utf-8")):
+        date, idx = sid[:10], int(sid[11:]) - 1
+        day = ROOT / "days" / date / "day.json"
+        if not day.exists():
+            continue
+        outs = sorted(json.loads(day.read_text(encoding="utf-8")).get("outfits", []), key=lambda o: not o.get("pick"))
+        if idx >= len(outs):
+            continue
+        o = outs[idx]
+        dst = char_path(date, idx, o)
+        mark = OUT / f".redrawn-{dst.stem}"
+        if mark.exists():
+            continue
+        collage = DOCS / "img" / f"{date}-{idx + 1}-{img_key(o)}.jpg"
+        if not collage.exists():
+            B.compose([it["id"] for it in o["items"]], collage)
+        print(f"redraw saved {dst.name}")
+        try:
+            text = PROMPT.format(items=describe(o))
+            if o.get("draw"):
+                text = text.replace("Show the fit: boxy relaxed tops, wide trousers whose hems pile slightly on the shoes. Outerwear worn open, top untucked.", "Styling for this look (overrides defaults): " + o["draw"])
+            finish(generate(key, ref_b64, b64img(collage), text), dst)
+            mark.write_text("")
+        except Exception as e:  # noqa: BLE001
+            print(f"  failed: {e}")
+        time.sleep(2)
 
 
 if __name__ == "__main__":
