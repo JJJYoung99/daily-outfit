@@ -3917,5 +3917,21 @@
   "desc": "투명(크리스탈) 아세테이트 앞판 + 실버 티타늄 다리, 50 사이즈(N.O.W. 컬렉션)",
   "detail": "LINDBERG N.O.W. glasses with a crystal-clear acetate front and thin silver titanium temples, softly squared shape",
   "photo": "사용자가 보낸 제품 사진(2026-12-19). 모델 번호 확인 못 함"
+ },
+ {
+  "id": "bottom-059",
+  "cat": "bottom",
+  "name": "룰루레몬 블랙 조거",
+  "sub": "jogger",
+  "color": "black",
+  "formal": 0,
+  "sleeve": "l",
+  "warmth": 2,
+  "exclude": "sport",
+  "desc": "블랙 조거 팬츠, 발목으로 좁아지는 핏. 운동용. 정확한 상품명 확인 못 함",
+  "brand": "LULULEMON",
+  "acloset_cat": "트레이닝 바지",
+  "detail": "black lululemon jogger pants tapering to the ankle",
+  "photo": "사용자 착용 사진(2026-12-19)에서 바지 부분만 잘라냄. 제품 사진으로 바꿀 것"
  }
 ]
