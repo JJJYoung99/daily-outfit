@@ -716,13 +716,13 @@
   {
     "id": "top-051",
     "cat": "top",
-    "name": "siiido 차콜 폴로 카라 티",
+    "name": "siiido 빈티지 차콜 럭비 셔츠",
     "sub": "polo",
     "color": "charcoal",
     "formal": 2,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "차콜 폴로 긴팔",
+    "desc": "JOSEPH G&P VINTAGE RUGBY SHIRT(VINTAGE CHARCOAL), 사이즈 3 (2025-10 구매). 차콜 럭비(폴로 칼라) 긴팔.",
     "brand": "siiido",
     "acloset_cat": "카라 티",
     "detail": "charcoal long-sleeve polo-collar jersey top"
@@ -948,7 +948,7 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "네이비 워크 셔츠",
+    "desc": "GUS SHIRT(NAVY), 사이즈 4 (2026-04 구매). 플랩 포켓 2개 네이비 워크 셔츠. 공식 코디: 단추 끝까지 잠그고 넣어 입어 블랙 벨트·블랙 바지와.",
     "brand": "siiido",
     "acloset_cat": "셔츠"
   },
@@ -1438,7 +1438,7 @@
     "formal": 1,
     "sleeve": "s",
     "warmth": 1,
-    "desc": "블루 체크 반팔 셔츠",
+    "desc": "HAGAN HALF SHIRT(BLUE), 사이즈 4 (2026-07 구매). 블루 체크 반팔 셔츠. 공식 코디: 단추 몇 개 풀어 블랙 와이드 팬츠와.",
     "brand": "siiido",
     "acloset_cat": "반팔 셔츠",
     "detail": "dusty blue plaid short-sleeve shirt"
@@ -1903,13 +1903,13 @@
   {
     "id": "bottom-022",
     "cat": "bottom",
-    "name": "siiido 생지 차콜 커브드 청바지",
+    "name": "siiido 생지 커브드 청바지 (딥 인디고)",
     "sub": "denim",
     "color": "charcoal",
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "차콜 커브드 생지 데님(사용자 확인)",
+    "desc": "DAWKINS RAW CURVED LINE DENIM JEANS(DEEP INDIGO BLUE), 사이즈 3 (2025-10 구매). 공식 색명은 딥 인디고 블루지만 실물은 차콜에 가깝게 보임(사용자 확인). 공식 코디: 브라운 셔츠/재킷 + 블랙 부츠.",
     "brand": "siiido",
     "acloset_cat": "청바지"
   },
@@ -1929,13 +1929,13 @@
   {
     "id": "bottom-024",
     "cat": "bottom",
-    "name": "siiido 인디고 카펜터 청바지",
+    "name": "siiido 블루그레이 벨포트 청바지",
     "sub": "denim",
     "color": "indigo",
     "formal": 1,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "인디고 카펜터 데님",
+    "desc": "BELFORT DENIM JEANS(BLUE GREY), 사이즈 3 (2026-04 구매). 차분한 블루그레이 스트레이트 데님. 공식 코디: 블랙 짧은 블루종 + 블랙 구두.",
     "brand": "siiido",
     "acloset_cat": "청바지"
   },
@@ -1981,13 +1981,13 @@
   {
     "id": "bottom-028",
     "cat": "bottom",
-    "name": "siiido 그레이 커브드 청바지",
+    "name": "siiido 블루그린 워시드 커브드 청바지",
     "sub": "denim",
     "color": "gray",
     "formal": 1,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "그레이블루 커브드 데님, 청록·초록빛이 살짝 도는 워싱(사용자: '시도 청록색 초록빛 도는 청바지', 2026-12-17)",
+    "desc": "NOSTALGIA GR WASHED CURVED LINE DENIM JEANS(NOSTALGIA BLUE GREEN), 사이즈 3 (2025-10 구매). 그레이블루에 청록·초록빛 도는 워싱(사용자 확인 2026-12-17).",
     "brand": "siiido",
     "acloset_cat": "청바지"
   },
@@ -2048,13 +2048,13 @@
   {
     "id": "bottom-033",
     "cat": "bottom",
-    "name": "siiido 차콜 카고바지",
+    "name": "siiido 밀리터리 카고 팬츠",
     "sub": "pants",
     "color": "charcoal",
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "진회색 카고 슬랙스",
+    "desc": "HAYES G&P MILITARY CARGO PANTS(KHAKI), 사이즈 3 (2025-10 구매). 공식 색명은 카키지만 사진상 아주 진한 차콜·올리브빛 — 실물 색 확인 필요.",
     "brand": "siiido",
     "acloset_cat": "카고바지",
     "exclude": "on_hold"
@@ -2242,13 +2242,13 @@
   {
     "id": "bottom-047",
     "cat": "bottom",
-    "name": "siiido 블랙 치노 정장바지",
+    "name": "siiido 블랙 웨인 팬츠",
     "sub": "slacks",
     "color": "black",
     "formal": 2,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "블랙 치노 슬랙스",
+    "desc": "WAYNE PANTS(BLACK), 사이즈 3 (2026-05 구매, 같은 제품 그레이는 반품). 블랙 치노 슬랙스. 공식 코디: 차콜 반팔티 + 블랙 구두.",
     "brand": "siiido",
     "acloset_cat": "정장바지",
     "season": "summer"
@@ -3769,7 +3769,7 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "오트밀(그레이 기운 베이지) 울 혼방 리브 모크넥 스웨터 (RICHARD MOCK NECK SWEATER, 사이즈 4). 컴포트 핏, 새들 소매, 두께감 있는 골지",
+    "desc": "RICHARD MOCK NECK SWEATER(Oatmeal), 사이즈 4 (2026-11 구매). 오트밀(그레이 기운 베이지) 울 혼방 리브 모크넥, 컴포트 핏, 새들 소매, 두께감 있는 골지.",
     "brand": "siiido",
     "acloset_cat": "니트",
     "detail": "oatmeal grey-beige melange chunky ribbed mock-neck wool-blend sweater, comfort fit, saddle shoulders"
