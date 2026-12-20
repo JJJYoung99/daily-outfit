@@ -617,16 +617,16 @@
   {
     "id": "top-044",
     "cat": "top",
-    "name": "siiido 그레이 스트라이프 긴팔 티",
+    "name": "siiido 믹스 그린 스트라이프 긴팔 티",
     "sub": "longsleeve",
-    "color": "gray",
+    "color": "green",
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "그레이 스트라이프 긴팔티",
+    "desc": "BOGS MIX STRIPE LONG SLEEVE T(MIX GREEN), 사이즈 3 (2025-10 구매). 공식 색: 믹스 그린 — 짙은 그린·차콜 잔줄무늬.",
     "brand": "siiido",
     "acloset_cat": "긴팔 티",
-    "detail": "fine charcoal-white pinstripe long-sleeve tee, appears medium grey"
+    "detail": "dark muted green and charcoal fine horizontal stripe long-sleeve tee, dark ribbed crew neck, relaxed fit"
   },
   {
     "id": "top-045",
@@ -1903,15 +1903,16 @@
   {
     "id": "bottom-022",
     "cat": "bottom",
-    "name": "siiido 생지 커브드 청바지 (딥 인디고)",
+    "name": "siiido 딥 인디고 생지 커브드 청바지",
     "sub": "denim",
-    "color": "charcoal",
+    "color": "indigo",
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "DAWKINS RAW CURVED LINE DENIM JEANS(DEEP INDIGO BLUE), 사이즈 3 (2025-10 구매). 공식 색명은 딥 인디고 블루지만 실물은 차콜에 가깝게 보임(사용자 확인). 공식 코디: 브라운 셔츠/재킷 + 블랙 부츠.",
+    "desc": "DAWKINS RAW CURVED LINE DENIM JEANS(DEEP INDIGO BLUE), 사이즈 3 (2025-10 구매). 공식 색: 딥 인디고 블루 생지. 공식 코디: 브라운 셔츠/재킷 + 블랙 부츠.",
     "brand": "siiido",
-    "acloset_cat": "청바지"
+    "acloset_cat": "청바지",
+    "detail": "deep indigo blue raw (unwashed) denim jeans, curved barrel leg, wide relaxed fit"
   },
   {
     "id": "bottom-023",
@@ -1931,13 +1932,14 @@
     "cat": "bottom",
     "name": "siiido 블루그레이 벨포트 청바지",
     "sub": "denim",
-    "color": "indigo",
+    "color": "bluegray",
     "formal": 1,
     "sleeve": "l",
     "warmth": 2,
     "desc": "BELFORT DENIM JEANS(BLUE GREY), 사이즈 3 (2026-04 구매). 차분한 블루그레이 스트레이트 데님. 공식 코디: 블랙 짧은 블루종 + 블랙 구두.",
     "brand": "siiido",
-    "acloset_cat": "청바지"
+    "acloset_cat": "청바지",
+    "detail": "muted blue-grey denim jeans, clean straight wide leg, minimal fading"
   },
   {
     "id": "bottom-025",
@@ -2048,16 +2050,17 @@
   {
     "id": "bottom-033",
     "cat": "bottom",
-    "name": "siiido 밀리터리 카고 팬츠",
+    "name": "siiido 카키 밀리터리 카고 팬츠",
     "sub": "pants",
-    "color": "charcoal",
+    "color": "khaki",
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "HAYES G&P MILITARY CARGO PANTS(KHAKI), 사이즈 3 (2025-10 구매). 공식 색명은 카키지만 사진상 아주 진한 차콜·올리브빛 — 실물 색 확인 필요.",
+    "desc": "HAYES G&P MILITARY CARGO PANTS(KHAKI), 사이즈 3 (2025-10 구매). 공식 색: 카키(짙은 올리브 카키). 플랩 포켓 밀리터리 카고, 커브드 와이드.",
     "brand": "siiido",
     "acloset_cat": "카고바지",
-    "exclude": "on_hold"
+    "exclude": "on_hold",
+    "detail": "dark olive khaki military cargo pants with flap thigh pockets, curved wide leg"
   },
   {
     "id": "bottom-034",
