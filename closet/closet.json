@@ -617,16 +617,16 @@
   {
     "id": "top-044",
     "cat": "top",
-    "name": "siiido 믹스 그린 스트라이프 긴팔 티",
+    "name": "siiido 그레이 스트라이프 긴팔 티",
     "sub": "longsleeve",
-    "color": "darkgreen",
+    "color": "gray",
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "BOGS MIX STRIPE LONG SLEEVE T(MIX GREEN), 사이즈 3 (2025-10 구매). 공식 색: 믹스 그린 — 짙은 그린·차콜 잔줄무늬.",
+    "desc": "그레이 스트라이프 긴팔티 (시도 예전 구매, 정확한 제품명 미확인)",
     "brand": "siiido",
     "acloset_cat": "긴팔 티",
-    "detail": "dark muted green and charcoal fine horizontal stripe long-sleeve tee, dark ribbed crew neck, relaxed fit"
+    "detail": "fine charcoal-white pinstripe long-sleeve tee, appears medium grey"
   },
   {
     "id": "top-045",
@@ -722,10 +722,10 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "JOSEPH G&P VINTAGE RUGBY SHIRT(VINTAGE CHARCOAL), 사이즈 3 (2025-10 구매). 차콜 럭비(폴로 칼라) 긴팔.",
+    "desc": "JOSEPH G&P VINTAGE RUGBY SHIRT #3(VINTAGE CHARCOAL), 사이즈 3 (2025-10 구매). 빈티지 워싱 차콜 럭비 셔츠(칼라·단추 플래킷). 공식 코디: 그레이 카고·와이드 팬츠 + 브라운 슈즈, 또는 넣어 입고 다크 팬츠.",
     "brand": "siiido",
     "acloset_cat": "카라 티",
-    "detail": "charcoal long-sleeve polo-collar jersey top"
+    "detail": "vintage washed charcoal black rugby shirt with soft collar and button placket, relaxed boxy fit"
   },
   {
     "id": "top-052",
@@ -948,9 +948,10 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "GUS SHIRT(NAVY), 사이즈 4 (2026-04 구매). 플랩 포켓 2개 네이비 워크 셔츠. 공식 코디: 단추 끝까지 잠그고 넣어 입어 블랙 벨트·블랙 바지와.",
+    "desc": "GUS SHIRT(NAVY), 사이즈 4 (2026-04 구매). 짙은 네이비, 가슴 플랩 포켓 2개 워크 셔츠. 공식 코디: 다크 와이드 청바지에 넣어 입고 블랙 벨트·블랙 구두, 소매 걷기.",
     "brand": "siiido",
-    "acloset_cat": "셔츠"
+    "acloset_cat": "셔츠",
+    "detail": "deep dark navy work shirt with two flap chest pockets, boxy relaxed fit"
   },
   {
     "id": "top-068",
@@ -1438,10 +1439,10 @@
     "formal": 1,
     "sleeve": "s",
     "warmth": 1,
-    "desc": "HAGAN HALF SHIRT(BLUE), 사이즈 4 (2026-07 구매). 블루 체크 반팔 셔츠. 공식 코디: 단추 몇 개 풀어 블랙 와이드 팬츠와.",
+    "desc": "HAGAN HALF SHIRT(BLUE), 사이즈 4 (2026-07 구매). 짙은 블루·그린 기운 체크 반팔 셔츠. 공식 코디: 빼 입고 블랙 와이드 팬츠 + 블랙 구두.",
     "brand": "siiido",
     "acloset_cat": "반팔 셔츠",
-    "detail": "dusty blue plaid short-sleeve shirt"
+    "detail": "dark slate blue plaid short-sleeve shirt with muted green and navy checks, boxy fit"
   },
   {
     "id": "top-103",
@@ -1909,7 +1910,7 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "DAWKINS RAW CURVED LINE DENIM JEANS(DEEP INDIGO BLUE), 사이즈 3 (2025-10 구매). 공식 색: 딥 인디고 블루 생지. 공식 코디: 브라운 셔츠/재킷 + 블랙 부츠.",
+    "desc": "DAWKINS RAW CURVED LINE DENIM JEANS(DEEP INDIGO BLUE), 사이즈 3 (2025-10 구매). 공식 색: 딥 인디고 블루 생지. 공식 코디: 브라운 셔츠/재킷 + 블랙 부츠. 공식 코디: 다크 브라운 셔츠를 겉에 걸치고 블랙 더비.",
     "brand": "siiido",
     "acloset_cat": "청바지",
     "detail": "deep indigo blue raw (unwashed) denim jeans, curved barrel leg, wide relaxed fit"
@@ -1936,10 +1937,10 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "BELFORT DENIM JEANS(BLUE GREY), 사이즈 3 (2026-04 구매). 차분한 블루그레이 스트레이트 데님. 공식 코디: 블랙 짧은 블루종 + 블랙 구두.",
+    "desc": "BELFORT DENIM JEANS(BLUE GREY), 사이즈 3 (2026-04 구매). 공식 사진 기준 아주 짙은 블루그레이(네이비 기운) 와이드 데님, 살짝 커브드. 공식 코디: 그레이 티 + 다크 그레이 블루종 + 블랙 더비.",
     "brand": "siiido",
     "acloset_cat": "청바지",
-    "detail": "muted blue-grey denim jeans, clean straight wide leg, minimal fading"
+    "detail": "very dark blue-grey (near navy) denim jeans, wide leg with a slight curve, clean wash"
   },
   {
     "id": "bottom-025",
@@ -2251,10 +2252,11 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "WAYNE PANTS(BLACK), 사이즈 3 (2026-05 구매, 같은 제품 그레이는 반품). 블랙 치노 슬랙스. 공식 코디: 차콜 반팔티 + 블랙 구두.",
+    "desc": "WAYNE PANTS(BLACK), 사이즈 3 (2026-05 구매). 블랙 코튼 와이드 팬츠, 살짝 커브드. 공식 코디: 차콜 반팔티를 넣어 입고 블랙 벨트·블랙 구두.",
     "brand": "siiido",
     "acloset_cat": "정장바지",
-    "season": "summer"
+    "season": "summer",
+    "detail": "black cotton wide trousers with a slight curved leg, clean front"
   },
   {
     "id": "bottom-048",
@@ -3772,7 +3774,7 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "RICHARD MOCK NECK SWEATER(Oatmeal), 사이즈 4 (2026-11 구매). 오트밀(그레이 기운 베이지) 울 혼방 리브 모크넥, 컴포트 핏, 새들 소매, 두께감 있는 골지.",
+    "desc": "RICHARD MOCK NECK SWEATER(Oatmeal), 사이즈 4 (2026-11 구매). 오트밀(그레이 기운 베이지) 울 혼방 리브 모크넥, 컴포트 핏, 새들 소매, 두께감 있는 골지. 공식 코디: 짙은 인디고 와이드 데님 + 블랙 구두.",
     "brand": "siiido",
     "acloset_cat": "니트",
     "detail": "oatmeal grey-beige melange chunky ribbed mock-neck wool-blend sweater, comfort fit, saddle shoulders"
@@ -3978,5 +3980,19 @@
     "detail": "light oatmeal (ecru beige with brown flecks) chunky ribbed wool-blend crewneck button cardigan, raglan sleeves, brown buttons, slightly oversized",
     "exclude": "not_owned",
     "photo": "더한섬 공식 모델 사진(TH2GBKCD073N OT) 몸통만 자름"
+  },
+  {
+    "id": "top-121",
+    "cat": "top",
+    "name": "siiido 믹스 그린 스트라이프 긴팔 티",
+    "sub": "longsleeve",
+    "color": "darkgreen",
+    "formal": 1,
+    "sleeve": "l",
+    "warmth": 1,
+    "desc": "BOGS MIX STRIPE LONG SLEEVE T #1(MIX GREEN), 사이즈 3 (2025-10 구매). 공식 사진 기준 아주 짙은 그린 블랙 잔줄무늬, 목 립은 블랙. 공식 코디: 연청 와이드 데님 + 브라운 부츠.",
+    "brand": "siiido",
+    "acloset_cat": "긴팔 티",
+    "detail": "very dark green-black fine stripe long-sleeve tee with black ribbed crew neck, relaxed boxy fit"
   }
 ]
