@@ -218,49 +218,24 @@
     ]
   },
   {
-    "id": "ms-ribbed-cream",
+    "id": "roughside-fisherman-ivory",
     "cat": "top",
     "sub": "knit",
     "color": "offwhite",
-    "name": "[빅토리아 울] 미니멀 리브드 크루 넥 니트 크림",
-    "brand": "MUSINSA STANDARD",
+    "name": "Fisherman Knit Ivory",
+    "brand": "ROUGH SIDE",
     "shop": "musinsa.com",
-    "price": "33,990원",
-    "url": "https://www.musinsa.com/products/5215599",
-    "why": "저장한 경량 패딩 코디 그림과 같은 가는 세로 골지 오프화이트. 울 50·나일론 45·캐시미어 5. 2XL 실측: 가슴단면 62, 어깨 52, 총장 72. 보풀·수축 후기가 일부 있음.",
-    "detail": "off-white crewneck sweater with fine all-over vertical ribs, relaxed regular fit, no logo",
+    "price": "178,000원",
+    "url": "https://www.musinsa.com/products/7048545",
+    "why": "7게이지로 도톰하고 형태가 서는 피셔맨 니트. 슈퍼파인 메리노 95·캐시미어 5. 가슴 아래로 세로 골지, 가슴 위는 잔잔한 피셔맨 조직. 4사이즈(110) 실측: 가슴단면 64.5, 총장 66.5(밑단 리브 제외). 후기는 아직 없음.",
+    "detail": "off-white (light, slightly creamy) thick 7-gauge fisherman crewneck sweater: fine moss-stitch texture on the upper chest, clear vertical ribs from mid-chest down and on the lower sleeves, raglan shoulders, wide ribbed collar, structured and roomy, does not cling, no logo",
     "looks": [
       {
-        "title": "PRADA 경량 패딩 + 오프화이트 골지 니트 + SONGZIO 블랙 와이드",
+        "title": "PRADA 경량 패딩 + 오프화이트 피셔맨 니트 + SONGZIO 블랙 와이드",
         "why": "저장한 코디 그대로, 니트만 교체",
         "items": [
           "outer-007",
-          "ms-ribbed-cream",
-          "bottom-027",
-          "shoes-023"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "ms-over-ribbed-cream",
-    "cat": "top",
-    "sub": "knit",
-    "color": "offwhite",
-    "name": "오버사이즈 리브드 크루 넥 니트 크림",
-    "brand": "MUSINSA STANDARD",
-    "shop": "musinsa.com",
-    "price": "63,090원",
-    "url": "https://www.musinsa.com/products/2815335",
-    "why": "골지가 더 또렷하고 두툼한 쪽. 폴리에스터 55·나일론 30·울 12·캐시미어 3. M 실측: 가슴단면 62.5, 어깨 60.5(드롭숄더), 총장 68. 보풀 후기, 노란 기가 있다는 후기 일부 있음.",
-    "detail": "off-white chunky crewneck sweater with clear all-over vertical ribs, drop shoulder, oversized, no logo",
-    "looks": [
-      {
-        "title": "PRADA 경량 패딩 + 오프화이트 골지 니트 + SONGZIO 블랙 와이드",
-        "why": "저장한 코디 그대로, 니트만 교체",
-        "items": [
-          "outer-007",
-          "ms-over-ribbed-cream",
+          "roughside-fisherman-ivory",
           "bottom-027",
           "shoes-023"
         ]
