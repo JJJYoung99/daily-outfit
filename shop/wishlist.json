@@ -183,23 +183,23 @@
   ]
  },
  {
-  "id": "system-paris-long-black",
+  "id": "recto-classic-double-black",
   "cat": "outer",
   "sub": "coat",
   "color": "black",
-  "name": "울 캐시미어 블렌드 싱글 롱 코트 (블랙)",
-  "brand": "SYSTEM HOMME",
-  "shop": "thehandsome.com",
-  "price": "1,590,000원",
-  "url": "https://www.thehandsome.com/ko/PM/productDetail/SH2G9WCTT04M",
-  "why": "어깨가 넓고 밑으로 퍼지는 롱코트. 울 51·캐시미어 49. 110 실측: 어깨 55.5, 가슴단면 71.5, 밑단 68.5, 총장 124.",
-  "detail": "black single-breasted wool cashmere long coat with wide notched lapels and two buttons, broad padded shoulders, full rounded sleeves, roomy A-line body flaring to the hem, very long: hem reaches the middle of the shin, worn open",
+  "name": "Classic Tailored Double Breasted Coat (Black)",
+  "brand": "RECTO",
+  "shop": "recto.co",
+  "price": "1,150,000원",
+  "url": "https://recto.co/product/classic-tailored-double-breasted-coat-black",
+  "why": "정강이까지 덮는 긴 기장, 힘 있는 펠트 원단. 울 82·캐시미어 18, 숄더 패드로 어깨가 넓게 서요. L 실측: 어깨 54, 가슴단면 65.8, 총장 131. L은 온라인 품절, 매장에는 소량 있음(12/22 확인).",
+  "detail": "black double-breasted extra-long wool cashmere coat with peaked lapels and strong padded shoulders, very long: hem reaches the MIDDLE OF THE SHIN",
   "looks": [
    {
-    "title": "시스템옴므 블랙 롱코트 + 화이트 골지 니트 + SONGZIO 블랙 와이드 + 블랙 로퍼",
-    "why": "긴 블랙 코트를 열고 주문한 화이트 니트로 얼굴 쪽을 환하게",
+    "title": "렉토 블랙 롱 더블 코트 + 화이트 골지 니트 + SONGZIO 블랙 와이드 + 블랙 로퍼",
+    "why": "긴 블랙 코트를 열고 화이트 니트로 얼굴 쪽을 환하게",
     "items": [
-     "system-paris-long-black",
+     "recto-classic-double-black",
      "top-122",
      "bottom-027",
      "shoes-018"
