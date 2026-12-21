@@ -44,11 +44,11 @@
   },
   {
    "pick": false,
-   "title": "NOIR LARMES 브라운 무스탕 + POTTERY 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
-   "why": "푸른 셔츠에 짙은 브라운을 대서 색이 또렷하게 나뉘어요. 넷 중 가장 따뜻해요.",
+   "title": "TIME HOMME 블랙 숏 코트 + POTTERY 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
+   "why": "네 벌을 비교해서 고른 아우터예요. 바지와 비슷한 어두운 색에 기장이 짧아서 푸른 셔츠가 포인트로 보여요.",
    "items": [
     {
-     "id": "outer-029",
+     "id": "outer-028",
      "note": "앞을 열고"
     },
     {
@@ -68,7 +68,7 @@
      "note": ""
     }
    ],
-   "draw": "dark brown leather shearling jacket with big cream shearling collar and cream shearling hem, worn fully OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black VERY WIDE trousers with a FLAT fixed waistband and front fly (NOT elastic, no drawstring, no belt); no tee visible; black leather derby shoes."
+   "draw": "black wool short coat in shirt-jacket shape with pointed collar, boxy, hip length, worn fully OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black VERY WIDE trousers with a FLAT fixed waistband and front fly (NOT elastic, no drawstring, no belt); no tee visible; black leather derby shoes."
   },
   {
    "pick": false,
@@ -184,90 +184,6 @@
      "note": ""
     }
    ]
-  },
-  {
-   "pick": false,
-   "title": "[2번 비교] BEAMS 토프 블레이저 + POTTERY 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
-   "why": "힘을 뺀 토프라 셔츠와 채도가 비슷하고 어깨가 자연스럽게 떨어져요. 보온은 약해요.",
-   "items": [
-    {
-     "id": "outer-036",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-036",
-     "note": "바지 안에 넣고 첫 단추만 풀기"
-    },
-    {
-     "id": "bottom-027",
-     "note": "허리가 깔끔한 와이드"
-    },
-    {
-     "id": "shoes-022",
-     "note": "블랙 더비"
-    },
-    {
-     "id": "acc-008",
-     "note": ""
-    }
-   ],
-   "draw": "taupe soft wool blazer, drop shoulder, relaxed drape, notched lapels, flap pockets, worn fully OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black VERY WIDE trousers with a FLAT fixed waistband and front fly (NOT elastic, no drawstring, no belt); no tee visible; black leather derby shoes."
-  },
-  {
-   "pick": false,
-   "title": "[2번 비교] TIME HOMME 블랙 숏 코트 + POTTERY 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
-   "why": "바지와 같은 블랙에 기장이 짧아 셔츠가 포인트로 보여요.",
-   "items": [
-    {
-     "id": "outer-028",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-036",
-     "note": "바지 안에 넣고 첫 단추만 풀기"
-    },
-    {
-     "id": "bottom-027",
-     "note": "허리가 깔끔한 와이드"
-    },
-    {
-     "id": "shoes-022",
-     "note": "블랙 더비"
-    },
-    {
-     "id": "acc-008",
-     "note": ""
-    }
-   ],
-   "draw": "black wool short coat in shirt-jacket shape with pointed collar, boxy, hip length, worn fully OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black VERY WIDE trousers with a FLAT fixed waistband and front fly (NOT elastic, no drawstring, no belt); no tee visible; black leather derby shoes."
-  },
-  {
-   "pick": false,
-   "title": "[2번 비교] 쿠어 카멜 더블 코트 + POTTERY 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
-   "why": "카멜과 블루 셔츠는 서로 살려 주는 색이에요. 1번과 코트가 겹쳐요.",
-   "items": [
-    {
-     "id": "outer-023",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-036",
-     "note": "바지 안에 넣고 첫 단추만 풀기"
-    },
-    {
-     "id": "bottom-027",
-     "note": "허리가 깔끔한 와이드"
-    },
-    {
-     "id": "shoes-022",
-     "note": "블랙 더비"
-    },
-    {
-     "id": "acc-008",
-     "note": ""
-    }
-   ],
-   "draw": "camel double-breasted long wool coat with peaked lapels, worn fully OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black VERY WIDE trousers with a FLAT fixed waistband and front fly (NOT elastic, no drawstring, no belt); no tee visible; black leather derby shoes."
   }
  ],
  "refs": [],

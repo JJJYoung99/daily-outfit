@@ -181,55 +181,5 @@
     ]
    }
   ]
- },
- {
-  "id": "worldwise-yak-rib",
-  "cat": "top",
-  "sub": "knit",
-  "color": "offwhite",
-  "name": "야크 블랜디드 리브드 스웨터 (아이보리)",
-  "brand": "월스와일 무브먼트",
-  "shop": "musinsa.com",
-  "price": "155,000원",
-  "url": "https://www.musinsa.com/products/5506207",
-  "why": "몸 전체가 굵은 세로 골지 하나인 두툼한 니트. 울 60·야크 10·나일론 30. XL 실측: 가슴단면 59, 총장 67. 후기 4개 중 2개가 흰 털이 묻는다고 해요.",
-  "detail": "light ivory chunky raglan crewneck sweater, uniform bold vertical ribs all over body and sleeves, thick structured body that does not cling, ribbed crew collar, cuffs and hem, no logo",
-  "looks": [
-   {
-    "title": "PRADA 경량 패딩 + 아이보리 골지 니트 + SONGZIO 블랙 와이드",
-    "why": "저장한 코디 그대로, 니트만 교체",
-    "items": [
-     "outer-007",
-     "worldwise-yak-rib",
-     "bottom-027",
-     "shoes-023"
-    ]
-   }
-  ]
- },
- {
-  "id": "beslow-cash-mac",
-  "cat": "outer",
-  "sub": "coat",
-  "color": "black",
-  "name": "[비슬로우X데릭] Oversized Cashmere Mac Coat Black",
-  "brand": "BESLOW",
-  "shop": "musinsa.com",
-  "price": "319,200원",
-  "url": "https://www.musinsa.com/products/5503132",
-  "why": "울 90·캐시미어 10 오버핏. 후기에 가볍다는 말이 여러 번 나와요. M 실측: 어깨 55, 가슴단면 65, 총장 120.5.",
-  "detail": "black oversized single-breasted long wool cashmere mac coat with hidden buttons and broad padded shoulders, below the knee",
-  "looks": [
-   {
-    "title": "오버핏 블랙 캐시미어 코트 + 오프화이트 모크넥 + 블랙 투턱",
-    "why": "가벼운 코트에 밝은 이너로 얼굴 쪽을 환하게",
-    "items": [
-     "beslow-cash-mac",
-     "top-114",
-     "bottom-040",
-     "shoes-018"
-    ]
-   }
-  ]
  }
 ]
