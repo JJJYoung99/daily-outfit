@@ -655,7 +655,7 @@
     "desc": "블랙 스트라이프 긴팔티 — 사용자가 활용해 보고 싶어 함(2026-12-21), 니트 집업·가디건 안 이너로",
     "brand": "JUUN.J",
     "acloset_cat": "긴팔 티",
-    "detail": "black long-sleeve tee with white double horizontal stripes, oversized"
+    "detail": "black oversized long-sleeve tee with exactly two thin white horizontal stripes across the chest (only two lines, the rest plain black)"
   },
   {
     "id": "top-047",
@@ -2481,7 +2481,8 @@
     "warmth": 2,
     "desc": "네이비 니트 집업",
     "brand": "STONE ISLAND",
-    "acloset_cat": "니트 집업"
+    "acloset_cat": "니트 집업",
+    "detail": "navy knit zip-up cardigan; the Stone Island compass badge is only on this knit's own left upper sleeve — never on any other garment, and hidden when worn under a coat"
   },
   {
     "id": "outer-007",
@@ -2685,7 +2686,7 @@
     "desc": "네이비 퀼팅 롱 다운코트",
     "brand": "MASION MARGIELA",
     "acloset_cat": "코트",
-    "detail": "dark navy quilted down coat, double-breasted with notched lapels, wavy channel quilting, oversized, below-knee length"
+    "detail": "dark navy quilted down coat, double-breasted with notched lapels, wavy channel quilting, oversized, below-knee length, plain with no logos, patches or badges anywhere"
   },
   {
     "id": "outer-022",
