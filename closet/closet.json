@@ -1868,7 +1868,7 @@
     "cat": "bottom",
     "name": "어나더 오피스 그린그레이 투턱 정장바지",
     "sub": "slacks",
-    "color": "darkgray",
+    "color": "charcoal grey",
     "formal": 3,
     "sleeve": "l",
     "warmth": 2,
@@ -1876,7 +1876,7 @@
     "brand": "어나더 오피스",
     "acloset_cat": "정장바지",
     "low_priority": true,
-    "detail": "dark grey trousers with only a very faint green undertone (reads as dark grey at first glance; NOT sage, NOT olive, NOT green), two pleats, straight leg (not balloon, not tapered), plain smooth wool-like fabric"
+    "detail": "very dark neutral CHARCOAL GREY trousers, almost black (NOT green, NOT olive, NOT khaki), two pleats, wide roomy straight leg, NOT slim or tapered, plain smooth wool-like fabric"
   },
   {
     "id": "bottom-020",
@@ -1910,14 +1910,14 @@
     "cat": "bottom",
     "name": "siiido 딥 인디고 생지 커브드 청바지",
     "sub": "denim",
-    "color": "indigo",
+    "color": "near-black indigo",
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
     "desc": "DAWKINS RAW CURVED LINE DENIM JEANS(DEEP INDIGO BLUE), 사이즈 3 (2025-10 구매). 공식 색: 딥 인디고 블루 생지. 공식 코디: 브라운 셔츠/재킷 + 블랙 부츠. 공식 코디: 다크 브라운 셔츠를 겉에 걸치고 블랙 더비.",
     "brand": "siiido",
     "acloset_cat": "청바지",
-    "detail": "deep indigo blue raw (unwashed) denim jeans, curved barrel leg, wide relaxed fit"
+    "detail": "raw unwashed denim, extremely dark blue-black (around #30333c, looks almost charcoal), NO fading, NO bright or medium blue, tone-on-tone stitching, curved barrel leg, wide relaxed fit"
   },
   {
     "id": "bottom-023",
@@ -2453,14 +2453,14 @@
     "cat": "outer",
     "name": "퍼스트플로어 그레이 싱글 코트",
     "sub": "coat",
-    "color": "gray",
+    "color": "mid-dark grey",
     "formal": 3,
     "sleeve": "l",
     "warmth": 3,
     "desc": "그레이 울 싱글 코트",
     "brand": "퍼스트플로어",
     "acloset_cat": "코트",
-    "detail": "plain mid grey wool balmacaan-style long coat: simple pointed turn-down shirt-like collar (NO notched lapels), single row of three dark buttons, raglan-like soft shoulders, A-line roomy body to below the knee, worn open"
+    "detail": "mid-dark slate grey (around #5f5d64, clearly darker than light grey) wool balmacaan-style long coat: simple pointed turn-down shirt-like collar (NO notched lapels), single row of three dark buttons, soft shoulders, A-line roomy body to below the knee, worn open"
   },
   {
     "id": "outer-005",
@@ -3796,7 +3796,7 @@
     "desc": "RICHARD MOCK NECK SWEATER(Oatmeal), 사이즈 4 (2026-11 구매). 오트밀(그레이 기운 베이지) 울 혼방 리브 모크넥, 컴포트 핏, 새들 소매, 두께감 있는 골지. 공식 코디: 짙은 인디고 와이드 데님 + 블랙 구두.",
     "brand": "siiido",
     "acloset_cat": "니트",
-    "detail": "oatmeal grey-beige melange chunky ribbed mock-neck wool-blend sweater, comfort fit, saddle shoulders"
+    "detail": "greyish oatmeal (cool grey-beige melange around #a39d92, more grey than beige) chunky ribbed mock-neck wool-blend sweater, comfort fit, saddle shoulders"
   },
   {
     "id": "top-118",
