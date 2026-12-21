@@ -4016,5 +4016,37 @@
     "brand": "siiido",
     "acloset_cat": "긴팔 티",
     "detail": "very dark green-black fine stripe long-sleeve tee with black ribbed crew neck, relaxed boxy fit"
+  },
+  {
+    "id": "top-122",
+    "cat": "top",
+    "name": "밀리토라 화이트 골지 크루넥 니트",
+    "sub": "knit",
+    "color": "white",
+    "formal": 1,
+    "sleeve": "l",
+    "warmth": 3,
+    "desc": "lot. 921 크루넥 스웨터 화이트. 코튼 100% 780g 헤비 골지, 두껍고 형태가 잡힘. 2026-12-21 주문, 배송 중. 도착하면 exclude 해제",
+    "brand": "밀리토라",
+    "acloset_cat": "니트",
+    "photo": "공식 제품 사진(무신사 7862404)",
+    "detail": "off-white (nearly pure white, not yellow) heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo",
+    "exclude": "not_arrived"
+  },
+  {
+    "id": "top-123",
+    "cat": "top",
+    "name": "밀리토라 네이비 골지 크루넥 니트",
+    "sub": "knit",
+    "color": "navy",
+    "formal": 1,
+    "sleeve": "l",
+    "warmth": 3,
+    "desc": "lot. 921 크루넥 스웨터 네이비. 코튼 100% 780g 헤비 골지, 두껍고 형태가 잡힘. 2026-12-21 주문, 배송 중. 도착하면 exclude 해제",
+    "brand": "밀리토라",
+    "acloset_cat": "니트",
+    "photo": "공식 제품 사진(무신사 7862404)",
+    "detail": "dark navy heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo",
+    "exclude": "not_arrived"
   }
 ]

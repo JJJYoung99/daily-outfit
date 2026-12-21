@@ -183,55 +183,6 @@
   ]
  },
  {
-  "id": "militora-921-white",
-  "cat": "top",
-  "sub": "knit",
-  "color": "offwhite",
-  "name": "lot. 921 크루넥 스웨터 (화이트)",
-  "brand": "밀리토라",
-  "shop": "musinsa.com",
-  "price": "124,000원",
-  "url": "https://www.musinsa.com/products/7862404",
-  "why": "몸 전체가 세로 골지 하나인 780g 헤비 코튼 니트. 면 100%. 2XL 실측: 어깨 48, 가슴단면 60, 총장 68.",
-  "detail": "off-white (nearly pure white, not yellow) heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo",
-  "looks": [
-   {
-    "title": "PRADA 경량 패딩 + 화이트 골지 니트 + SONGZIO 블랙 와이드",
-    "why": "저장한 코디 그대로, 니트만 교체",
-    "items": [
-     "outer-007",
-     "militora-921-white",
-     "bottom-027",
-     "shoes-023"
-    ]
-   }
-  ]
- },
- {
-  "id": "militora-921-navy",
-  "cat": "top",
-  "sub": "knit",
-  "color": "navy",
-  "name": "lot. 921 크루넥 스웨터 (네이비)",
-  "brand": "밀리토라",
-  "shop": "musinsa.com",
-  "price": "124,000원",
-  "url": "https://www.musinsa.com/products/7862404",
-  "why": "화이트와 같은 780g 헤비 코튼 골지 니트. 화이트를 먼저 입어보고 사이즈가 맞으면 추가.",
-  "detail": "dark navy heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo",
-  "looks": [
-   {
-    "title": "네이비 골지 니트 + 쿠어 카키베이지 와이드 + 블랙 로퍼",
-    "why": "상품 사진과 같은 조합을 가진 바지로",
-    "items": [
-     "militora-921-navy",
-     "bottom-009",
-     "shoes-018"
-    ]
-   }
-  ]
- },
- {
   "id": "recto-classic-double-black",
   "cat": "outer",
   "sub": "coat",
@@ -252,31 +203,6 @@
      "top-114",
      "bottom-040",
      "shoes-018"
-    ]
-   }
-  ]
- },
- {
-  "id": "time-double-long-black",
-  "cat": "outer",
-  "sub": "coat",
-  "color": "black",
-  "name": "울 캐시미어 핸드메이드 더블 롱 코트 (블랙)",
-  "brand": "TIME HOMME",
-  "shop": "thehandsome.com",
-  "price": "1,390,000원",
-  "url": "https://www.thehandsome.com/ko/PM/productDetail/TH2G9WCT407M?itmNo=001",
-  "why": "캐시미어 30%대 핸드메이드. 110 실측: 어깨 54.7, 가슴단면 66.5, 총장 125.5.",
-  "detail": "black double-breasted long wool cashmere handmade coat with peaked lapels, clean straight silhouette, long: hem reaches the upper-middle shin",
-  "looks": [
-   {
-    "title": "타임 블랙 롱 더블 코트 + 그레이 모크넥 + 블랙 투턱",
-    "why": "블랙과 그레이만 써서 단정하게",
-    "items": [
-     "time-double-long-black",
-     "top-115",
-     "bottom-040",
-     "shoes-005"
     ]
    }
   ]
