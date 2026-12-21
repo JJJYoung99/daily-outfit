@@ -1,220 +1,245 @@
 [
- {
-  "id": "acc-011",
-  "cat": "acc",
-  "sub": "scarf",
-  "color": "charcoal",
-  "name": "캐시미어 프린지 머플러 다크 그레이",
-  "brand": "TIME HOMME",
-  "shop": "더한섬닷컴",
-  "price": "255,000원",
-  "url": "https://www.thehandsome.com/ko/PM/productDetail/TH2G9AMF294M?itmNo=001",
-  "why": "주문 완료(2026-12-19). 구매 결정(2026-12-19). 캐시미어 100%, 192×32cm라 목에 걸쳐 길게 늘어뜨리기 좋음. 블랙 코트 위에서 한 단계 밝은 다크 그레이.",
-  "detail": "plain solid dark charcoal grey 100% cashmere scarf, 192cm long, fringe at both ends",
-  "looks": [
-   {
-    "title": "블랙 발마칸 + 니트 + 머플러 걸치기",
-    "why": "양 끝을 코트 안으로 길게",
-    "items": [
-     "outer-026",
-     "acc-011",
-     "top-120",
-     "top-010",
-     "bottom-043",
-     "shoes-022"
+  {
+    "id": "acc-011",
+    "cat": "acc",
+    "sub": "scarf",
+    "color": "charcoal",
+    "name": "캐시미어 프린지 머플러 다크 그레이",
+    "brand": "TIME HOMME",
+    "shop": "더한섬닷컴",
+    "price": "255,000원",
+    "url": "https://www.thehandsome.com/ko/PM/productDetail/TH2G9AMF294M?itmNo=001",
+    "why": "주문 완료(2026-12-19). 구매 결정(2026-12-19). 캐시미어 100%, 192×32cm라 목에 걸쳐 길게 늘어뜨리기 좋음. 블랙 코트 위에서 한 단계 밝은 다크 그레이.",
+    "detail": "plain solid dark charcoal grey 100% cashmere scarf, 192cm long, fringe at both ends",
+    "looks": [
+      {
+        "title": "블랙 발마칸 + 니트 + 머플러 걸치기",
+        "why": "양 끝을 코트 안으로 길게",
+        "items": [
+          "outer-026",
+          "acc-011",
+          "top-120",
+          "top-010",
+          "bottom-043",
+          "shoes-022"
+        ]
+      },
+      {
+        "title": "블랙 발마칸 + 가디건 + 머플러 걸치기",
+        "why": "가디건 브이 사이로 흰 셔츠",
+        "items": [
+          "outer-026",
+          "acc-011",
+          "outer-064",
+          "top-010",
+          "bottom-043",
+          "shoes-022"
+        ]
+      }
     ]
-   },
-   {
-    "title": "블랙 발마칸 + 가디건 + 머플러 걸치기",
-    "why": "가디건 브이 사이로 흰 셔츠",
-    "items": [
-     "outer-026",
-     "acc-011",
-     "outer-064",
-     "top-010",
-     "bottom-043",
-     "shoes-022"
+  },
+  {
+    "id": "top-120",
+    "cat": "top",
+    "sub": "knit",
+    "color": "charcoal",
+    "name": "캐시미어 컴팩트 크루넥 니트 차콜",
+    "brand": "POTTERY",
+    "shop": "무신사",
+    "price": "267,100원(쿠폰가)",
+    "url": "https://www.kolonmall.com/Product/K1788793467304032NO01",
+    "why": "주문 완료(2026-12-19). 캐시미어 100%, 넥라인이 얇고 매끈해 셔츠 깃과 단정. 두께는 보통(살짝 얇은 편이라는 후기 있음). 110 사이즈 추천(가슴단면 58).",
+    "detail": "charcoal grey heather 100% cashmere crewneck sweater",
+    "looks": [
+      {
+        "title": "블랙 발마칸 + 니트 + 셔츠 깃",
+        "why": "블랙 코트로 한 번만 누르고 안은 한 단계 밝게",
+        "items": [
+          "outer-026",
+          "acc-011",
+          "top-120",
+          "top-010",
+          "bottom-043",
+          "shoes-022"
+        ]
+      },
+      {
+        "title": "카멜 코트 + 니트 + 블루 데님",
+        "why": "카멜과 차콜 그레이",
+        "items": [
+          "outer-023",
+          "top-120",
+          "bottom-026",
+          "shoes-005"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "id": "top-120",
-  "cat": "top",
-  "sub": "knit",
-  "color": "charcoal",
-  "name": "캐시미어 컴팩트 크루넥 니트 차콜",
-  "brand": "POTTERY",
-  "shop": "무신사",
-  "price": "267,100원(쿠폰가)",
-  "url": "https://www.kolonmall.com/Product/K1788793467304032NO01",
-  "why": "주문 완료(2026-12-19). 캐시미어 100%, 넥라인이 얇고 매끈해 셔츠 깃과 단정. 두께는 보통(살짝 얇은 편이라는 후기 있음). 110 사이즈 추천(가슴단면 58).",
-  "detail": "charcoal grey heather 100% cashmere crewneck sweater",
-  "looks": [
-   {
-    "title": "블랙 발마칸 + 니트 + 셔츠 깃",
-    "why": "블랙 코트로 한 번만 누르고 안은 한 단계 밝게",
-    "items": [
-     "outer-026",
-     "acc-011",
-     "top-120",
-     "top-010",
-     "bottom-043",
-     "shoes-022"
+  },
+  {
+    "id": "outer-064",
+    "cat": "outer",
+    "sub": "cardigan",
+    "color": "charcoal",
+    "name": "울 블렌드 크루넥 니트 가디건 다크 그레이",
+    "brand": "TIME HOMME",
+    "shop": "더한섬닷컴",
+    "price": "495,000원",
+    "url": "https://www.thehandsome.com/ko/PM/productDetail/TH2GBKCD073N?itmNo=001",
+    "why": "주문 완료(2026-12-19). 두툼하고 탄탄한 골지(후기 31개, '두께도 탄탄', '살짝 오버핏'). 울 82%라 살짝 까슬하다는 후기 1건 → 셔츠 위에. 105 사이즈 추천(가슴단면 63.5).",
+    "detail": "dark grey heather chunky ribbed wool-blend crewneck button cardigan, raglan sleeves",
+    "looks": [
+      {
+        "title": "블랙 발마칸 + 가디건 + 흰 셔츠",
+        "why": "코트 안 중간층",
+        "items": [
+          "outer-026",
+          "acc-011",
+          "outer-064",
+          "top-010",
+          "bottom-043",
+          "shoes-022"
+        ]
+      },
+      {
+        "title": "가디건 + 흰 셔츠 + 블루 데님",
+        "why": "덜 추운 날 단독 아우터",
+        "items": [
+          "outer-064",
+          "top-010",
+          "bottom-026",
+          "shoes-005"
+        ]
+      }
     ]
-   },
-   {
-    "title": "카멜 코트 + 니트 + 블루 데님",
-    "why": "카멜과 차콜 그레이",
-    "items": [
-     "outer-023",
-     "top-120",
-     "bottom-026",
-     "shoes-005"
+  },
+  {
+    "id": "recto-hn",
+    "cat": "top",
+    "sub": "knit",
+    "color": "brown",
+    "name": "High Neck Wool Jersey Top (Taupe Brown)",
+    "brand": "RECTO",
+    "shop": "recto.co",
+    "price": "335,000원",
+    "url": "https://recto.co/product/high-neck-wool-jersey-top-men-taupe-brown",
+    "why": "후보(2026-12-19 조사). 울46·면44·폴리10 이중지 저지(니트 아님, 까슬함 덜할 가능성). 여유 핏·볼륨 소매, L 추천(가슴단면 61). 주의: 하이넥이 턱 밑을 덮음 → 매장에서 턱선 확인.",
+    "detail": "taupe brown wool-cotton double jersey high-neck long-sleeve top, relaxed fit, voluminous sleeves",
+    "looks": [
+      {
+        "title": "RECTO 다크 멜란지 코트 + 토프 하이넥 + 다크브라운 투턱",
+        "why": "그레이·브라운 톤",
+        "items": [
+          "outer-024",
+          "recto-hn",
+          "bottom-053",
+          "shoes-005"
+        ]
+      },
+      {
+        "title": "블랙 발마칸 + 토프 하이넥 + 블랙초콜릿 투턱",
+        "why": "블랙 코트 안을 한 단계 밝게",
+        "items": [
+          "outer-026",
+          "recto-hn",
+          "bottom-040",
+          "shoes-022"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "id": "outer-064",
-  "cat": "outer",
-  "sub": "cardigan",
-  "color": "charcoal",
-  "name": "울 블렌드 크루넥 니트 가디건 다크 그레이",
-  "brand": "TIME HOMME",
-  "shop": "더한섬닷컴",
-  "price": "495,000원",
-  "url": "https://www.thehandsome.com/ko/PM/productDetail/TH2GBKCD073N?itmNo=001",
-  "why": "주문 완료(2026-12-19). 두툼하고 탄탄한 골지(후기 31개, '두께도 탄탄', '살짝 오버핏'). 울 82%라 살짝 까슬하다는 후기 1건 → 셔츠 위에. 105 사이즈 추천(가슴단면 63.5).",
-  "detail": "dark grey heather chunky ribbed wool-blend crewneck button cardigan, raglan sleeves",
-  "looks": [
-   {
-    "title": "블랙 발마칸 + 가디건 + 흰 셔츠",
-    "why": "코트 안 중간층",
-    "items": [
-     "outer-026",
-     "acc-011",
-     "outer-064",
-     "top-010",
-     "bottom-043",
-     "shoes-022"
+  },
+  {
+    "id": "recto-hz",
+    "cat": "top",
+    "sub": "knit",
+    "color": "navy",
+    "name": "Half Zip Knit Jumper (Dark Navy)",
+    "brand": "RECTO",
+    "shop": "recto.co",
+    "price": "595,000원",
+    "url": "https://recto.co/product/half-zip-knit-jumper-men-dark-navy",
+    "why": "후보(2026-12-19 조사). 울 100%(원사 표기 없음), 로고 없음, L 추천(가슴단면 60, 총장 64.5). 주의: 밑단 리브 블루종 실루엣이라 짧아 보일 수 있음 → 기장 확인.",
+    "detail": "dark navy wool high-neck half-zip knit jumper with leather zip puller, blouson silhouette with ribbed hem",
+    "looks": [
+      {
+        "title": "그레이 싱글 코트 + 네이비 하프집 + 차콜 스트라이프",
+        "why": "네이비·그레이",
+        "items": [
+          "outer-004",
+          "recto-hz",
+          "bottom-043",
+          "shoes-022"
+        ]
+      },
+      {
+        "title": "블랙 레더 재킷 + 네이비 하프집 + 아이보리 와이드",
+        "why": "소재 대비",
+        "items": [
+          "outer-039",
+          "recto-hz",
+          "bottom-010",
+          "shoes-005"
+        ]
+      }
     ]
-   },
-   {
-    "title": "가디건 + 흰 셔츠 + 블루 데님",
-    "why": "덜 추운 날 단독 아우터",
-    "items": [
-     "outer-064",
-     "top-010",
-     "bottom-026",
-     "shoes-005"
+  },
+  {
+    "id": "sh-ivory-crew",
+    "cat": "top",
+    "sub": "knit",
+    "color": "ivory",
+    "name": "캐시미어 블렌드 니트 탑 (IVORY)",
+    "brand": "SYSTEM HOMME",
+    "shop": "thehandsome.com",
+    "price": "495,000원",
+    "url": "https://www.thehandsome.com/ko/PM/productDetail/SH2GAKRN004M",
+    "why": "2026-12-21 오늘 코디 1번(경량 패딩 + 오프화이트 크루넥 + 블랙 와이드)의 니트 자리. 울 71·캐시미어 29, 도톰하고 부드럽다는 후기, 목이 좁은 크루넥, 로고 없음, 어깨·소매 솔기를 따라 회색 배색 라인 하나가 포인트. 사이즈 100: 가슴단면 64, 어깨 52.5, 총장 68.5.",
+    "detail": "ivory (soft off-white) wool-cashmere crewneck sweater, dense smooth mid-gauge knit, narrow ribbed crew neck, relaxed fit, a thin grey contrast stitch line running along the shoulder and sleeve seams, no logo",
+    "looks": [
+      {
+        "title": "PRADA 경량 패딩 + 아이보리 크루넥 + SONGZIO 블랙 와이드",
+        "why": "오늘 1번 코디 그대로, 운동용 니트 대신",
+        "items": [
+          "outer-007",
+          "sh-ivory-crew",
+          "bottom-027",
+          "shoes-023"
+        ]
+      },
+      {
+        "title": "그레이 싱글 코트 + 아이보리 크루넥 + 시도 블랙 커브드",
+        "why": "그레이·블랙에 밝은 이너로 얼굴을 밝게",
+        "items": [
+          "outer-004",
+          "sh-ivory-crew",
+          "bottom-036",
+          "shoes-022"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "id": "recto-hn",
-  "cat": "top",
-  "sub": "knit",
-  "color": "brown",
-  "name": "High Neck Wool Jersey Top (Taupe Brown)",
-  "brand": "RECTO",
-  "shop": "recto.co",
-  "price": "335,000원",
-  "url": "https://recto.co/product/high-neck-wool-jersey-top-men-taupe-brown",
-  "why": "후보(2026-12-19 조사). 울46·면44·폴리10 이중지 저지(니트 아님, 까슬함 덜할 가능성). 여유 핏·볼륨 소매, L 추천(가슴단면 61). 주의: 하이넥이 턱 밑을 덮음 → 매장에서 턱선 확인.",
-  "detail": "taupe brown wool-cotton double jersey high-neck long-sleeve top, relaxed fit, voluminous sleeves",
-  "looks": [
-   {
-    "title": "RECTO 다크 멜란지 코트 + 토프 하이넥 + 다크브라운 투턱",
-    "why": "그레이·브라운 톤",
-    "items": [
-     "outer-024",
-     "recto-hn",
-     "bottom-053",
-     "shoes-005"
+  },
+  {
+    "id": "hazzys-ivory-cash",
+    "cat": "top",
+    "sub": "knit",
+    "color": "ivory",
+    "name": "[HIS] 아이보리 캐시미어 100 브러쉬 라운드넥 니트",
+    "brand": "HAZZYS",
+    "shop": "musinsa.com",
+    "price": "299,000원",
+    "url": "https://www.musinsa.com/products/7381919",
+    "why": "저장한 경량 패딩 코디의 오프화이트 니트 자리. 캐시미어 100, 로고 없는 크루넥, 화이트에 가까운 아이보리. 겉을 기모처럼 일으킨 원단이라 잔털이 보이는 점은 확인 필요. XL 실측: 가슴단면 62.5, 어깨 50, 총장 69.5. 후기는 아직 없음.",
+    "detail": "off-white (very light ivory) 100% cashmere crewneck sweater, softly brushed surface, regular fit, no logo",
+    "looks": [
+      {
+        "title": "PRADA 경량 패딩 + 아이보리 크루넥 + SONGZIO 블랙 와이드",
+        "why": "저장한 코디 그대로, 니트만 교체",
+        "items": [
+          "outer-007",
+          "hazzys-ivory-cash",
+          "bottom-027",
+          "shoes-023"
+        ]
+      }
     ]
-   },
-   {
-    "title": "블랙 발마칸 + 토프 하이넥 + 블랙초콜릿 투턱",
-    "why": "블랙 코트 안을 한 단계 밝게",
-    "items": [
-     "outer-026",
-     "recto-hn",
-     "bottom-040",
-     "shoes-022"
-    ]
-   }
-  ]
- },
- {
-  "id": "recto-hz",
-  "cat": "top",
-  "sub": "knit",
-  "color": "navy",
-  "name": "Half Zip Knit Jumper (Dark Navy)",
-  "brand": "RECTO",
-  "shop": "recto.co",
-  "price": "595,000원",
-  "url": "https://recto.co/product/half-zip-knit-jumper-men-dark-navy",
-  "why": "후보(2026-12-19 조사). 울 100%(원사 표기 없음), 로고 없음, L 추천(가슴단면 60, 총장 64.5). 주의: 밑단 리브 블루종 실루엣이라 짧아 보일 수 있음 → 기장 확인.",
-  "detail": "dark navy wool high-neck half-zip knit jumper with leather zip puller, blouson silhouette with ribbed hem",
-  "looks": [
-   {
-    "title": "그레이 싱글 코트 + 네이비 하프집 + 차콜 스트라이프",
-    "why": "네이비·그레이",
-    "items": [
-     "outer-004",
-     "recto-hz",
-     "bottom-043",
-     "shoes-022"
-    ]
-   },
-   {
-    "title": "블랙 레더 재킷 + 네이비 하프집 + 아이보리 와이드",
-    "why": "소재 대비",
-    "items": [
-     "outer-039",
-     "recto-hz",
-     "bottom-010",
-     "shoes-005"
-    ]
-   }
-  ]
- },
- {
-  "id": "sh-ivory-crew",
-  "cat": "top",
-  "sub": "knit",
-  "color": "ivory",
-  "name": "캐시미어 블렌드 니트 탑 (IVORY)",
-  "brand": "SYSTEM HOMME",
-  "shop": "thehandsome.com",
-  "price": "495,000원",
-  "url": "https://www.thehandsome.com/ko/PM/productDetail/SH2GAKRN004M",
-  "why": "2026-12-21 오늘 코디 1번(경량 패딩 + 오프화이트 크루넥 + 블랙 와이드)의 니트 자리. 울 71·캐시미어 29, 도톰하고 부드럽다는 후기, 목이 좁은 크루넥, 로고 없음, 어깨·소매 솔기를 따라 회색 배색 라인 하나가 포인트. 사이즈 100: 가슴단면 64, 어깨 52.5, 총장 68.5.",
-  "detail": "ivory (soft off-white) wool-cashmere crewneck sweater, dense smooth mid-gauge knit, narrow ribbed crew neck, relaxed fit, a thin grey contrast stitch line running along the shoulder and sleeve seams, no logo",
-  "looks": [
-   {
-    "title": "PRADA 경량 패딩 + 아이보리 크루넥 + SONGZIO 블랙 와이드",
-    "why": "오늘 1번 코디 그대로, 운동용 니트 대신",
-    "items": [
-     "outer-007",
-     "sh-ivory-crew",
-     "bottom-027",
-     "shoes-023"
-    ]
-   },
-   {
-    "title": "그레이 싱글 코트 + 아이보리 크루넥 + 시도 블랙 커브드",
-    "why": "그레이·블랙에 밝은 이너로 얼굴을 밝게",
-    "items": [
-     "outer-004",
-     "sh-ivory-crew",
-     "bottom-036",
-     "shoes-022"
-    ]
-   }
-  ]
- }
+  }
 ]
