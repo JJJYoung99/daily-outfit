@@ -373,7 +373,8 @@
     "desc": "그레이 하프집 니트",
     "brand": "DRAW FIT",
     "acloset_cat": "니트",
-    "casual_only": true
+    "casual_only": true,
+    "detail": "grey half-zip knit pullover with a stand collar, zip closed or slightly open, medium-thick knit, relaxed fit"
   },
   {
     "id": "top-027",
@@ -981,7 +982,7 @@
     "desc": "블랙 긴팔티 (3)",
     "brand": "ZAVANAS",
     "acloset_cat": "긴팔 티",
-    "detail": "plain black long-sleeve crewneck tee"
+    "detail": "plain black long-sleeve crewneck tee, fully hidden under the cardigan except a thin line at the neck (hem NOT visible)"
   },
   {
     "id": "top-070",
@@ -1995,7 +1996,8 @@
     "warmth": 2,
     "desc": "NOSTALGIA GR WASHED CURVED LINE DENIM JEANS(NOSTALGIA BLUE GREEN), 사이즈 3 (2025-10 구매). 그레이블루에 청록·초록빛 도는 워싱(사용자 확인 2026-12-17).",
     "brand": "siiido",
-    "acloset_cat": "청바지"
+    "acloset_cat": "청바지",
+    "detail": "washed blue-grey (muted, slightly greenish grey-blue) curved-leg denim jeans, relaxed wide fit"
   },
   {
     "id": "bottom-029",
@@ -2104,7 +2106,8 @@
     "warmth": 2,
     "desc": "워시드 블랙 커브드 데님",
     "brand": "siiido",
-    "acloset_cat": "청바지"
+    "acloset_cat": "청바지",
+    "detail": "washed black curved-leg denim jeans, relaxed wide fit"
   },
   {
     "id": "bottom-037",
@@ -2455,7 +2458,8 @@
     "warmth": 3,
     "desc": "그레이 울 싱글 코트",
     "brand": "퍼스트플로어",
-    "acloset_cat": "코트"
+    "acloset_cat": "코트",
+    "detail": "mid grey wool single-breasted long coat, below the knee, notched lapels, worn open"
   },
   {
     "id": "outer-005",
@@ -2469,7 +2473,8 @@
     "desc": "블랙 후드 패딩 파카",
     "brand": "지오송지오",
     "acloset_cat": "패딩",
-    "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
+    "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)",
+    "detail": "black hooded padded parka, hip length, matte, plain, worn open"
   },
   {
     "id": "outer-006",
@@ -3186,7 +3191,8 @@
     "warmth": 2,
     "desc": "블랙 라운드 가디건",
     "brand": "ART IF ACTS",
-    "acloset_cat": "가디건"
+    "acloset_cat": "가디건",
+    "detail": "plain black round-neck knit cardigan, buttoned all the way up to the neck, hip length"
   },
   {
     "id": "outer-058",
@@ -3753,7 +3759,7 @@
     "desc": "그레이 캐시미어 100% 모크넥 니트 (XXL). 푸른 기운 없는 뉴트럴 미디엄 그레이(공식 모델 사진은 초록빛이 돌지만 실물은 제품 단독 사진 색). 아주 얇아서 안에 티를 받쳐 입어야 함. 블레이저·코트 이너로 좋음",
     "brand": "더니트컴퍼니",
     "acloset_cat": "니트",
-    "detail": "neutral medium grey heathered 100% cashmere mock-neck sweater, thin fine gauge"
+    "detail": "neutral medium grey heathered cashmere sweater with a LOW mock neck (about 3-4 cm, folded-free, clearly not a turtleneck), smooth knit, worn as a single visible layer"
   },
   {
     "id": "top-116",
