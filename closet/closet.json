@@ -520,7 +520,7 @@
     "desc": "포터리 컴포트 셔츠, 컬러명 실버(사이즈 4). 푸른 기운 도는 은회색(사용자 확인 12/9)",
     "brand": "POTTERY",
     "acloset_cat": "셔츠",
-    "detail": "POTTERY comfort shirt in colour 'Silver': cool silver-grey with a slight blue cast, crisp cotton, relaxed fit, chest pocket"
+    "detail": "POTTERY comfort shirt: muted slate blue-grey (around #64708a, cool, medium-dark, NOT white, NOT light blue), crisp cotton, relaxed fit, chest pocket, pointed collar"
   },
   {
     "id": "top-037",
@@ -2121,7 +2121,8 @@
     "warmth": 2,
     "desc": "브라운 커브드 데님",
     "brand": "siiido",
-    "acloset_cat": "청바지"
+    "acloset_cat": "청바지",
+    "detail": "dark chocolate brown denim (around #4a382c), curved barrel leg with roomy thighs, wide relaxed fit, hem resting on the shoes"
   },
   {
     "id": "bottom-038",
@@ -2746,7 +2747,7 @@
     "formal": 3,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "블랙 싱글 롱코트. 사용자에게는 약간 정핏(레귤러) — 오버핏 아님(사용자 확인 12/9)",
+    "desc": "블랙 싱글 롱코트. 오버핏이 아니라 레귤러~세미오버라 하프집·후드 같은 캐주얼 이너와 안 어울림(사용자 12/9·12/21)",
     "brand": "IN SILENCE",
     "acloset_cat": "코트",
     "low_priority": true,
@@ -2761,7 +2762,7 @@
     "formal": 3,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "블랙 발마칸 코트",
+    "desc": "블랙 발마칸 코트. 세미오버 정도(사용자 12/21) — 올리브 같은 웜톤 이너를 넣으면 어깨가 좁고 답답해 보임",
     "brand": "RECTO",
     "acloset_cat": "코트",
     "detail": "black wool balmacaan long coat: small pointed turn-down collar (NO lapels), concealed button placket, flap hip pockets, below-the-knee length, roomy straight body, matte brushed wool"
@@ -3615,7 +3616,8 @@
     "desc": "블랙 첼시 부츠",
     "brand": "ROMANTIC MOVE",
     "acloset_cat": "부츠",
-    "no_work": true
+    "no_work": true,
+    "detail": "plain black smooth leather ankle boots with rounded toe and low heel, side zip"
   },
   {
     "id": "shoes-025",

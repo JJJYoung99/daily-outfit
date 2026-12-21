@@ -16,87 +16,87 @@
  "outfits": [
   {
    "pick": true,
-   "title": "RECTO 블랙 발마칸 + 브라운야드 딥그린 크루넥 + 어나더 오피스 다크그레이 투턱 + 블랙 더비",
-   "why": "색은 딥그린 니트 한 곳에만 뒀어요. 채도가 낮은 그린이라 코트를 벗어도 차분하고, 바지의 옅은 그린 기운과 톤이 이어져요. 블랙은 코트와 구두로만 눌러서 답답하지 않아요.",
+   "title": "RECTO 다크 그레이 오버핏 더블 코트 + 포터리 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
+   "why": "옷장에서 가장 크게 떨어지는 코트라 어깨가 좁아 보이지 않아요. 코트·셔츠·바지가 모두 차가운 톤이고, 가운데 셔츠만 밝아서 위아래를 끊어 줘요.",
    "items": [
     {
-     "id": "outer-026",
-     "note": "앞을 열고 입어요"
+     "id": "outer-024",
+     "note": "단추를 모두 열고"
     },
     {
-     "id": "top-025",
-     "note": "벗었을 때 주인공이에요. 한 장만 깔끔하게"
+     "id": "top-036",
+     "note": "바지 안에 넣고 첫 단추만 풀기. 안에 보이지 않는 얇은 발열 이너를 입어요"
     },
     {
-     "id": "bottom-019",
-     "note": "거의 다크그레이로 보이는 투턱"
+     "id": "bottom-027",
+     "note": "가장 어두운 색은 바지에"
     },
     {
      "id": "shoes-022",
-     "note": "단정한 블랙 더비"
+     "note": "블랙 더비"
     },
     {
      "id": "acc-008",
      "note": ""
     }
    ],
-   "draw": "black balmacaan long coat worn open, only the dark olive-green crewneck sweater inside (no shirt or tee visible), sweater untucked. The trousers are a DIFFERENT color from the sweater: near-black neutral charcoal grey, wide straight leg with two pleats, hem resting on the shoes. Black leather derby shoes."
+   "draw": "very oversized dark charcoal melange double-breasted maxi coat with big dropped shoulders, worn fully OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black wide trousers (no belt, no tee visible); black leather derby shoes. The coat looks clearly big and wide-shouldered."
   },
   {
    "pick": false,
-   "title": "퍼스트플로어 그레이 코트 + 브라운야드 블랙 크루넥 + BEGIN 2.0.2 스트라이프 와이드 + 블랙 로퍼",
-   "why": "그레이 코트, 블랙 니트, 그레이 스트라이프로 이어지는 무채색 톤온톤이에요. 겉이 밝고 안이 어두워서 상체가 정리돼 보이고, 코트를 벗으면 바지의 세로줄이 포인트가 돼요.",
+   "title": "RECTO 블랙 레더 봄버 + 브라운야드 블랙 크루넥 + 시도 브라운 커브드 + 블랙 첼시 부츠",
+   "why": "블랙은 상체에만 모으고 바지의 짙은 브라운으로 끊었어요. 직접 고르셨던 레더 + 블랙 니트 + 브라운 커브드 조합에서 신발만 부츠로 바꿔 약속에 맞췄어요. 여섯 벌 중 보온은 약한 편이에요.",
    "items": [
     {
-     "id": "outer-004",
-     "note": "앞을 열고"
+     "id": "outer-039",
+     "note": "지퍼는 열고"
     },
     {
      "id": "top-029",
-     "note": "무늬 없이 블랙 한 장"
+     "note": "무늬 없이 한 장"
     },
     {
-     "id": "bottom-043",
-     "note": "핀스트라이프가 포인트"
+     "id": "bottom-037",
+     "note": "색은 여기 한 곳만"
     },
     {
-     "id": "shoes-018",
-     "note": "납작한 블랙 로퍼"
+     "id": "shoes-024",
+     "note": "스니커즈보다 단정하게"
     },
     {
      "id": "acc-008",
      "note": ""
     }
    ],
-   "draw": "mid-dark slate grey balmacaan-style long coat worn open over a plain black crewneck sweater (no shirt or tee visible), sweater untucked, medium grey pinstripe very wide pleated trousers, black penny loafers."
+   "draw": "black leather bomber jacket with collar worn open over a plain black crewneck sweater (nothing visible underneath), dark chocolate brown curved wide denim trousers, black leather ankle boots."
   },
   {
    "pick": false,
-   "title": "IN SILENCE 블랙 싱글 코트 + DRAW FIT 그레이 하프집 + 시도 블랙 커브드 + 블랙 스웨이드 슈즈",
-   "why": "네 벌 중 가장 편한 쪽이에요. 블랙 코트 안을 한 단계 밝은 그레이로 바꿔 답답함을 덜고, 두께 있는 하프집이라 실내에서 한 장으로도 따뜻해요.",
+   "title": "RECTO 다크 그레이 오버핏 더블 코트 + DRAW FIT 그레이 하프집 + 시도 블랙 커브드 + 블랙 스웨이드 슈즈",
+   "why": "하프집은 그대로 두고 코트를 딱 맞는 블랙에서 크게 떨어지는 오버핏으로 바꿨어요. 코트가 여유로워지니 캐주얼한 이너와 분위기가 맞고, 그레이끼리 톤도 이어져요. 편한 쪽이에요.",
    "items": [
     {
-     "id": "outer-025",
-     "note": "앞을 열고"
+     "id": "outer-024",
+     "note": "단추를 모두 열고"
     },
     {
      "id": "top-026",
-     "note": "지퍼는 거의 끝까지 올려요"
+     "note": "지퍼는 살짝 내려요"
     },
     {
      "id": "bottom-036",
-     "note": "워시드 블랙 커브드"
+     "note": "코트보다 어두운 워시드 블랙"
     },
     {
      "id": "shoes-004",
-     "note": "광택 없는 스웨이드로 힘 빼기"
+     "note": "광택 없는 스웨이드"
     },
     {
      "id": "acc-008",
      "note": ""
     }
    ],
-   "draw": "black single-breasted long coat with notched lapels worn open over a mid-grey half-zip knit with the zip almost fully up (nothing visible underneath), washed black curved wide jeans, black suede lace-up shoes."
+   "draw": "very oversized dark charcoal melange double-breasted maxi coat with big dropped shoulders, worn fully OPEN over a mid-grey half-zip knit with the zip slightly down (nothing visible underneath), washed black curved wide jeans darker than the coat, black suede lace-up shoes. The coat looks clearly big and relaxed."
   },
   {
    "pick": false,
@@ -156,7 +156,7 @@
   {
    "pick": false,
    "title": "[저장] TIME HOMME 블랙 숏 코트 + ART IF ACTS 그레이 노르딕 가디건 + 화이트 티 + SONGZIO 블랙 와이드 + 블랙 스웨이드 슈즈",
-   "why": "좋아하는 조합이라 저장해 둔 코디예요. 어두운 숏 코트 사이로 노르딕 무늬가 보이는 게 포인트예요. 내일은 추워서 보관용이고, 10° 안팎인 날에 맞아요.",
+   "why": "좋아하는 조합이라 저장해 둔 코디예요. 가디건 단추를 모두 풀고 흰 티를 바지 밖으로 꺼내서, 블랙 코트와 블랙 바지 사이를 흰색으로 끊어 줘요. 내일은 추워서 보관용이고, 10° 안팎인 날에 맞아요.",
    "items": [
     {
      "id": "outer-028",
@@ -164,11 +164,11 @@
     },
     {
      "id": "outer-053",
-     "note": "단추는 위 두세 개 풀기"
+     "note": "단추는 모두 풀기"
     },
     {
      "id": "top-070",
-     "note": "목둘레로만 보이게"
+     "note": "바지 밖으로 꺼내 밑단까지 보이게"
     },
     {
      "id": "bottom-027",
@@ -177,9 +177,13 @@
     {
      "id": "shoes-004",
      "note": ""
+    },
+    {
+     "id": "acc-006",
+     "note": "흰 티 위로 보이게"
     }
    ],
-   "draw": "three layers: black boxy hip-length wool short coat with shirt collar worn OPEN, under it the charcoal grey fair isle yoke cardigan (ivory and light-grey nordic pattern clearly visible on chest) with the top buttons undone, under it a plain white crewneck tee visible only at the neck. Plain black wide trousers, black suede lace-up shoes with flat black soles."
+   "draw": "IMPORTANT styling: black boxy hip-length wool short coat with shirt collar worn fully OPEN; under it the charcoal grey fair isle yoke cardigan worn completely UNBUTTONED, both front panels hanging open so a wide strip of the plain white crewneck tee is visible from neck to hem; the white tee is UNTUCKED and its white hem shows about 5 cm below the cardigan over the black trousers; a thin silver chain necklace with a small four-leaf clover pendant (the necklace in image 2) lies on the white tee at mid chest. Plain black wide trousers, black suede lace-up shoes with flat black soles."
   }
  ],
  "refs": [],
