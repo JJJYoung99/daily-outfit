@@ -1981,10 +1981,10 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 밴딩 와이드 팬츠",
+    "desc": "블랙 밴딩 와이드 팬츠. 그림보다 실물이 더 와이드함(사용자 확인 2026-12-21)",
     "brand": "SONGZIO",
     "acloset_cat": "긴바지",
-    "detail": "plain black wide-leg trousers with elastic waistband, matte fabric, no belt"
+    "detail": "plain matte black trousers with elastic waistband, VERY WIDE straight legs with lots of room from hip to hem (each leg clearly much wider than the shoe, NOT slim, NOT tapered, NOT regular straight), light soft drape, wide hem falling over the shoes, no belt"
   },
   {
     "id": "bottom-028",
@@ -2165,7 +2165,7 @@
     "brand": "블랭크룸",
     "acloset_cat": "정장바지",
     "low_priority": true,
-    "detail": "near-black (reads as black, only a faint chocolate cast in bright light) plain smooth cotton-rayon two-tuck wide trousers, no pattern, no texture lines",
+    "detail": "very dark chocolate brown, almost black, two-pleat tailored trousers, semi-wide straight leg, smooth cotton-rayon",
     "photo_note": "옷장 사진이 쿠어 그레이 여름바지로 잘못 들어가 있음(사용자 지적 12/19). 실제 블랭크룸 바지 사진 필요"
   },
   {
@@ -2264,7 +2264,7 @@
     "brand": "siiido",
     "acloset_cat": "정장바지",
     "season": "summer",
-    "detail": "black cotton wide trousers with a slight curved leg, clean front"
+    "detail": "plain black cotton wide-leg trousers with a slight curve, clean front without pleats, wide roomy leg, full length"
   },
   {
     "id": "bottom-048",
@@ -2722,7 +2722,8 @@
     "warmth": 3,
     "desc": "카멜 더블 롱코트",
     "brand": "쿠어",
-    "acloset_cat": "코트"
+    "acloset_cat": "코트",
+    "detail": "rich camel brown (around #a8703a, warm medium-deep, not light beige) wool DOUBLE-BREASTED long coat with peak lapels and dark brown buttons, knee-length or slightly below, relaxed fit"
   },
   {
     "id": "outer-024",
@@ -3769,7 +3770,7 @@
     "desc": "그레이 캐시미어 100% 모크넥 니트 (XXL). 푸른 기운 없는 뉴트럴 미디엄 그레이(공식 모델 사진은 초록빛이 돌지만 실물은 제품 단독 사진 색). 아주 얇아서 안에 티를 받쳐 입어야 함. 블레이저·코트 이너로 좋음",
     "brand": "더니트컴퍼니",
     "acloset_cat": "니트",
-    "detail": "neutral medium grey heathered cashmere sweater with a LOW mock neck (about 3-4 cm, folded-free, clearly not a turtleneck), smooth knit, worn as a single visible layer"
+    "detail": "charcoal-leaning neutral heather grey (around #4b4e53, clearly lighter than black) cashmere sweater with a LOW mock neck (about 3-4 cm, not a turtleneck), smooth fine knit, relaxed fit, worn as a single visible layer"
   },
   {
     "id": "top-116",

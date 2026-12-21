@@ -16,12 +16,12 @@
  "outfits": [
   {
    "pick": true,
-   "title": "RECTO 다크 그레이 오버핏 더블 코트 + 포터리 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
-   "why": "옷장에서 가장 크게 떨어지는 코트라 어깨가 좁아 보이지 않아요. 코트·셔츠·바지가 모두 차가운 톤이고, 가운데 셔츠만 밝아서 위아래를 끊어 줘요.",
+   "title": "IN SILENCE 블랙 싱글 코트 + POTTERY 실버 컴포트 셔츠 + SONGZIO 블랙 와이드 + 블랙 더비",
+   "why": "괜찮다고 하신 셔츠·바지·더비는 그대로 두고 코트만 바꿨어요. 셔츠가 물 빠진 차분한 색이라, 무늬도 색도 없는 매끈한 블랙이 셔츠를 가장 깔끔하게 살려 줘요. 단정한 싱글 코트라 셔츠와 분위기도 맞아요.",
    "items": [
     {
-     "id": "outer-024",
-     "note": "단추를 모두 열고"
+     "id": "outer-025",
+     "note": "단추를 열고"
     },
     {
      "id": "top-036",
@@ -29,7 +29,7 @@
     },
     {
      "id": "bottom-027",
-     "note": "가장 어두운 색은 바지에"
+     "note": "품이 넓은 와이드"
     },
     {
      "id": "shoes-022",
@@ -40,40 +40,68 @@
      "note": ""
     }
    ],
-   "draw": "very oversized dark charcoal melange double-breasted maxi coat with big dropped shoulders, worn fully OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black wide trousers (no belt, no tee visible); black leather derby shoes. The coat looks clearly big and wide-shouldered."
+   "draw": "solid matte black single-breasted long coat with notched lapels worn OPEN; under it only a muted slate blue-grey cotton shirt, top button undone, neatly TUCKED into plain black VERY WIDE trousers (no belt, no tee visible); black leather derby shoes."
   },
   {
    "pick": false,
-   "title": "RECTO 블랙 레더 봄버 + 브라운야드 블랙 크루넥 + 시도 브라운 커브드 + 블랙 첼시 부츠",
-   "why": "블랙은 상체에만 모으고 바지의 짙은 브라운으로 끊었어요. 직접 고르셨던 레더 + 블랙 니트 + 브라운 커브드 조합에서 신발만 부츠로 바꿔 약속에 맞췄어요. 여섯 벌 중 보온은 약한 편이에요.",
+   "title": "쿠어 카멜 더블 코트 + 더니트컴퍼니 오프화이트 캐시미어 모크넥 + 블랭크룸 블랙 초콜릿 투턱 + 블랙 로퍼",
+   "why": "캐주얼한 레더 대신 가장 단정하게 바꿨어요. 카멜·오프화이트·짙은 초콜릿이 모두 따뜻한 색이라 톤이 이어지고, 얼굴 쪽은 밝고 바지로 갈수록 어두워져요.",
    "items": [
     {
-     "id": "outer-039",
-     "note": "지퍼는 열고"
+     "id": "outer-023",
+     "note": "색은 코트에"
     },
     {
-     "id": "top-029",
-     "note": "무늬 없이 한 장"
+     "id": "top-114",
+     "note": "얇아서 안에 흰 티를 꼭 받쳐 입어요"
     },
     {
-     "id": "bottom-037",
-     "note": "색은 여기 한 곳만"
+     "id": "bottom-040",
+     "note": "블랙에 가까운 짙은 초콜릿"
     },
     {
-     "id": "shoes-024",
-     "note": "스니커즈보다 단정하게"
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
     },
     {
      "id": "acc-008",
      "note": ""
     }
    ],
-   "draw": "black leather bomber jacket with collar worn open over a plain black crewneck sweater (nothing visible underneath), dark chocolate brown curved wide denim trousers, black leather ankle boots."
+   "draw": "rich camel brown double-breasted long coat worn OPEN over an off-white (almost pure white) fine cashmere low mock-neck sweater, nothing visible underneath, sweater untucked and clean; very dark chocolate brown almost black pleated semi-wide tailored trousers; black leather penny loafers."
   },
   {
    "pick": false,
-   "title": "RECTO 다크 그레이 오버핏 더블 코트 + DRAW FIT 그레이 하프집 + 시도 블랙 커브드 + 블랙 스웨이드 슈즈",
-   "why": "하프집은 그대로 두고 코트를 딱 맞는 블랙에서 크게 떨어지는 오버핏으로 바꿨어요. 코트가 여유로워지니 캐주얼한 이너와 분위기가 맞고, 그레이끼리 톤도 이어져요. 편한 쪽이에요.",
+   "title": "RECTO 블랙 발마칸 코트 + 더니트컴퍼니 그레이 캐시미어 모크넥 + 시도 블랙 웨인 팬츠 + 블랙 로퍼",
+   "why": "지난번 발마칸에서 부딪쳤던 딥그린을 빼고 차가운 그레이 니트로 바꿨어요. 블랙과 그레이만 써서 톤이 맞고, 셔츠보다 부드러운 인상이에요.",
+   "items": [
+    {
+     "id": "outer-026",
+     "note": "단추를 열고"
+    },
+    {
+     "id": "top-115",
+     "note": "얇아서 안에 티를 받쳐 입어요"
+    },
+    {
+     "id": "bottom-047",
+     "note": "주름 없는 블랙 와이드"
+    },
+    {
+     "id": "shoes-005",
+     "note": "블랙 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": ""
+    }
+   ],
+   "draw": "black balmacaan long coat with turn-down collar worn OPEN, wide relaxed shoulders, over a charcoal heather grey low mock-neck cashmere sweater clearly lighter than the coat, nothing visible underneath, sweater untucked; plain black wide-leg trousers; black leather loafers."
+  },
+  {
+   "pick": false,
+   "title": "[저장] RECTO 다크 그레이 오버핏 더블 코트 + DRAW FIT 그레이 하프집 + 시도 블랙 커브드 + 블랙 스웨이드 슈즈",
+   "why": "괜찮다고 하셔서 저장해 둔 코디예요. 크게 떨어지는 코트에 그레이끼리 톤을 이었어요. 약속보다는 편한 날에 맞아요.",
    "items": [
     {
      "id": "outer-024",
@@ -97,61 +125,6 @@
     }
    ],
    "draw": "very oversized dark charcoal melange double-breasted maxi coat with big dropped shoulders, worn fully OPEN over a mid-grey half-zip knit with the zip slightly down (nothing visible underneath), washed black curved wide jeans darker than the coat, black suede lace-up shoes. The coat looks clearly big and relaxed."
-  },
-  {
-   "pick": false,
-   "title": "브라운 무스탕 + 시도 오트밀 모크넥 + 시도 생지 커브드 + 블랙 더비",
-   "why": "브라운과 오트밀을 따뜻한 톤으로 묶고, 짙은 인디고 생지로 아래를 눌렀어요. 네 벌 중 가장 따뜻하고, 두툼한 골지라 아우터를 벗어도 허전하지 않아요.",
-   "items": [
-    {
-     "id": "outer-029",
-     "note": "이너는 니트 한 장만"
-    },
-    {
-     "id": "top-117",
-     "note": "두툼한 골지 모크넥"
-    },
-    {
-     "id": "bottom-022",
-     "note": "짙은 인디고 생지"
-    },
-    {
-     "id": "shoes-022",
-     "note": "블랙 더비"
-    },
-    {
-     "id": "acc-008",
-     "note": ""
-    }
-   ],
-   "draw": "dark brown shearling jacket worn open over a chunky ribbed greyish-oatmeal mock-neck sweater (nothing visible underneath), blue-black raw denim curved wide jeans that look almost charcoal with no fading, black leather derby shoes."
-  },
-  {
-   "pick": false,
-   "title": "[저장] PRADA 블랙 경량 패딩 + 오프화이트 크루넥 + SONGZIO 블랙 와이드 + 그레이 레더 스니커즈",
-   "why": "마음에 들어 저장한 코디예요. 그림 속 오프화이트 크루넥은 가진 운동용 니트와 달라서, 같은 느낌의 니트를 찾는 중이에요. 니트를 사기 전까지는 보관용이에요.",
-   "items": [
-    {
-     "id": "outer-007",
-     "note": "안에는 얇은 크루넥만"
-    },
-    {
-     "id": "top-017",
-     "note": "대체 니트 찾는 중"
-    },
-    {
-     "id": "bottom-027",
-     "note": ""
-    },
-    {
-     "id": "shoes-023",
-     "note": ""
-    },
-    {
-     "id": "acc-008",
-     "note": ""
-    }
-   ]
   },
   {
    "pick": false,
@@ -184,6 +157,33 @@
     }
    ],
    "draw": "IMPORTANT styling: black boxy hip-length wool short coat with shirt collar worn fully OPEN; under it the charcoal grey fair isle yoke cardigan worn completely UNBUTTONED, both front panels hanging open so a wide strip of the plain white crewneck tee is visible from neck to hem; the white tee is UNTUCKED and its white hem shows about 5 cm below the cardigan over the black trousers; a thin silver chain necklace with a small four-leaf clover pendant (the necklace in image 2) lies on the white tee at mid chest. Plain black wide trousers, black suede lace-up shoes with flat black soles."
+  },
+  {
+   "pick": false,
+   "title": "[저장] PRADA 블랙 경량 패딩 + 오프화이트 크루넥 + SONGZIO 블랙 와이드 + 그레이 레더 스니커즈",
+   "why": "마음에 들어 저장한 코디예요. 그림 속 오프화이트 크루넥은 가진 운동용 니트와 달라서, 같은 느낌의 니트를 찾는 중이에요. 니트를 사기 전까지는 보관용이에요.",
+   "items": [
+    {
+     "id": "outer-007",
+     "note": "안에는 얇은 크루넥만"
+    },
+    {
+     "id": "top-017",
+     "note": "대체 니트 찾는 중"
+    },
+    {
+     "id": "bottom-027",
+     "note": ""
+    },
+    {
+     "id": "shoes-023",
+     "note": ""
+    },
+    {
+     "id": "acc-008",
+     "note": ""
+    }
+   ]
   }
  ],
  "refs": [],
