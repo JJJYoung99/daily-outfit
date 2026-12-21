@@ -8,13 +8,13 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "블랙 모크넥 니트 (목이 따가움 — 다른 선택지가 없을 때만)",
+    "desc": "블랙 모크넥 니트 (목이 따가움 — 다른 선택지가 없을 때만) / 옆 절개 있는 미나브 폴라는 이 옷(2026-12-21)",
     "brand": "미나브",
     "acloset_cat": "니트",
     "casual_only": true,
     "comfort": "low",
     "exclude": "on_hold",
-    "detail": "slightly faded soft black (a touch lighter than jet black) mock-neck knit with a taller ribbed neck, slightly thick smooth mid-gauge, relaxed casual feel, holds its shape"
+    "detail": "slightly faded soft black (a touch lighter than jet black) mock-neck knit with a taller ribbed neck, slightly thick smooth mid-gauge, relaxed casual feel, holds its shape, with slits (cut-outs) at the side hem"
   },
   {
     "id": "top-002",
@@ -125,12 +125,13 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "블랙 립 긴팔티",
+    "desc": "블랙 립 긴팔티 — 몸에 딱 붙는 핏이라 일반 외출·겨울 X, 클럽·여행에서 놀 때만(사용자 확인 2026-12-21)",
     "brand": "51퍼센트",
     "acloset_cat": "긴팔 티",
     "no_work": true,
     "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)",
-    "detail": "black slim ribbed long-sleeve tee with small chest logo"
+    "detail": "black slim ribbed long-sleeve tee with small chest logo",
+    "exclude": "party_only"
   },
   {
     "id": "top-010",
@@ -637,10 +638,10 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "블랙 긴팔티 (2)",
+    "desc": "블랙 긴팔티 (2). 목이 깊게 파인 유넥(사용자 확인 2026-12-21)",
     "brand": "MINAV",
     "acloset_cat": "긴팔 티",
-    "detail": "black long-sleeve tee with side slits"
+    "detail": "black long-sleeve tee with a wide, deep U-neck (scoop) neckline, plain hem, no slits, no collar"
   },
   {
     "id": "top-046",
@@ -651,7 +652,7 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "블랙 스트라이프 긴팔티",
+    "desc": "블랙 스트라이프 긴팔티 — 사용자가 활용해 보고 싶어 함(2026-12-21), 니트 집업·가디건 안 이너로",
     "brand": "JUUN.J",
     "acloset_cat": "긴팔 티",
     "detail": "black long-sleeve tee with white double horizontal stripes, oversized"
@@ -750,11 +751,12 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
-    "desc": "블랙 립 긴팔티 (2)",
+    "desc": "블랙 립 긴팔티 (2) — 몸에 딱 붙는 핏이라 일반 외출·겨울 X, 클럽·여행에서 놀 때만(사용자 확인 2026-12-21)",
     "brand": "51PERCENT",
     "acloset_cat": "긴팔 티",
     "no_work": true,
-    "detail": "black slim ribbed long-sleeve tee"
+    "detail": "black slim ribbed long-sleeve tee",
+    "exclude": "party_only"
   },
   {
     "id": "top-054",
@@ -2490,9 +2492,10 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "블랙 숏 패딩",
+    "desc": "블랙 경량 숏 패딩. 카라에 힘이 있어 후드·두꺼운 이너와 안 어울림 → 안에는 얇은 크루넥 니트·티만(사용자 확인 2026-12-21)",
     "brand": "PRADA",
-    "acloset_cat": "패딩"
+    "acloset_cat": "패딩",
+    "thin_inner_only": true
   },
   {
     "id": "outer-008",
