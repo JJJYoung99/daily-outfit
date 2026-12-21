@@ -206,5 +206,30 @@
     ]
    }
   ]
+ },
+ {
+  "id": "songzio-flute-two-button",
+  "cat": "outer",
+  "sub": "coat",
+  "color": "black",
+  "name": "플루트 투 버튼 핸드메이드 코트 (블랙)",
+  "brand": "SONGZIO HOMME",
+  "shop": "musinsa.com",
+  "price": "1,320,500원",
+  "url": "https://www.musinsa.com/products/7393960",
+  "why": "둥근 어깨와 밑으로 퍼지는 실루엣의 긴 핸드메이드 코트. 울 91·캐시미어 9. 50 실측: 어깨 63.5, 가슴단면 68, 총장 128.",
+  "detail": "black handmade wool cashmere single-breasted two-button coat with notched lapels, dropped rounded shoulders, full curved sleeves, self-fabric tie belt left hanging, soft A-line flare with side slits, very long: hem reaches the MIDDLE OF THE SHIN",
+  "looks": [
+   {
+    "title": "송지오 블랙 롱코트 + 오프화이트 모크넥 + 블랙 투턱 + 블랙 로퍼",
+    "why": "긴 블랙 코트 안을 밝게 해서 얼굴 쪽을 환하게",
+    "items": [
+     "songzio-flute-two-button",
+     "top-114",
+     "bottom-040",
+     "shoes-018"
+    ]
+   }
+  ]
  }
 ]
