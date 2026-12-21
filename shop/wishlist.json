@@ -183,61 +183,76 @@
     ]
   },
   {
-    "id": "sh-ivory-crew",
+    "id": "andersen-navy-offwhite",
     "cat": "top",
     "sub": "knit",
-    "color": "ivory",
-    "name": "캐시미어 블렌드 니트 탑 (IVORY)",
-    "brand": "SYSTEM HOMME",
-    "shop": "thehandsome.com",
-    "price": "495,000원",
-    "url": "https://www.thehandsome.com/ko/PM/productDetail/SH2GAKRN004M",
-    "why": "2026-12-21 오늘 코디 1번(경량 패딩 + 오프화이트 크루넥 + 블랙 와이드)의 니트 자리. 울 71·캐시미어 29, 도톰하고 부드럽다는 후기, 목이 좁은 크루넥, 로고 없음, 어깨·소매 솔기를 따라 회색 배색 라인 하나가 포인트. 사이즈 100: 가슴단면 64, 어깨 52.5, 총장 68.5.",
-    "detail": "ivory (soft off-white) wool-cashmere crewneck sweater, dense smooth mid-gauge knit, narrow ribbed crew neck, relaxed fit, a thin grey contrast stitch line running along the shoulder and sleeve seams, no logo",
+    "color": "offwhite",
+    "name": "Navy Crewneck Off-White",
+    "brand": "ANDERSEN-ANDERSEN",
+    "shop": "andersen-andersen.com",
+    "price": "DKK 2,800",
+    "url": "https://andersen-andersen.com/products/navy-crewneck-off-white-1",
+    "why": "5게이지 풀카디건 조직이라 몸 전체가 굵은 세로 골지 하나. 노란 기 적은 오프화이트. XXL 실측: 가슴단면 63, 총장 72. 울 100%라 맨살이면 따가울 수 있어 얇은 긴팔 이너 필요.",
+    "detail": "true off-white heavy 5-gauge full-cardigan rib sweater, uniform vertical ribs all over, thick compact structured body that does not cling, slightly raised ribbed crew collar, long ribbed cuffs, no logo",
     "looks": [
       {
-        "title": "PRADA 경량 패딩 + 아이보리 크루넥 + SONGZIO 블랙 와이드",
-        "why": "오늘 1번 코디 그대로, 운동용 니트 대신",
+        "title": "PRADA 경량 패딩 + 오프화이트 골지 니트 + SONGZIO 블랙 와이드",
+        "why": "저장한 코디 그대로, 니트만 교체",
         "items": [
           "outer-007",
-          "sh-ivory-crew",
+          "andersen-navy-offwhite",
           "bottom-027",
           "shoes-023"
-        ]
-      },
-      {
-        "title": "그레이 싱글 코트 + 아이보리 크루넥 + 시도 블랙 커브드",
-        "why": "그레이·블랙에 밝은 이너로 얼굴을 밝게",
-        "items": [
-          "outer-004",
-          "sh-ivory-crew",
-          "bottom-036",
-          "shoes-022"
         ]
       }
     ]
   },
   {
-    "id": "roughside-fisherman-ivory",
+    "id": "norse-henning-ecru",
     "cat": "top",
     "sub": "knit",
     "color": "offwhite",
-    "name": "Fisherman Knit Ivory",
-    "brand": "ROUGH SIDE",
-    "shop": "musinsa.com",
-    "price": "178,000원",
-    "url": "https://www.musinsa.com/products/7048545",
-    "why": "7게이지로 도톰하고 형태가 서는 피셔맨 니트. 슈퍼파인 메리노 95·캐시미어 5. 가슴 아래로 세로 골지, 가슴 위는 잔잔한 피셔맨 조직. 4사이즈(110) 실측: 가슴단면 64.5, 총장 66.5(밑단 리브 제외). 후기는 아직 없음.",
-    "detail": "off-white (light, slightly creamy) thick 7-gauge fisherman crewneck sweater: fine moss-stitch texture on the upper chest, clear vertical ribs from mid-chest down and on the lower sleeves, raglan shoulders, wide ribbed collar, structured and roomy, does not cling, no logo",
+    "name": "Henning Cotton Wool Rib Sweater",
+    "brand": "NORSE PROJECTS",
+    "shop": "norseprojects.com",
+    "price": "$216",
+    "url": "https://www.norseprojects.com/products/henning-cotton-wool-rib-sweater-natural-ecru",
+    "why": "7게이지 울 79·면 21 골지. XXL 실측: 가슴단면 62.5, 총장 72. 색은 살짝 크림빛.",
+    "detail": "light ecru chunky half-cardigan rib crewneck sweater, uniform fine vertical ribs all over, structured, ribbed crew collar, cuffs and hem, tiny tab at hem",
     "looks": [
       {
-        "title": "PRADA 경량 패딩 + 오프화이트 피셔맨 니트 + SONGZIO 블랙 와이드",
+        "title": "PRADA 경량 패딩 + 오프화이트 골지 니트 + SONGZIO 블랙 와이드",
         "why": "저장한 코디 그대로, 니트만 교체",
         "items": [
           "outer-007",
-          "roughside-fisherman-ivory",
+          "norse-henning-ecru",
           "bottom-027",
           "shoes-023"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tngt-double-black",
+    "cat": "outer",
+    "sub": "coat",
+    "color": "black",
+    "name": "Oversized Tailored Double Coat (Black)",
+    "brand": "TNGT",
+    "shop": "musinsa.com",
+    "price": "279,200원",
+    "url": "https://www.musinsa.com/products/7400046",
+    "why": "어깨가 넓게 서는 오버핏 더블. 울 90%. 105 실측: 어깨 56.6, 가슴단면 62.5, 총장 122.",
+    "detail": "black oversized double-breasted long wool coat with peaked lapels and padded broad shoulders, below the knee",
+    "looks": [
+      {
+        "title": "오버핏 블랙 더블 코트 + POTTERY 실버 셔츠 + SONGZIO 블랙 와이드",
+        "why": "셔츠 코디의 아우터를 어깨가 넓은 코트로 교체",
+        "items": [
+          "tngt-double-black",
+          "top-036",
+          "bottom-027",
+          "shoes-022"
         ]
       }
     ]
