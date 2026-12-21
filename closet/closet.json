@@ -374,7 +374,7 @@
     "brand": "DRAW FIT",
     "acloset_cat": "니트",
     "casual_only": true,
-    "detail": "grey half-zip knit pullover with a stand collar, zip closed or slightly open, medium-thick knit, relaxed fit"
+    "detail": "mid grey fine-ribbed half-zip knit pullover with a high stand collar, zip pulled up or only slightly open, medium-thick, relaxed fit, nothing visible underneath"
   },
   {
     "id": "top-027",
@@ -420,7 +420,7 @@
     "desc": "블랙 크루넥 니트",
     "brand": "브라운야드",
     "acloset_cat": "니트",
-    "detail": "black fine-gauge 100% merino wool crewneck sweater, relaxed fit, dropped shoulders"
+    "detail": "plain black crewneck knit sweater, relaxed fit, dropped shoulders, ribbed hem at the hip"
   },
   {
     "id": "top-030",
@@ -1983,7 +1983,8 @@
     "warmth": 2,
     "desc": "블랙 밴딩 와이드 팬츠",
     "brand": "SONGZIO",
-    "acloset_cat": "긴바지"
+    "acloset_cat": "긴바지",
+    "detail": "plain black wide-leg trousers with elastic waistband, matte fabric, no belt"
   },
   {
     "id": "bottom-028",
@@ -2459,7 +2460,7 @@
     "desc": "그레이 울 싱글 코트",
     "brand": "퍼스트플로어",
     "acloset_cat": "코트",
-    "detail": "mid grey wool single-breasted long coat, below the knee, notched lapels, worn open"
+    "detail": "plain mid grey wool balmacaan-style long coat: simple pointed turn-down shirt-like collar (NO notched lapels), single row of three dark buttons, raglan-like soft shoulders, A-line roomy body to below the knee, worn open"
   },
   {
     "id": "outer-005",
@@ -2502,7 +2503,8 @@
     "desc": "블랙 경량 숏 패딩. 카라에 힘이 있어 후드·두꺼운 이너와 안 어울림 → 안에는 얇은 크루넥 니트·티만(사용자 확인 2026-12-21)",
     "brand": "PRADA",
     "acloset_cat": "패딩",
-    "thin_inner_only": true
+    "thin_inner_only": true,
+    "detail": "black light down jacket with a firm stand collar, horizontal quilting, front zip, small triangle plate on chest, short waist length"
   },
   {
     "id": "outer-008",
@@ -2747,7 +2749,8 @@
     "desc": "블랙 싱글 롱코트. 사용자에게는 약간 정핏(레귤러) — 오버핏 아님(사용자 확인 12/9)",
     "brand": "IN SILENCE",
     "acloset_cat": "코트",
-    "low_priority": true
+    "low_priority": true,
+    "detail": "black wool single-breasted long coat with notched lapels, one or two buttons, clean straight regular fit, knee length or slightly below"
   },
   {
     "id": "outer-026",
@@ -2760,7 +2763,8 @@
     "warmth": 3,
     "desc": "블랙 발마칸 코트",
     "brand": "RECTO",
-    "acloset_cat": "코트"
+    "acloset_cat": "코트",
+    "detail": "black wool balmacaan long coat: small pointed turn-down collar (NO lapels), concealed button placket, flap hip pockets, below-the-knee length, roomy straight body, matte brushed wool"
   },
   {
     "id": "outer-027",
@@ -2787,7 +2791,8 @@
     "warmth": 2,
     "desc": "블랙 울 숏 코트(셔츠 재킷 형태). 색은 차콜이 아니라 블랙(사용자 확인)",
     "brand": "TIME HOMME",
-    "acloset_cat": "재킷"
+    "acloset_cat": "재킷",
+    "detail": "black wool short coat in shirt-jacket shape: pointed shirt collar, front buttons, two large patch pockets at the waist, buttoned cuffs, boxy, hip length (ends at the hips, NOT a long coat, no lapels)"
   },
   {
     "id": "outer-029",
@@ -2801,7 +2806,8 @@
     "desc": "브라운 무스탕 재킷",
     "brand": "NOIR LARMES",
     "acloset_cat": "무스탕",
-    "no_layer_inside": true
+    "no_layer_inside": true,
+    "detail": "dark brown shearling leather jacket: big cream shearling collar, cream shearling trim at cuffs and hem, front zip, slanted zip pockets, short hip length, boxy"
   },
   {
     "id": "outer-030",
@@ -3128,15 +3134,17 @@
   {
     "id": "outer-053",
     "cat": "outer",
-    "name": "ART IF ACTS 블랙 노르딕 가디건",
+    "name": "ART IF ACTS 그레이 노르딕 가디건",
     "sub": "cardigan",
-    "color": "black",
+    "color": "darkgray",
     "formal": 1,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 노르딕 가디건",
+    "desc": "차콜 그레이 바탕에 아이보리·라이트그레이 페어아일(노르딕) 요크 무늬 가디건. 블랙·네이비 아님(사용자 확인 2026-12-21). 공식몰 Fair Isle Mohair Cardigan_Grey",
     "brand": "ART IF ACTS",
-    "acloset_cat": "가디건"
+    "acloset_cat": "가디건",
+    "photo": "공식몰 제품 사진(artifacts.co.kr 1565)",
+    "detail": "warm charcoal GREY melange mohair-blend knit cardigan (NOT black, NOT navy), round neck, button front, with a wide ivory and light-grey fair isle pattern band circling the yoke across chest and shoulders; plain charcoal grey body and sleeves below the yoke; hip length"
   },
   {
     "id": "outer-054",
@@ -3332,7 +3340,7 @@
     "acloset_cat": "구두",
     "work_low": true,
     "no_work": true,
-    "detail": "black suede Clarks Desert Trek style shoes, crepe sole"
+    "detail": "black suede low lace-up shoes on a flat black crepe-style platform sole (Clarks Desert Trek/Trek style), all black"
   },
   {
     "id": "shoes-005",
