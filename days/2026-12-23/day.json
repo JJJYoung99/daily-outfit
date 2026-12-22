@@ -5,17 +5,45 @@
   "place": "서울",
   "low": 1,
   "high": 9,
-  "rain": 4,
-  "summary": "구름 조금",
-  "note": "기상청 예보를 직접 확인하지 못해 최근 예보(최저 1°, 최고 9°, 강수 4%)를 그대로 썼어요. 아침저녁엔 쌀쌀하니 패딩이나 코트로 막고, 실내에서 벗어도 되게 니트나 두툼한 중간층을 넣었어요."
+  "rain": 35,
+  "summary": "구름 조금, 밤에 비 올 수도",
+  "note": "퇴근 무렵 19시 5.9°(체감 3°), 21–23시 5°(체감 2–3°)에 비 올 확률 33–35%예요. 늦게 들어오는 날이라 코트 안을 따뜻하게 하고, 비에 강한 신발을 골랐어요. 작은 우산 하나 챙기면 좋아요."
  },
  "tpo": {
-  "label": "근무",
-  "source": "근무 일정표에 내일(수요일)이 근무일로 적혀 있어요. events.json에 내일 일정이 없고 캘린더 도구도 없어 일정을 확인하지 못했어요. 혹시 모를 실내 식사에 대비해 이너만으로도 춥지 않게 짰어요."
+  "label": "근무 후 저녁 약속",
+  "source": "캘린더: 11–19시 근무 후 19시 강남 저녁 약속(친척). 퇴근하고 바로 가서 출근복이 그대로 저녁 자리 옷이에요."
  },
  "outfits": [
   {
    "pick": true,
+   "title": "IN SILENCE 블랙 싱글 코트 + 더니트컴퍼니 그레이 캐시미어 모크넥 + 블랭크룸 그레이브라운 투턱 + 블랙 첼시 부츠",
+   "why": "퇴근하고 바로 저녁 자리로 가는 날이라 너무 차려입지 않으면서 깔끔한 쪽으로 맞췄어요. 반듯한 블랙 싱글 코트에 그레이 캐시미어 모크넥, 그레이 기운 도는 브라운 슬랙스로 톤을 차분하게 이었어요. 어제 입은 블랙 발마칸·블랙 모크넥과 겹치지 않고, 밤에 비 소식이 있어 신발은 가죽 첼시 부츠로 했어요.",
+   "items": [
+    {
+     "id": "outer-025",
+     "note": "반듯한 블랙 싱글 코트, 앞을 열고"
+    },
+    {
+     "id": "top-115",
+     "note": "얇아서 안에 티를 받쳐 입어요, 실내에서 코트 벗어도 깔끔해요"
+    },
+    {
+     "id": "bottom-007",
+     "note": "그레이 기운 도는 다크브라운 투턱 슬랙스"
+    },
+    {
+     "id": "shoes-024",
+     "note": "밤에 비 와도 괜찮은 가죽 첼시 부츠"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "black wool single-breasted knee-length long coat with notched lapels, clean straight regular fit, worn OPEN over a neutral heather grey fine cashmere sweater with a low 3-4 cm mock neck, relaxed fit, untucked; grey-tinged dark brown pleated two-tuck straight wool trousers; plain black smooth leather chelsea ankle boots."
+  },
+  {
+   "pick": false,
    "title": "지오송지오 블랙 후드 패딩 + ART IF ACTS 블랙 브이넥 니트 + 시도 다크브라운 투턱 + 그레이 레더 스니커즈",
    "why": "사용자가 정한 공식대로 상의는 블랙으로 깔끔하게 두고 포인트는 하의 브라운 투턱 한 군데만 줬어요. 니트 한 장이라 패딩을 벗어도 춥지 않고, 신발은 레더 스니커즈로 힘을 뺐어요.",
    "items": [
