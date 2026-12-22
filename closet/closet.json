@@ -1615,7 +1615,8 @@
     "brand": "더니트컴퍼니",
     "acloset_cat": "니트",
     "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 크림)",
-    "detail": "off-white, almost pure white (very faint ivory, not beige) ultra-fine 100% cashmere sweater with a low mock neck, very thin, soft and drapey, regular fit"
+    "detail": "off-white, almost pure white (very faint ivory, not beige) ultra-fine 100% cashmere sweater with a low mock neck, very thin, soft and drapey, regular fit",
+    "exclude": "fit_now"
   },
   {
     "id": "bottom-001",
@@ -2723,7 +2724,8 @@
     "desc": "카멜 더블 롱코트",
     "brand": "쿠어",
     "acloset_cat": "코트",
-    "detail": "rich camel brown (around #a8703a, warm medium-deep, not light beige) wool DOUBLE-BREASTED long coat with peak lapels and dark brown buttons, knee-length or slightly below, relaxed fit"
+    "detail": "rich camel brown (around #a8703a, warm medium-deep, not light beige) wool DOUBLE-BREASTED long coat with peak lapels and dark brown buttons, knee-length or slightly below, relaxed fit",
+    "exclude": "fit_now"
   },
   {
     "id": "outer-024",

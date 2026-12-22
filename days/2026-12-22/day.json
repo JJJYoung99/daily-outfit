@@ -16,16 +16,16 @@
  "outfits": [
   {
    "pick": true,
-   "title": "쿠어 카멜 더블 코트 + 더니트컴퍼니 오프화이트 캐시미어 모크넥 + 블랭크룸 블랙 초콜릿 투턱 + 블랙 로퍼",
-   "why": "마음에 들어 하셔서 1번으로 올리고 저장했어요. 카멜·오프화이트·짙은 초콜릿이 모두 따뜻한 색이라 톤이 이어지고, 얼굴 쪽은 밝고 바지로 갈수록 어두워져요.",
+   "title": "RECTO 블랙 발마칸 코트 + 더니트컴퍼니 블랙 캐시미어 모크넥 + 블랭크룸 블랙 초콜릿 투턱 + 블랙 로퍼",
+   "why": "오늘 실제로 입은 코디로 바꿨어요. 블랙 발마칸과 블랙 캐시미어 모크넥으로 위를 블랙으로 묶고, 블랙에 가까운 초콜릿 바지로 아주 살짝만 톤을 나눴어요. 품이 넉넉한 코트라 실루엣이 편안해요.",
    "items": [
     {
-     "id": "outer-023",
-     "note": "색은 코트에"
+     "id": "outer-026",
+     "note": "품이 넉넉한 블랙 발마칸, 앞을 열고"
     },
     {
-     "id": "top-114",
-     "note": "얇아서 안에 흰 티를 꼭 받쳐 입어요"
+     "id": "top-116",
+     "note": "얇아서 안에 티를 받쳐 입어요"
     },
     {
      "id": "bottom-040",
@@ -40,7 +40,7 @@
      "note": ""
     }
    ],
-   "draw": "rich camel brown double-breasted long coat worn OPEN over an off-white (almost pure white) fine cashmere low mock-neck sweater, nothing visible underneath, sweater untucked and clean; very dark chocolate brown almost black pleated semi-wide tailored trousers; black leather penny loafers."
+   "draw": "black balmacaan long coat with turn-down collar and wide relaxed shoulders worn OPEN over a deep jet black matte fine cashmere low mock-neck sweater, nothing visible underneath, sweater untucked; very dark chocolate brown almost black pleated semi-wide tailored trousers; black leather penny loafers."
   },
   {
    "pick": false,
