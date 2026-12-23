@@ -2825,12 +2825,12 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 스웨이드 라이더 재킷 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
+    "desc": "블랙 스웨이드 라이더 재킷 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함 2026-12-24 다시 쓰기로 함: 실내 일정 있는 날 코트 안에 얇은 셔츠를 받쳐 입는 용도.",
     "brand": "TONYWACK",
     "acloset_cat": "재킷",
-    "exclude": "on_hold",
     "no_layer_inside": true,
-    "low_priority": true
+    "low_priority": true,
+    "detail": "black suede biker-style jacket with a short stand/band collar (no lapels), long SILVER metal front zip, slim zipped hand pockets, hip length"
   },
   {
     "id": "outer-031",
@@ -2841,10 +2841,9 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 스웨이드 트러커 재킷",
+    "desc": "블랙 스웨이드 트러커 재킷 2026-12-24 다시 쓰기로 함: 실내 일정 있는 날 코트 안에 얇은 셔츠를 받쳐 입는 용도.",
     "brand": "NOIR LARMES",
     "acloset_cat": "재킷",
-    "exclude": "on_hold",
     "no_layer_inside": true,
     "detail": "black suede trucker jacket: pointed shirt collar, two chest flap pockets with buttons, a front row of shiny SILVER metal buttons, two slant hand pockets, hip length"
   },
@@ -2857,12 +2856,12 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 스웨이드 집업 블루종 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
+    "desc": "블랙 스웨이드 집업 블루종 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함 2026-12-24 다시 쓰기로 함: 실내 일정 있는 날 코트 안에 얇은 셔츠를 받쳐 입는 용도.",
     "brand": "TONYWACK",
     "acloset_cat": "재킷",
-    "exclude": "on_hold",
     "no_layer_inside": true,
-    "low_priority": true
+    "low_priority": true,
+    "detail": "black suede zip-up blouson with a pointed shirt collar, SILVER metal front zip, hip length, clean minimal"
   },
   {
     "id": "outer-033",

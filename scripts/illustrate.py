@@ -154,11 +154,10 @@ def main():
     ref_b64 = b64img(Image.open(io.BytesIO(base64.b64decode(ref))))
     today = dt.datetime.now(ZoneInfo("Asia/Seoul")).date().isoformat()
     only = sys.argv[1:]  # 날짜를 지정하면 그 날짜만
-    if not only:
-        redraw_saved(key, ref_b64)
     fav_file = ROOT / "favorites.json"
     fav_dates = {v["date"] for v in json.loads(fav_file.read_text(encoding="utf-8"))} if fav_file.exists() else set()
-    for f in sorted((ROOT / "days").glob("*/day.json")):
+    # 오늘·내일 날짜를 먼저(지난 저장 코디 날짜는 뒤로)
+    for f in sorted((ROOT / "days").glob("*/day.json"), key=lambda p: (p.parent.name < today, p.parent.name)):
         d = json.loads(f.read_text(encoding="utf-8"))
         # 지난 날짜도 저장한 코디가 있으면 캐릭터 그림을 그린다
         if (only and d["date"] not in only) or (not only and d["date"] < today and d["date"] not in fav_dates):
@@ -181,6 +180,9 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"  failed: {e}")
             time.sleep(2)
+    # 오늘·내일 코디를 먼저 그리고, 저장 코디 다시 그리기는 그 뒤에 한 번에 REDRAW_MAX장까지만(2026-12-24 사용자: 내일 것 먼저)
+    if not only:
+        redraw_saved(key, ref_b64)
 
 
 def redraw_saved(key, ref_b64):
@@ -193,7 +195,11 @@ def redraw_saved(key, ref_b64):
     import build as B  # 플랫레이(콜라주) 생성 함수를 그대로 쓴다
     fav_file = ROOT / "favorites.json"
     favs = {v["id"]: v for v in json.loads(fav_file.read_text(encoding="utf-8"))} if fav_file.exists() else {}
+    budget = int(os.environ.get("REDRAW_MAX", "15"))
     for sid in json.loads(f.read_text(encoding="utf-8")):
+        if budget <= 0:
+            print("redraw: 이번 실행 한도에 닿아 나머지는 다음 실행에")
+            break
         if sid[11:].isdigit():  # 날짜-번호: days/의 코디
             date, idx = sid[:10], int(sid[11:]) - 1
             day = ROOT / "days" / date / "day.json"
@@ -217,6 +223,7 @@ def redraw_saved(key, ref_b64):
         if not collage.exists():
             B.compose([it["id"] for it in o["items"]], collage)
         print(f"redraw saved {dst.name}")
+        budget -= 1
         try:
             text = PROMPT.format(items=describe(o))
             if o.get("draw"):
