@@ -16,12 +16,12 @@
  "outfits": [
   {
    "pick": true,
-   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 넣어 입기 + 어나더 오피스 그린그레이 투턱 + IN SILENCE 블랙 코트 + 블랙 더비",
-   "why": "12/10에 저장했던 스웨이드 재킷 + 흰 셔츠 조합이에요. 스웨이드 3벌 중 오늘 1순위는 이 트러커예요. 가슴 플랩 포켓과 단추 줄이 앞판에 구조를 만들어 깔끔하게 떨어지고, 은색 단추가 흑백 드레스코드와 잘 맞아요. 흰 셔츠는 바지 안에 넣고, 그때 맞춰 둔 투턱 슬랙스와 블랙 더비로 마무리해요. 밖에서는 반듯한 블랙 코트를 걸쳐 블랙·화이트로 정리해요.",
+   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 넣어 입기 + 어나더 오피스 그린그레이 투턱 + RECTO 블랙 발마칸 + 블랙 더비",
+   "why": "12/10에 저장했던 스웨이드 재킷 + 흰 셔츠 조합이에요. 스웨이드 3벌 중 오늘 1순위는 이 트러커예요. 가슴 플랩 포켓과 단추 줄이 앞판에 구조를 만들어 깔끔하게 떨어지고, 은색 단추가 흑백 드레스코드와 잘 맞아요. 흰 셔츠는 바지 안에 넣고, 그때 맞춰 둔 투턱 슬랙스와 블랙 더비로 마무리해요. 밖에서는 품이 넉넉한 RECTO 블랙 발마칸을 걸쳐 블랙·화이트로 정리해요.",
    "items": [
     {
-     "id": "outer-025",
-     "note": "오가는 길에만 위에 걸치는 블랙 코트, 실내에선 벗어요"
+     "id": "outer-026",
+     "note": "오가는 길에만 위에 걸치는 블랙 발마칸, 실내에선 벗어요"
     },
     {
      "id": "outer-031",
@@ -44,7 +44,7 @@
      "note": "실버 반지로 은색 단추와 맞춰요"
     }
    ],
-   "draw": "Layered: a black wool single-breasted knee-length long coat with notched lapels, clean straight regular fit, worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; greenish grey (grey with a slight green tint, clearly lighter than black) two-tuck straight wool trousers with a slight break, not baggy; black leather derby shoes with a chunky sole. No scarf."
+   "draw": "Layered: a roomy black wool balmacaan long coat (small turn-down collar, no lapels, concealed placket, below the knee), worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; greenish grey (grey with a slight green tint, clearly lighter than black) two-tuck straight wool trousers with a slight break, not baggy; black leather derby shoes with a chunky sole. No scarf."
   },
   {
    "pick": false,

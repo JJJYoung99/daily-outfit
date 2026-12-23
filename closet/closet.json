@@ -2753,11 +2753,12 @@
     "formal": 3,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "블랙 싱글 롱코트. 오버핏이 아니라 레귤러~세미오버라 하프집·후드 같은 캐주얼 이너와 안 어울림(사용자 12/9·12/21)",
+    "desc": "블랙 싱글 롱코트. 오버핏이 아니라 레귤러~세미오버라 하프집·후드 같은 캐주얼 이너와 안 어울림(사용자 12/9·12/21) 2026-12-24 사용자: 반듯하게 차려입는 룩에는 아쉬워서 잘 안 입게 됨. 아주 캐주얼한 날에만.",
     "brand": "IN SILENCE",
     "acloset_cat": "코트",
     "low_priority": true,
-    "detail": "black wool single-breasted long coat with notched lapels, one or two buttons, clean straight regular fit, knee length or slightly below"
+    "detail": "black wool single-breasted long coat with notched lapels, one or two buttons, clean straight regular fit, knee length or slightly below",
+    "casual_only": true
   },
   {
     "id": "outer-026",
