@@ -7,162 +7,112 @@
   "low": -1,
   "high": 5,
   "rain": 31,
-  "note": "최저 -1°, 최고 5°로 한겨울 추위예요. 두꺼운 코트에 도톰한 이너, 낮에도 아우터를 벗지 않는 쪽으로 골랐어요."
+  "note": "최저 -1°, 최고 5°에 밤에는 영하권이에요. 실내 저녁 모임에서는 코트를 벗으니 안에 입은 옷이 메인이 되게 짰고, 오가는 길은 긴 코트와 머플러로 막아요."
  },
  "tpo": {
-  "label": "근무",
-  "source": "근무 일정표상 근무일이고 일정표(events)에는 약속이 없었어요. 캘린더는 확인하지 못해, 혹시 모를 실내 자리에 대비해 이너만으로도 춥지 않게 짰어요."
+  "label": "근무 → 저녁 모임(실내)",
+  "source": "근무 일정표상 11–19시 근무이고, 개인 캘린더에 퇴근 후 강남구에서 실내 저녁 모임이 있어요. 드레스코드는 블랙&화이트(필수 아님)라 흑백 위주로 맞췄어요."
  },
  "outfits": [
   {
    "pick": true,
-   "title": "RECTO 다크 멜란지 그레이 더블 코트 + ART IF ACTS 차콜 헨리넥 + 쿠어·시도 브라운 투턱 + 그레이 레더 스니커즈",
-   "why": "블랙·차콜·그레이 톤에 포인트는 하의 브라운 한 군데만 둔 사용자 공식이에요. 오버핏 코트에 헨리넥 이너로 레이어는 2겹, 최근 3일 안에 입은 옷은 피했어요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "오버핏 코트라 어깨선이 떨어지고 한겨울 추위를 막아요"
-    },
-    {
-     "id": "top-047",
-     "note": "차콜 헨리넥을 코트 안에 단정히"
-    },
-    {
-     "id": "bottom-006",
-     "note": "시도 다크브라운 투턱 벌룬이 유일한 포인트"
-    },
-    {
-     "id": "shoes-023",
-     "note": "레더 스니커즈로 힘을 뺌"
-    },
-    {
-     "id": "acc-008",
-     "note": "시계로 마무리"
-    }
-   ]
-  },
-  {
-   "pick": false,
-   "title": "퍼스트플로어 그레이 싱글 코트 + 무신사 차콜 가디건 + JUUN.J 블랙 스트라이프 티 + SONGZIO 블랙 와이드",
-   "why": "코트 안에 니트 가디건을 중간층으로 넣어 실내에서 코트를 벗어도 따뜻해요. 스트라이프 티는 목선에 살짝만 보여요.",
+   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 넣어 입기 + 어나더 오피스 그린그레이 투턱 + 퍼스트플로어 그레이 코트",
+   "why": "12/10에 저장했던 스웨이드 재킷 + 흰 셔츠 조합을 실내 메인 룩으로 되살렸어요. 실내에서는 은색 단추가 달린 블랙 스웨이드 트러커 재킷에 흰 셔츠를 바지 안에 넣어 흑백 드레스코드를 맞추고, 그때 맞춰 둔 투턱 슬랙스로 핏을 잡아요. 밖에서는 그레이 롱코트를 위에 걸쳐 바지와 그레이 톤온톤으로 잇고, 다크그레이 머플러로 밤 추위를 막아요.",
    "items": [
     {
      "id": "outer-004",
-     "note": "그레이 코트"
+     "note": "오가는 길에만 위에 걸치는 롱코트, 실내에선 벗어요"
     },
     {
-     "id": "outer-060",
-     "note": "가디건 단추를 잠가 중간층으로"
+     "id": "outer-031",
+     "note": "실내 메인. 은색 단추, 앞은 열고"
     },
     {
-     "id": "top-046",
-     "note": "가디건 안 이너"
+     "id": "top-010",
+     "note": "바지 안에 넣고 블랙 벨트, 단추는 맨 위 하나만 풀기"
     },
     {
-     "id": "bottom-027",
-     "note": "블랙 와이드로 아우터보다 어둡게"
+     "id": "bottom-019",
+     "note": "12/10에 이 재킷과 맞춰 둔 투턱 슬랙스"
     },
     {
-     "id": "shoes-015",
-     "note": "아이보리 레더 스니커즈"
+     "id": "shoes-018",
+     "note": "근무하고 바로 가도 편한 블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-011",
+     "note": "다크그레이 캐시미어 머플러, 길게 늘어뜨려요"
+    },
+    {
+     "id": "acc-004",
+     "note": "실버 반지로 은색 단추와 맞춰요"
     }
-   ]
+   ],
+   "draw": "Layered: a long mid-dark slate grey wool balmacaan coat (turn-down collar, no lapels, below the knee, roomy) worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; greenish grey two-tuck straight wool trousers with a slight break, not baggy; black penny loafers; a long dark grey cashmere fringe scarf hanging loosely around the neck."
   },
   {
    "pick": false,
-   "title": "TIME HOMME 블랙 숏 코트 + NONBLANK 브라운 하프집 + ART IF ACTS 블랙 벌룬 청바지",
-   "why": "올블랙 사이에 브라운 하프집 니트로 포인트를 하나만 줬어요. 두꺼운 니트라 숏 코트여도 따뜻해요.",
+   "title": "RECTO 다크 멜란지 더블 코트 + ART IF ACTS 블랙 브이넥 니트 + POLO 화이트 셔츠 + ADER ERROR 블랙 슬랙스",
+   "why": "블랙 브이넥 니트 안에 흰 셔츠 깃을 내서 실내에서도 흑백이 또렷한 버전이에요. 오버사이즈 멜란지 더블 코트가 블랙·화이트 사이를 그레이로 이어 주고, 바지는 블랙 슬랙스로 아래를 정리해요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "오버사이즈 더블 코트, 앞을 열고"
+    },
+    {
+     "id": "top-032",
+     "note": "실내 메인 니트"
+    },
+    {
+     "id": "top-043",
+     "note": "니트 안에 넣어 입고 깃만 보이게"
+    },
+    {
+     "id": "bottom-044",
+     "note": "블랙 밴딩 슬랙스, 오래 앉아 있어도 편해요"
+    },
+    {
+     "id": "shoes-005",
+     "note": "블랙 레더 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "dark melange charcoal-grey oversized double-breasted maxi coat worn OPEN; black V-neck wool sweater, relaxed fit, with a white button-down shirt collar showing at the V neck and the shirt tucked; black relaxed wide wool trousers; black leather penny loafers."
+  },
+  {
+   "pick": false,
+   "title": "TIME HOMME 블랙 숏 코트 + 포터리 차콜 캐시미어 크루넥 + SOLID HOMME 블랙 슬랙스 + 블랙 로퍼",
+   "why": "어제 도착한 포터리 캐시미어 니트를 실내 메인으로 쓰는 차분한 블랙·차콜 버전이에요. 셔츠 재킷 형태의 블랙 숏 코트는 실내에서 걸쳐 둬도 어색하지 않고, 머플러로 밤 추위를 보태요.",
    "items": [
     {
      "id": "outer-028",
-     "note": "블랙 숏 코트"
+     "note": "셔츠 재킷 같은 블랙 숏 코트"
     },
     {
-     "id": "top-021",
-     "note": "브라운이 유일한 색"
+     "id": "top-120",
+     "note": "도톰한 캐시미어라 단독으로 입어도 따뜻해요"
     },
     {
-     "id": "bottom-021",
-     "note": "블랙 벌룬 데님"
+     "id": "bottom-042",
+     "note": "블랙 슬랙스로 깔끔하게"
     },
     {
-     "id": "shoes-015",
-     "note": "밝은 신발로 아래를 가볍게"
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-011",
+     "note": "다크그레이 머플러"
     },
     {
      "id": "acc-008",
-     "note": ""
+     "note": "실버 사각 시계"
     }
-   ]
-  },
-  {
-   "pick": false,
-   "title": "지오송지오 블랙 후드 패딩 + YOUTH 차콜 셔츠 + siiido 브라운 커브드 청바지",
-   "why": "가장 추운 날 쓰는 패딩 조합이에요. 셔츠는 바지 안에 넣고 브라운 커브드로 포인트를 하나만 줬어요.",
-   "items": [
-    {
-     "id": "outer-005",
-     "note": "패딩으로 보온"
-    },
-    {
-     "id": "top-064",
-     "note": "셔츠는 넣어 입기"
-    },
-    {
-     "id": "bottom-037",
-     "note": "브라운 커브드"
-    },
-    {
-     "id": "shoes-023",
-     "note": ""
-    }
-   ]
-  },
-  {
-   "pick": false,
-   "title": "RECTO 멜란지 그레이 더블 코트 + DRAW FIT 그레이 하프집 + 쿠어 다크브라운 투턱 + 블랙 레더 스니커즈",
-   "why": "오버핏 코트에는 하프집 같은 캐주얼 이너도 어울려요. 그레이 톤온톤에 브라운 하의가 포인트예요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "오버핏 코트"
-    },
-    {
-     "id": "top-026",
-     "note": "두꺼운 하프집 니트"
-    },
-    {
-     "id": "bottom-055",
-     "note": "다크브라운 투턱"
-    },
-    {
-     "id": "shoes-003",
-     "note": ""
-    }
-   ]
-  },
-  {
-   "pick": false,
-   "title": "퍼스트플로어 그레이 싱글 코트 + 유니온블루 멜란지 그레이 브이넥 + SONGZIO 블랙 와이드",
-   "why": "그레이 코트 안에 같은 톤 니트를 넣은 무채색 톤온톤이고, 블랙 와이드로 아래를 어둡게 눌렀어요.",
-   "items": [
-    {
-     "id": "outer-004",
-     "note": "그레이 코트"
-    },
-    {
-     "id": "top-124",
-     "note": "캐시미어울 브이넥"
-    },
-    {
-     "id": "bottom-027",
-     "note": "블랙 와이드"
-    },
-    {
-     "id": "shoes-015",
-     "note": ""
-    }
-   ]
+   ],
+   "draw": "black wool hip-length shirt-jacket coat with pointed collar and two waist patch pockets worn open; charcoal heather cashmere crewneck sweater, relaxed, untucked; black tapered wool trousers with a slight break; black penny loafers; long dark grey cashmere scarf hanging loosely."
   }
  ],
  "refs": [

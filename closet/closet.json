@@ -144,7 +144,8 @@
     "warmth": 1,
     "desc": "화이트 셔츠",
     "brand": "POTTERY",
-    "acloset_cat": "셔츠"
+    "acloset_cat": "셔츠",
+    "detail": "plain crisp white cotton dress shirt with a point collar, no logo"
   },
   {
     "id": "top-011",
@@ -463,7 +464,8 @@
     "warmth": 2,
     "desc": "블랙 브이넥 니트 (네이비 top-033과 같은 제품 다른 색)",
     "brand": "ART IF ACTS",
-    "acloset_cat": "니트"
+    "acloset_cat": "니트",
+    "detail": "plain black V-neck wool sweater, relaxed fit, no logo"
   },
   {
     "id": "top-033",
@@ -2222,7 +2224,8 @@
     "desc": "블랙 밴딩 슬랙스",
     "brand": "ADER ERROR",
     "acloset_cat": "정장바지",
-    "season": "summer"
+    "season": "summer",
+    "detail": "black elastic-waist relaxed wide wool trousers"
   },
   {
     "id": "bottom-045",
@@ -2842,7 +2845,8 @@
     "brand": "NOIR LARMES",
     "acloset_cat": "재킷",
     "exclude": "on_hold",
-    "no_layer_inside": true
+    "no_layer_inside": true,
+    "detail": "black suede trucker jacket: pointed shirt collar, two chest flap pockets with buttons, a front row of shiny SILVER metal buttons, two slant hand pockets, hip length"
   },
   {
     "id": "outer-032",

@@ -373,19 +373,30 @@ JS = """
 
 SAVE_JS = r"""
 (function(){
-  var KEY='savedOutfits';
-  function load(){ try{ return JSON.parse(localStorage.getItem(KEY))||[]; }catch(e){ return []; } }
+  // 같은 옷 구성(아이템 id 집합)은 한 번만 저장된다: 이미 저장된 구성이면 버튼을 막는다(2026-12-24 사용자)
+  var KEY='savedOutfits', SV=window.SERVER_FAVS||[];
+  function sig(v){ return v.items.map(function(x){ return x.id; }).sort().join(','); }
   function store(a){ try{ localStorage.setItem(KEY, JSON.stringify(a)); return true; }catch(e){ return false; } }
-  function paint(b,on){ b.setAttribute('aria-pressed', on?'true':'false'); b.textContent = on?'저장됨 · 누르면 취소':'이 코디 저장'; }
-  [].forEach.call(document.querySelectorAll('button.save'), function(b){
-    var v=JSON.parse(b.getAttribute('data-fav'));
-    paint(b, load().some(function(x){ return x.id===v.id; }));
+  function load(){ var a; try{ a=JSON.parse(localStorage.getItem(KEY))||[]; }catch(e){ a=[]; }
+    var seen={}, out=a.filter(function(x){ var s=sig(x); if(seen[s]||SV.indexOf(s)>=0) return false; seen[s]=1; return true; });
+    if(out.length!==a.length) store(out); return out; }
+  function state(v){ var a=load(), s=sig(v);
+    if(a.some(function(x){ return x.id===v.id; })) return 'on';
+    if(SV.indexOf(s)>=0 || a.some(function(x){ return sig(x)===s; })) return 'dup';
+    return 'off'; }
+  function paint(b,st){ b.disabled=(st==='dup'); b.setAttribute('aria-pressed', st==='on'?'true':'false');
+    b.textContent = st==='on'?'저장됨 · 누르면 취소':st==='dup'?'이미 저장된 코디예요':'이 코디 저장'; }
+  var btns=[].slice.call(document.querySelectorAll('button.save'));
+  function repaint(){ btns.forEach(function(b){ paint(b, state(JSON.parse(b.getAttribute('data-fav')))); }); }
+  btns.forEach(function(b){
     b.addEventListener('click', function(){
-      var a=load(), on=a.some(function(x){ return x.id===v.id; });
-      if(on){ a=a.filter(function(x){ return x.id!==v.id; }); } else { v.saved=Date.now(); a.push(v); }
-      if(store(a)) paint(b,!on); else b.textContent='이 브라우저에서는 저장할 수 없어요';
+      var v=JSON.parse(b.getAttribute('data-fav')), st=state(v), a=load();
+      if(st==='dup') return;
+      if(st==='on'){ a=a.filter(function(x){ return x.id!==v.id; }); } else { v.saved=Date.now(); a.push(v); }
+      if(store(a)) repaint(); else b.textContent='이 브라우저에서는 저장할 수 없어요';
     });
   });
+  repaint();
 })();
 """
 
@@ -473,7 +484,7 @@ def render(d, history, prefix):
 <p class="note">{e(w.get('note'))} {e(d['tpo'].get('source'))}</p>
 {switch}<div id="outfits">{blocks}</div>{refs}{hist}
 <footer>사진은 Acloset에 등록한 내 옷이에요. 캐릭터는 옷의 종류·색·핏 정보로 그린 일러스트예요.</footer></div>
-<script>var PAGE_DATE="{d['date']}", IS_INDEX={"true" if not prefix else "false"}, DAYS={json.dumps(DAY_LIST)};{DAY_JS}</script><script>{JS}</script><script>{SAVE_JS}</script></body></html>"""
+<script>var SERVER_FAVS={json.dumps(server_fav_sets())}, PAGE_DATE="{d['date']}", IS_INDEX={"true" if not prefix else "false"}, DAYS={json.dumps(DAY_LIST)};{DAY_JS}</script><script>{JS}</script><script>{SAVE_JS}</script></body></html>"""
 
 
 NEUTRAL = {"black", "white", "gray", "lightgray", "charcoal", "ivory", "silver"}
@@ -682,8 +693,12 @@ def build_shop():
 
 FAV_JS = r"""
 (function(){
-  var KEY='savedOutfits', box=document.getElementById('mine');
-  function load(){ try{ return JSON.parse(localStorage.getItem(KEY))||[]; }catch(e){ return []; } }
+  var KEY='savedOutfits', box=document.getElementById('mine'), SV=window.SERVER_FAVS||[];
+  function sig(v){ return v.items.map(function(x){ return x.id; }).sort().join(','); }
+  // 같은 옷 구성이 두 번 저장됐거나 '따로 보관한 코디'와 같으면 하나만 남긴다(2026-12-24 사용자)
+  function load(){ var a; try{ a=JSON.parse(localStorage.getItem(KEY))||[]; }catch(e){ a=[]; }
+    var seen={}, out=a.filter(function(x){ var s=sig(x); if(seen[s]||SV.indexOf(s)>=0) return false; seen[s]=1; return true; });
+    if(out.length!==a.length){ try{ localStorage.setItem(KEY, JSON.stringify(out)); }catch(e){} } return out; }
   function el(t,c,txt){ var n=document.createElement(t); if(c) n.className=c; if(txt!=null) n.textContent=txt; return n; }
   function draw(){
     var a=load().slice().reverse(); box.textContent='';
@@ -692,7 +707,7 @@ FAV_JS = r"""
       var art=el('article','outfit main'), fig=el('figure'), img=el('img'); img.alt=v.title+' 코디'; img.loading='lazy';
       // 캐릭터 그림 → 플랫레이 → 옷 사진 묶음 순서로 보여준다(옛 그림 파일이 없어져도 깨지지 않게)
       var key=v.items.map(function(x){return x.id;}).join(','), m=window.CHARMAP||{id:{},items:{}};
-      var srcs=[m.items[key], v.char, m.id[v.id], v.img].filter(Boolean);
+      var srcs=[m.items[key], v.char, (m.saved||{})[sig(v)], v.img].filter(Boolean);  // 날짜-번호로만 찾으면 다른 코디 그림이 나와서 뺌
       img.onerror=function(){ var s=srcs.shift(); if(s){ img.src=s; return; } img.remove(); var g=el('div','favgrid');
         v.items.forEach(function(it){ var t=el('img'); t.src='items/'+it.id+'.jpg'; t.alt=''; g.appendChild(t); }); fig.appendChild(g); };
       img.src=srcs.shift(); fig.appendChild(img);
@@ -712,6 +727,13 @@ FAV_JS = r"""
 """
 
 
+def server_fav_sets():
+    """따로 보관한 코디(favorites.json)의 옷 구성(정렬한 id 목록) — 같은 구성은 버튼으로 다시 저장하지 못하게."""
+    f = ROOT / "favorites.json"
+    favs = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    return sorted({",".join(sorted(it["id"] for it in v["items"])) for v in favs})
+
+
 def write_charmap():
     """저장한 코디(브라우저 저장)가 지금 있는 캐릭터 그림을 찾게: 날짜-번호와 옷 구성 → 그림 경로."""
     by_id, by_items = {}, {}
@@ -725,13 +747,24 @@ def write_charmap():
                 by_id[f'{d["date"]}-{i + 1}'] = rel
                 if exact.exists():
                     by_items[",".join(it["id"] for it in o["items"])] = rel
-    (DOCS / "charmap.json").write_text(json.dumps({"id": by_id, "items": by_items}, ensure_ascii=False), encoding="utf-8")
+    # 옷 구성(정렬한 id)으로도 찾게: 저장한 코디만 따로 그린 그림(fav-*.jpg)과 순서만 다른 같은 구성
+    saved = {}
+    for k, rel in by_items.items():
+        saved.setdefault(",".join(sorted(k.split(","))), rel)
+    (DOCS / "charmap.json").write_text(json.dumps({"id": by_id, "items": by_items, "saved": saved}, ensure_ascii=False), encoding="utf-8")
 
 
 def build_favorites():
     write_charmap()
     f = ROOT / "favorites.json"
     favs = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    seen, uniq = set(), []
+    for v in favs:  # 같은 옷 구성은 처음 저장한 것만
+        k = ",".join(sorted(it["id"] for it in v["items"]))
+        if k not in seen:
+            seen.add(k)
+            uniq.append(v)
+    favs = uniq
     (DOCS / "fav").mkdir(parents=True, exist_ok=True)
     (DOCS / "items").mkdir(parents=True, exist_ok=True)
     cards = ""
@@ -766,7 +799,7 @@ def build_favorites():
 <a class="navlink" href="./">← 내일의 코디</a>
 <section><h2>버튼으로 저장한 코디</h2><p class="note">이 기기의 이 브라우저에만 저장돼요.</p><div id="mine"></div></section>
 <section><h2>따로 보관한 코디</h2><div id="outfits">{cards}</div></section>
-<footer>사진은 Acloset에 등록한 내 옷이에요.</footer></div><script>{FAV_JS}</script></body></html>""", encoding="utf-8")
+<footer>사진은 Acloset에 등록한 내 옷이에요.</footer></div><script>var SERVER_FAVS={json.dumps(server_fav_sets())};{FAV_JS}</script></body></html>""", encoding="utf-8")
 
 
 def ref_table(o):

@@ -191,20 +191,29 @@ def redraw_saved(key, ref_b64):
         return
     sys.path.insert(0, str(ROOT / "scripts"))
     import build as B  # 플랫레이(콜라주) 생성 함수를 그대로 쓴다
+    fav_file = ROOT / "favorites.json"
+    favs = {v["id"]: v for v in json.loads(fav_file.read_text(encoding="utf-8"))} if fav_file.exists() else {}
     for sid in json.loads(f.read_text(encoding="utf-8")):
-        date, idx = sid[:10], int(sid[11:]) - 1
-        day = ROOT / "days" / date / "day.json"
-        if not day.exists():
+        if sid[11:].isdigit():  # 날짜-번호: days/의 코디
+            date, idx = sid[:10], int(sid[11:]) - 1
+            day = ROOT / "days" / date / "day.json"
+            if not day.exists():
+                continue
+            outs = sorted(json.loads(day.read_text(encoding="utf-8")).get("outfits", []), key=lambda o: not o.get("pick"))
+            if idx >= len(outs):
+                continue
+            o = outs[idx]
+            dst = char_path(date, idx, o)
+            collage = DOCS / "img" / f"{date}-{idx + 1}-{img_key(o)}.jpg"
+        elif sid in favs:  # favorites.json에만 있는 저장 코디(운동 코디 등)
+            o = favs[sid]
+            dst = OUT / f"fav-{sid}-{img_key(o)}.jpg"
+            collage = DOCS / "img" / f"fav-{sid}-{img_key(o)}.jpg"
+        else:
             continue
-        outs = sorted(json.loads(day.read_text(encoding="utf-8")).get("outfits", []), key=lambda o: not o.get("pick"))
-        if idx >= len(outs):
-            continue
-        o = outs[idx]
-        dst = char_path(date, idx, o)
         mark = OUT / f".redrawn-{dst.stem}"
         if mark.exists():
             continue
-        collage = DOCS / "img" / f"{date}-{idx + 1}-{img_key(o)}.jpg"
         if not collage.exists():
             B.compose([it["id"] for it in o["items"]], collage)
         print(f"redraw saved {dst.name}")
