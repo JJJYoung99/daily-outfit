@@ -1875,11 +1875,12 @@
     "formal": 3,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "그린 기운이 살짝 도는 그레이(그리니시 그레이) 투턱 스트레이트 슬랙스(사용자 확인 2026-12-17: 차콜 아님, 벌룬 아님)",
+    "desc": "그린 기운이 살짝 도는 그레이(그리니시 그레이) 투턱 스트레이트 슬랙스(사용자 확인 2026-12-17: 차콜 아님, 벌룬 아님) 2026-12-24 사용자: 그린그레이 색이 별로라 코디에 넣지 않음.",
     "brand": "어나더 오피스",
     "acloset_cat": "정장바지",
     "low_priority": true,
-    "detail": "very dark neutral CHARCOAL GREY trousers, almost black (NOT green, NOT olive, NOT khaki), two pleats, wide roomy straight leg, NOT slim or tapered, plain smooth wool-like fabric"
+    "detail": "very dark neutral CHARCOAL GREY trousers, almost black (NOT green, NOT olive, NOT khaki), two pleats, wide roomy straight leg, NOT slim or tapered, plain smooth wool-like fabric",
+    "exclude": "on_hold"
   },
   {
     "id": "bottom-020",
@@ -2194,9 +2195,10 @@
     "formal": 3,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 테이퍼드 슬랙스",
+    "desc": "블랙 슬랙스. 사용자 확인 2026-12-24: 그림처럼 붙지 않는 슬림 스트레이트, 기장은 복숭아뼈를 덮음",
     "brand": "SOLID HOMME",
-    "acloset_cat": "정장바지"
+    "acloset_cat": "정장바지",
+    "detail": "black wool trousers, slim-straight (gently tapered, NOT skinny or tight), full length: hem covers the ankle bone and rests on the shoe"
   },
   {
     "id": "bottom-043",
@@ -2826,12 +2828,13 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 스웨이드 라이더 재킷 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함 2026-12-24 다시 쓰기로 함: 실내 일정 있는 날 코트 안에 얇은 셔츠를 받쳐 입는 용도.",
+    "desc": "블랙 스웨이드 라이더 재킷 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함 2026-12-24 다시 쓰기로 함: 실내 일정 있는 날 코트 안에 얇은 셔츠를 받쳐 입는 용도. 목을 잠그는 스탠드 칼라 단추가 있어 셔츠 깃과 겹침 → 안에는 셔츠 X, 몸에 붙는 터틀넥이나 크루넥 티만(사용자 2026-12-24).",
     "brand": "TONYWACK",
     "acloset_cat": "재킷",
     "no_layer_inside": true,
     "low_priority": true,
-    "detail": "black suede biker-style jacket with a short stand/band collar (no lapels), long SILVER metal front zip, slim zipped hand pockets, hip length"
+    "detail": "black suede biker-style jacket with a short stand collar that closes at the throat with a small snap-button tab, long SILVER metal front zip, slim zipped hand pockets, hip length",
+    "no_shirt_inside": true
   },
   {
     "id": "outer-031",

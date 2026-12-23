@@ -16,12 +16,12 @@
  "outfits": [
   {
    "pick": true,
-   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 넣어 입기 + 어나더 오피스 그린그레이 투턱 + RECTO 블랙 발마칸 + 블랙 더비",
-   "why": "12/10에 저장했던 스웨이드 재킷 + 흰 셔츠 조합이에요. 스웨이드 3벌 중 오늘 1순위는 이 트러커예요. 가슴 플랩 포켓과 단추 줄이 앞판에 구조를 만들어 깔끔하게 떨어지고, 은색 단추가 흑백 드레스코드와 잘 맞아요. 흰 셔츠는 바지 안에 넣고, 그때 맞춰 둔 투턱 슬랙스와 블랙 더비로 마무리해요. 밖에서는 품이 넉넉한 RECTO 블랙 발마칸을 걸쳐 블랙·화이트로 정리해요.",
+   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 넣어 입기 + SOLID HOMME 블랙 슬랙스 + RECTO 블랙 발마칸 + 블랙 더비",
+   "why": "은색 단추 블랙 스웨이드 트러커에 흰 셔츠를 바지 안에 넣어 흑백 드레스코드를 맞춘 실내 메인 룩이에요. 바지는 블랙 슬랙스로 바꿔 블랙·화이트만 남겼고, 기장은 복숭아뼈를 덮게 떨어져요. 밖에서는 블랙 발마칸을 걸쳐요.",
    "items": [
     {
      "id": "outer-026",
-     "note": "오가는 길에만 위에 걸치는 블랙 발마칸, 실내에선 벗어요"
+     "note": "오가는 길에만 걸치는 블랙 발마칸, 실내에선 벗어요"
     },
     {
      "id": "outer-031",
@@ -30,181 +30,85 @@
     {
      "id": "top-010",
      "note": "바지 안에 넣고 블랙 벨트, 단추는 맨 위 하나만 풀기"
-    },
-    {
-     "id": "bottom-019",
-     "note": "12/10에 이 재킷과 맞춰 둔 투턱 슬랙스"
-    },
-    {
-     "id": "shoes-022",
-     "note": "블랙 레더 더비"
-    },
-    {
-     "id": "acc-004",
-     "note": "실버 반지로 은색 단추와 맞춰요"
-    }
-   ],
-   "draw": "Layered: a roomy black wool balmacaan long coat (small turn-down collar, no lapels, concealed placket, below the knee), worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; greenish grey (grey with a slight green tint, clearly lighter than black) two-tuck straight wool trousers with a slight break, not baggy; black leather derby shoes with a chunky sole. No scarf."
-  },
-  {
-   "pick": false,
-   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 + 어나더 오피스 그린그레이 투턱 + RECTO 멜란지 그레이 더블 코트 + 블랙 더비",
-   "why": "1번과 안은 같고 코트만 그레이로 바꾼 버전이에요. 흑백 실이 섞인 짙은 멜란지 그레이 오버사이즈 더블 코트라 그레이 투턱 슬랙스와 톤이 이어져요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "오가는 길에만, 앞을 열고"
-    },
-    {
-     "id": "outer-031",
-     "note": "실내 메인. 은색 단추, 앞은 열고"
-    },
-    {
-     "id": "top-010",
-     "note": "바지 안에 넣고 블랙 벨트, 단추는 맨 위 하나만 풀기"
-    },
-    {
-     "id": "bottom-019",
-     "note": "12/10에 이 재킷과 맞춰 둔 투턱 슬랙스"
-    },
-    {
-     "id": "shoes-022",
-     "note": "블랙 레더 더비"
-    },
-    {
-     "id": "acc-004",
-     "note": "실버 반지로 은색 단추와 맞춰요"
-    }
-   ],
-   "draw": "Layered: a dark melange charcoal-grey oversized double-breasted maxi coat (brushed wool-alpaca, black and white yarns mixed), worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; greenish grey (grey with a slight green tint, clearly lighter than black) two-tuck straight wool trousers with a slight break, not baggy; black leather derby shoes with a chunky sole. No scarf."
-  },
-  {
-   "pick": false,
-   "title": "TONYWACK 블랙 스웨이드 라이더 재킷 + POLO 화이트 옥스퍼드 셔츠 + SOLID HOMME 블랙 슬랙스 + RECTO 블랙 발마칸",
-   "why": "깃 없는 스웨이드 라이더 재킷 위로 흰 버튼다운 깃만 또렷하게 올라와 흑백 대비가 가장 선명한 버전이에요. 지퍼를 열어 가운데에 흰 셔츠 세로선을 만들어요. 바지까지 블랙으로 이어 길어 보이고, 밖에서는 넉넉한 블랙 발마칸을 걸쳐요.",
-   "items": [
-    {
-     "id": "outer-026",
-     "note": "오가는 길에만, 실내에선 벗어요"
-    },
-    {
-     "id": "outer-030",
-     "note": "실내 메인, 지퍼는 열어서"
-    },
-    {
-     "id": "top-043",
-     "note": "바지 안에 넣고 깃은 재킷 위로"
     },
     {
      "id": "bottom-042",
-     "note": "블랙 슬랙스로 아래를 한 색으로"
+     "note": "블랙 슬랙스, 복숭아뼈를 덮는 기장"
     },
     {
-     "id": "shoes-005",
-     "note": "블랙 레더 로퍼"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 사각 시계"
-    }
-   ],
-   "draw": "Layered: a roomy black wool balmacaan long coat worn OPEN and draped over a short black suede biker-style jacket with a short band collar and a long SILVER front zip, worn open; under it a crisp white cotton oxford button-down shirt fully TUCKED INTO the trousers with a slim black belt, collar points sitting over the jacket; black tapered wool trousers with a slight break; black leather penny loafers."
-  },
-  {
-   "pick": false,
-   "title": "TONYWACK 블랙 스웨이드 집업 블루종 + 쿠어 화이트 핀스트라이프 셔츠 + ADER ERROR 블랙 슬랙스 + RECTO 멜란지 더블 코트",
-   "why": "셔츠 깃 모양 스웨이드 블루종에 가는 핀스트라이프 흰 셔츠를 받쳐, 흑백 안에서 결을 한 번 더 준 버전이에요. 깃이 겹쳐 얼굴 주변이 정돈되고, 밴딩 블랙 슬랙스라 오래 앉아 있어도 편해요. 밖에서는 오버사이즈 멜란지 더블 코트를 걸쳐요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "오가는 길에만, 앞을 열고"
-    },
-    {
-     "id": "outer-032",
-     "note": "실내 메인, 지퍼는 반쯤 내려서"
-    },
-    {
-     "id": "top-039",
-     "note": "얇은 핀스트라이프 셔츠, 바지 안에 넣기"
-    },
-    {
-     "id": "bottom-044",
-     "note": "블랙 밴딩 슬랙스"
-    },
-    {
-     "id": "shoes-018",
-     "note": "블랙 페니 로퍼"
+     "id": "shoes-022",
+     "note": "블랙 레더 더비"
     },
     {
      "id": "acc-004",
-     "note": "실버 반지"
+     "note": "실버 반지로 은색 단추와 맞춰요"
     }
    ],
-   "draw": "Layered: a dark melange charcoal-grey oversized double-breasted maxi coat worn OPEN and draped over a short black suede zip-up blouson with a pointed shirt collar and SILVER zip, zip half open; under it a thin white shirt with fine dark pinstripes fully TUCKED INTO the trousers with a slim black belt; black relaxed wide wool trousers; black penny loafers."
+   "draw": "Layered: a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; black slim-straight wool trousers, NOT tight, full length with hems covering the ankle bones and resting on the shoes; black leather derby shoes with a chunky sole. No scarf."
   },
   {
    "pick": false,
-   "title": "RECTO 다크 멜란지 더블 코트 + ART IF ACTS 블랙 브이넥 니트 + POLO 화이트 셔츠 + ADER ERROR 블랙 슬랙스",
-   "why": "블랙 브이넥 니트 안에 흰 셔츠 깃을 내서 실내에서도 흑백이 또렷한 버전이에요. 오버사이즈 멜란지 더블 코트가 블랙·화이트 사이를 그레이로 이어 주고, 바지는 블랙 슬랙스로 아래를 정리해요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "오버사이즈 더블 코트, 앞을 열고"
-    },
-    {
-     "id": "top-032",
-     "note": "실내 메인 니트"
-    },
-    {
-     "id": "top-043",
-     "note": "니트 안에 넣어 입고 깃만 보이게"
-    },
-    {
-     "id": "bottom-044",
-     "note": "블랙 밴딩 슬랙스, 오래 앉아 있어도 편해요"
-    },
-    {
-     "id": "shoes-005",
-     "note": "블랙 레더 로퍼"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 사각 시계"
-    }
-   ],
-   "draw": "dark melange charcoal-grey oversized double-breasted maxi coat worn OPEN; black V-neck wool sweater, relaxed fit, with a white button-down shirt collar showing at the V neck and the shirt tucked; black relaxed wide wool trousers; black leather penny loafers."
-  },
-  {
-   "pick": false,
-   "title": "TIME HOMME 블랙 숏 코트 + 포터리 차콜 캐시미어 크루넥 + SOLID HOMME 블랙 슬랙스 + 블랙 로퍼",
-   "why": "어제 도착한 포터리 캐시미어 니트를 실내 메인으로 쓰는 차분한 블랙·차콜 버전이에요. 셔츠 재킷 형태의 블랙 숏 코트는 실내에서 걸쳐 둬도 어색하지 않고, 머플러로 밤 추위를 보태요.",
+   "title": "TIME HOMME 블랙 숏 코트 + 유니온블루 그레이 브이넥 니트 + 화이트 티 + ADER ERROR 블랙 슬랙스 + 블랙 로퍼",
+   "why": "어제 도착한 유니온블루 그레이 캐시미어울 브이넥에 흰 티를 받쳐 V 안쪽으로 흰색이 살짝 보이게 한 깔끔한 버전이에요. 블랙 숏 코트와 블랙 슬랙스 사이에 그레이·화이트가 들어가 흑백 드레스코드 안에서 부드러워요.",
    "items": [
     {
      "id": "outer-028",
-     "note": "셔츠 재킷 같은 블랙 숏 코트"
+     "note": "셔츠 재킷 같은 블랙 숏 코트, 앞을 열고"
     },
     {
-     "id": "top-120",
-     "note": "도톰한 캐시미어라 단독으로 입어도 따뜻해요"
+     "id": "top-124",
+     "note": "실내 메인 그레이 브이넥"
     },
     {
-     "id": "bottom-042",
-     "note": "블랙 슬랙스로 깔끔하게"
+     "id": "top-070",
+     "note": "흰 티는 V 안쪽으로만 살짝"
+    },
+    {
+     "id": "bottom-044",
+     "note": "블랙 슬랙스, 복숭아뼈를 덮는 기장"
     },
     {
      "id": "shoes-018",
      "note": "블랙 페니 로퍼"
     },
     {
-     "id": "acc-011",
-     "note": "다크그레이 머플러"
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "black wool hip-length shirt-jacket coat with pointed collar and two waist patch pockets worn open; light melange grey wool-cashmere V-neck sweater, relaxed fit, untucked, with a plain white crewneck tee collar visible inside the V; black relaxed wide wool trousers, full length with hems covering the ankle bones and resting on the shoes; black penny loafers."
+  },
+  {
+   "pick": false,
+   "title": "TONYWACK 블랙 스웨이드 라이더 재킷 + 더니트컴퍼니 블랙 캐시미어 모크넥 + 블랭크룸 블랙 초콜릿 투턱 + RECTO 멜란지 더블 코트",
+   "why": "파티용으로 가장 힘을 준 올블랙 버전이에요. 목을 잠그는 라이더 재킷이라 셔츠 대신 몸에 붙는 블랙 캐시미어 모크넥을 받쳐 목선이 겹치지 않게 했어요. 스웨이드·캐시미어·울 소재 차이로 올블랙이 단조롭지 않고, 은색 지퍼와 실버 시계가 포인트예요. 밖에서는 멜란지 그레이 더블 코트를 걸쳐요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "오가는 길에만, 앞을 열고"
+    },
+    {
+     "id": "outer-030",
+     "note": "실내 메인, 지퍼는 열고 목 단추는 풀어도 돼요"
+    },
+    {
+     "id": "top-116",
+     "note": "셔츠 대신 블랙 모크넥, 얇아서 안에 티를 받쳐요"
+    },
+    {
+     "id": "bottom-040",
+     "note": "블랙에 가까운 투턱, 복숭아뼈를 덮는 기장"
+    },
+    {
+     "id": "shoes-022",
+     "note": "블랙 레더 더비"
     },
     {
      "id": "acc-008",
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "black wool hip-length shirt-jacket coat with pointed collar and two waist patch pockets worn open; charcoal heather cashmere crewneck sweater, relaxed, untucked; black tapered wool trousers with a slight break; black penny loafers; long dark grey cashmere scarf hanging loosely."
+   "draw": "Layered: a dark melange charcoal-grey oversized double-breasted maxi coat worn OPEN and draped over a short black suede biker-style jacket (short stand collar with a small snap tab at the throat, long SILVER zip) worn open; under it a fitted jet-black fine cashmere mock-neck sweater (no shirt, no collar showing), tucked; very dark almost-black two-pleat semi-wide trousers, full length with hems covering the ankle bones and resting on the shoes; black leather derby shoes."
   }
  ],
  "refs": [

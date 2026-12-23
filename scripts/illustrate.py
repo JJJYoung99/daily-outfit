@@ -41,7 +41,7 @@ def describe(o):
         t = c["name"] + " " + c.get("desc", "")
         hint = ""
         if c["cat"] == "bottom":
-            hint = " (tapered fit)" if "테이퍼드" in t else " (straight fit)" if "스트레이트" in t else " (relaxed wide fit, hem slightly covering the shoes)"
+            hint = " (slim straight fit, NOT tight, full length: hem covers the ankle bone and rests on the shoe)" if "테이퍼드" in t else " (straight fit)" if "스트레이트" in t else " (relaxed wide fit, hem slightly covering the shoes)"
         if c["cat"] == "outer":
             hint = " (worn open)"
         detail = f"; details: {c['detail']}" if c.get("detail") else ""
@@ -57,7 +57,7 @@ black slightly wavy textured hair with a soft fringe falling over the forehead, 
 (visible folds, drape and material texture: leather sheen, knit texture, denim fade), soft gray floor shadow, no thick outlines.
 Draw this character wearing exactly the clothes from image 2:
 {items}
-Rules: full body from head to shoes, relaxed standing or walking fashion pose (hands in pockets or holding a bag is fine),
+Rules: trousers are always FULL LENGTH - hems cover the ankle bones and rest on the shoes; never cropped, never showing ankles or socks (2026-12-24 user). Full body from head to shoes, relaxed standing or walking fashion pose (hands in pockets or holding a bag is fine),
 plain pure white background, the character centered with a little margin.
 Match each garment's color, material, length and fit to the photos, and copy its construction exactly
 (collar type, quilting/seam pattern, pockets, zip, hem) - never replace it with a generic version of that garment.
