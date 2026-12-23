@@ -2456,16 +2456,16 @@
   {
     "id": "outer-004",
     "cat": "outer",
-    "name": "퍼스트플로어 그레이 싱글 코트",
+    "name": "퍼스트플로어 오트밀 그레이 수티앵 코트",
     "sub": "coat",
-    "color": "mid-dark grey",
+    "color": "taupe",
     "formal": 3,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "그레이 울 싱글 코트",
+    "desc": "퍼스트플로어 수티앵 칼라 플리츠 코트(오트밀 그레이, 울90·캐시미어10). 그레이가 아니라 브라운빛이 도는 오트밀 그레이(토프)라 블랙·화이트 룩보다 브라운·크림 톤과 맞음(사용자 확인 2026-12-24)",
     "brand": "퍼스트플로어",
     "acloset_cat": "코트",
-    "detail": "mid-dark slate grey (around #5f5d64, clearly darker than light grey) wool balmacaan-style long coat: simple pointed turn-down shirt-like collar (NO notched lapels), single row of three dark buttons, soft shoulders, A-line roomy body to below the knee, worn open"
+    "detail": "warm taupe / oatmeal-grey (grey with a clear brown cast, around #8a7d70, NOT a cool grey) wool-cashmere balmacaan coat: soutien (turn-down) collar, no lapels, single row of three dark buttons, raglan sleeves, back half-belt with inverted pleat, roomy A-line body to below the knee, worn open"
   },
   {
     "id": "outer-005",
