@@ -3898,10 +3898,9 @@
     "name": "타임옴므 캐시미어 프린지 머플러 다크 그레이",
     "color": "charcoal",
     "warmth": 2,
-    "desc": "주문 완료(2026-12-19, 더한섬). 캐시미어 100% 무지 다크 그레이, 192×32cm, 끝 술 장식, 작은 블랙 TIME 라벨. 목에 걸쳐 길게 늘어뜨리는 용도",
+    "desc": "2026-12-23 도착(더한섬). 캐시미어 100% 무지 다크 그레이, 192×32cm, 끝 술 장식, 작은 블랙 TIME 라벨. 목에 걸쳐 길게 늘어뜨리는 용도",
     "brand": "TIME HOMME",
     "detail": "plain solid dark charcoal grey 100% cashmere scarf, 192cm long, soft brushed surface, fringe at both ends, tiny black label",
-    "exclude": "not_arrived",
     "photo": "더한섬 공식 상품 사진(TH2G9AMF294M)"
   },
   {
@@ -3972,9 +3971,8 @@
     "sleeve": "l",
     "warmth": 2,
     "brand": "POTTERY",
-    "desc": "주문 완료(2026-12-19, 무신사, 5 사이즈). 몽골리아 베이비 캐시미어 블렌드, 릴랙스드 핏, 얇은 넥라인. 5 사이즈 가슴단면 63·총장 72",
+    "desc": "포터리 캐시미어 컴팩트 크루넥(5 사이즈, 2026-12-23 도착). 몽골리아 베이비 캐시미어 블렌드, 릴랙스드 핏, 얇은 넥라인. 두께 괜찮음(사용자 확인). 가슴단면 63·총장 72",
     "detail": "charcoal grey heather cashmere-blend crewneck sweater, fine smooth knit, thin clean ribbed neckline, relaxed fit",
-    "exclude": "not_arrived",
     "photo": "포터리 공식 상세 이미지(PCG4MKN326CC) 제품 단독 컷"
   },
   {
@@ -3986,9 +3984,8 @@
     "formal": 2,
     "warmth": 2,
     "brand": "TIME HOMME",
-    "desc": "주문 완료(2026-12-19, 더한섬, 다크 그레이). 울82·나일론16·폴리우레탄2, 두툼하고 탄탄한 골지 조직, 살짝 오버핏, 래글런 소매. 105 사이즈 가슴단면 63.5(후기 182cm·105). 살짝 까슬하다는 후기 1건 → 셔츠 위에",
+    "desc": "2026-12-23 도착(더한섬, 다크 그레이), 두툼함(사용자 확인). 울82·나일론16·폴리우레탄2, 두툼하고 탄탄한 골지 조직, 살짝 오버핏, 래글런 소매. 105 사이즈 가슴단면 63.5(후기 182cm·105). 살짝 까슬하다는 후기 1건 → 셔츠 위에",
     "detail": "dark grey heather chunky ribbed wool-blend crewneck button cardigan, raglan sleeves, slightly oversized, sturdy thick knit",
-    "exclude": "not_arrived",
     "photo": "더한섬 공식 모델 사진(TH2GBKCD073N DG) 몸통만 자름"
   },
   {
@@ -4022,18 +4019,17 @@
   {
     "id": "top-122",
     "cat": "top",
-    "name": "밀리토라 화이트 골지 크루넥 니트",
+    "name": "밀리토라 아이보리 골지 크루넥 니트",
     "sub": "knit",
-    "color": "white",
+    "color": "ivory",
     "formal": 1,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "lot. 921 크루넥 스웨터 화이트. 코튼 100% 780g 헤비 골지, 두껍고 형태가 잡힘. 2026-12-21 주문, 배송 중. 도착하면 exclude 해제",
+    "desc": "lot. 921 크루넥 스웨터(화이트 컬러명, 실물은 아이보리). 코튼 100% 780g 헤비 골지, 두툼하고 형태가 잡힘(사용자 확인 2026-12-23). 밑단·소매 시보리가 약간 아쉬움",
     "brand": "밀리토라",
     "acloset_cat": "니트",
     "photo": "공식 제품 사진(무신사 7862404)",
-    "detail": "off-white (nearly pure white, not yellow) heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo",
-    "exclude": "not_arrived"
+    "detail": "warm ivory off-white heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo"
   },
   {
     "id": "top-123",
@@ -4044,11 +4040,25 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "lot. 921 크루넥 스웨터 네이비. 코튼 100% 780g 헤비 골지, 두껍고 형태가 잡힘. 2026-12-21 주문, 배송 중. 도착하면 exclude 해제",
+    "desc": "lot. 921 크루넥 스웨터 네이비. 코튼 100% 780g 헤비 골지, 두툼하고 형태가 잡힘(사용자 확인 2026-12-23). 밑단·소매 시보리가 약간 아쉬움",
     "brand": "밀리토라",
     "acloset_cat": "니트",
     "photo": "공식 제품 사진(무신사 7862404)",
-    "detail": "dark navy heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo",
-    "exclude": "not_arrived"
+    "detail": "dark navy heavyweight cotton crewneck sweater, uniform vertical ribs all over, thick structured body that holds its shape, ribbed crew collar, long ribbed cuffs and wide ribbed hem, no logo"
+  },
+  {
+    "id": "top-124",
+    "cat": "top",
+    "sub": "knit",
+    "name": "유니온블루 HARU 캐시미어울 브이넥 니트 멜란지 그레이",
+    "color": "gray",
+    "formal": 2,
+    "sleeve": "l",
+    "warmth": 2,
+    "brand": "유니온블루",
+    "desc": "HARU CASHMERE WOOL V-NECK KNIT (울90·캐시미어10). 2026-12-23 도착, 사이즈 잘 맞음(사용자 확인). 안에 흰 반팔티(목 립 좁은 크루넥)를 받쳐 입는 조합",
+    "detail": "light melange grey wool-cashmere V-neck sweater, smooth fine knit, relaxed fit, thin ribbed V neckline, cuffs and hem, a narrow white crew-neck tee collar just visible inside the V",
+    "acloset_cat": "니트",
+    "photo": "무신사 공식 착용 사진(5935255)"
   }
 ]
