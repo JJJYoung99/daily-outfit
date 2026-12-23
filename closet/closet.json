@@ -1869,18 +1869,17 @@
   {
     "id": "bottom-019",
     "cat": "bottom",
-    "name": "어나더 오피스 그린그레이 투턱 정장바지",
+    "name": "어나더 오피스 다크 차콜 투턱 정장바지",
     "sub": "slacks",
-    "color": "charcoal grey",
+    "color": "charcoal",
     "formal": 3,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "그린 기운이 살짝 도는 그레이(그리니시 그레이) 투턱 스트레이트 슬랙스(사용자 확인 2026-12-17: 차콜 아님, 벌룬 아님) 2026-12-24 사용자: 그린그레이 색이 별로라 코디에 넣지 않음.",
+    "desc": "거의 블랙에 가까운 다크 차콜 투턱 스트레이트 슬랙스(사용자 확인 2026-12-24: 그린그레이 아님)",
     "brand": "어나더 오피스",
     "acloset_cat": "정장바지",
     "low_priority": true,
-    "detail": "very dark neutral CHARCOAL GREY trousers, almost black (NOT green, NOT olive, NOT khaki), two pleats, wide roomy straight leg, NOT slim or tapered, plain smooth wool-like fabric",
-    "exclude": "on_hold"
+    "detail": "very dark neutral CHARCOAL GREY trousers, almost black (NOT green, NOT olive, NOT khaki), two pleats, wide roomy straight leg, NOT slim or tapered, plain smooth wool-like fabric"
   },
   {
     "id": "bottom-020",

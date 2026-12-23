@@ -16,8 +16,8 @@
  "outfits": [
   {
    "pick": true,
-   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 넣어 입기 + SOLID HOMME 블랙 슬랙스 + RECTO 블랙 발마칸 + 블랙 더비",
-   "why": "은색 단추 블랙 스웨이드 트러커에 흰 셔츠를 바지 안에 넣어 흑백 드레스코드를 맞춘 실내 메인 룩이에요. 바지는 블랙 슬랙스로 바꿔 블랙·화이트만 남겼고, 기장은 복숭아뼈를 덮게 떨어져요. 밖에서는 블랙 발마칸을 걸쳐요.",
+   "title": "NOIR LARMES 블랙 스웨이드 트러커 재킷 + POTTERY 화이트 셔츠 넣어 입기 + 어나더 오피스 다크 차콜 투턱 + RECTO 블랙 발마칸 + 블랙 더비",
+   "why": "은색 단추 블랙 스웨이드 트러커에 흰 셔츠를 바지 안에 넣어 흑백 드레스코드를 맞춘 실내 메인 룩이에요. 바지는 12/10에 이 재킷과 맞춰 둔 거의 블랙인 다크 차콜 투턱이고, 기장은 복숭아뼈를 덮게 떨어져요. 밖에서는 블랙 발마칸을 걸쳐 안보다 밝은 겉옷이 뜨지 않게 했어요.",
    "items": [
     {
      "id": "outer-026",
@@ -32,8 +32,8 @@
      "note": "바지 안에 넣고 블랙 벨트, 단추는 맨 위 하나만 풀기"
     },
     {
-     "id": "bottom-042",
-     "note": "블랙 슬랙스, 복숭아뼈를 덮는 기장"
+     "id": "bottom-019",
+     "note": "12/10에 이 재킷과 맞춘 거의 블랙인 다크 차콜 투턱, 복숭아뼈를 덮는 기장"
     },
     {
      "id": "shoes-022",
@@ -44,7 +44,7 @@
      "note": "실버 반지로 은색 단추와 맞춰요"
     }
    ],
-   "draw": "Layered: a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; black slim-straight wool trousers, NOT tight, full length with hems covering the ankle bones and resting on the shoes; black leather derby shoes with a chunky sole. No scarf."
+   "draw": "Layered: a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN and draped over a short black suede TRUCKER jacket (pointed collar, two chest flap pockets, a row of SILVER metal buttons, ends at the belt line) also worn open; under it a crisp plain white shirt fully TUCKED INTO the trousers with a slim black leather belt visible, top button undone; very dark charcoal, almost black (NOT green, NOT grey-green) two-pleat straight wool trousers, not baggy, full length with hems covering the ankle bones and resting on the shoes; black leather derby shoes with a chunky sole. No scarf."
   },
   {
    "pick": false,
@@ -80,12 +80,12 @@
   },
   {
    "pick": false,
-   "title": "TONYWACK 블랙 스웨이드 라이더 재킷 + 더니트컴퍼니 블랙 캐시미어 모크넥 + 블랭크룸 블랙 초콜릿 투턱 + RECTO 멜란지 더블 코트",
-   "why": "파티용으로 가장 힘을 준 올블랙 버전이에요. 목을 잠그는 라이더 재킷이라 셔츠 대신 몸에 붙는 블랙 캐시미어 모크넥을 받쳐 목선이 겹치지 않게 했어요. 스웨이드·캐시미어·울 소재 차이로 올블랙이 단조롭지 않고, 은색 지퍼와 실버 시계가 포인트예요. 밖에서는 멜란지 그레이 더블 코트를 걸쳐요.",
+   "title": "TONYWACK 블랙 스웨이드 라이더 재킷 + 더니트컴퍼니 블랙 캐시미어 모크넥 + 블랭크룸 블랙 초콜릿 투턱 + RECTO 블랙 발마칸",
+   "why": "파티용으로 가장 힘을 준 올블랙 버전이에요. 목을 잠그는 라이더 재킷이라 셔츠 대신 몸에 붙는 블랙 캐시미어 모크넥을 받쳐 목선이 겹치지 않게 했어요. 스웨이드·캐시미어·울 소재 차이로 올블랙이 단조롭지 않고, 은색 지퍼와 실버 시계가 포인트예요. 안이 블랙 재킷이라 밖에도 블랙 발마칸을 걸쳐 겉옷이 안보다 밝아 뜨지 않게 했어요.",
    "items": [
     {
-     "id": "outer-024",
-     "note": "오가는 길에만, 앞을 열고"
+     "id": "outer-026",
+     "note": "오가는 길에만 걸치는 블랙 발마칸. 안이 블랙이라 겉도 블랙으로"
     },
     {
      "id": "outer-030",
@@ -108,7 +108,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "Layered: a dark melange charcoal-grey oversized double-breasted maxi coat worn OPEN and draped over a short black suede biker-style jacket (short stand collar with a small snap tab at the throat, long SILVER zip) worn open; under it a fitted jet-black fine cashmere mock-neck sweater (no shirt, no collar showing), tucked; very dark almost-black two-pleat semi-wide trousers, full length with hems covering the ankle bones and resting on the shoes; black leather derby shoes."
+   "draw": "Layered: a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN and draped over a short black suede biker-style jacket (short stand collar with a small snap tab at the throat, long SILVER zip) worn open; under it a fitted jet-black fine cashmere mock-neck sweater (no shirt, no collar showing), tucked; very dark almost-black two-pleat semi-wide trousers, full length with hems covering the ankle bones and resting on the shoes; black leather derby shoes."
   }
  ],
  "refs": [
