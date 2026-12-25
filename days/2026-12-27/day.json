@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-27",
+ "weekday": "일",
+ "weather": {
+  "place": "서울",
+  "low": -11,
+  "high": 0,
+  "rain": 73,
+  "summary": "눈",
+  "note": "최저 -11°, 최고 0°예요. 일교차가 커서 겉옷을 챙기세요. 비 소식이 있어 가죽이나 고무 밑창 신발로 골랐어요."
+ },
+ "tpo": {
+  "label": "근무",
+  "source": "오늘은 자동 백업 추천이에요. 근무 일정표를 보고 정했어요."
+ },
+ "outfits": [
+  {
+   "pick": true,
+   "title": "siiido 오트밀 리브 모크넥 니트 + PRADA 블랙 숏 패딩",
+   "why": "무채색 위주에 포인트 컬러는 하나까지만 쓰는 기준으로 날씨에 맞춰 골랐어요.",
+   "items": [
+    {
+     "id": "top-117",
+     "note": ""
+    },
+    {
+     "id": "outer-007",
+     "note": ""
+    },
+    {
+     "id": "bottom-010",
+     "note": ""
+    },
+    {
+     "id": "shoes-012",
+     "note": ""
+    },
+    {
+     "id": "acc-001",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "ZAVANAS 블랙 긴팔 티 + 지오송지오 블랙 후드 패딩",
+   "why": "같은 기준의 다른 조합이에요.",
+   "items": [
+    {
+     "id": "top-093",
+     "note": ""
+    },
+    {
+     "id": "outer-005",
+     "note": ""
+    },
+    {
+     "id": "bottom-054",
+     "note": ""
+    },
+    {
+     "id": "shoes-015",
+     "note": ""
+    },
+    {
+     "id": "acc-001",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "Millo Archive 그레이 체크 셔츠 + TIME HOMME 블랙 숏 패딩",
+   "why": "같은 기준의 다른 조합이에요.",
+   "items": [
+    {
+     "id": "top-041",
+     "note": ""
+    },
+    {
+     "id": "outer-022",
+     "note": ""
+    },
+    {
+     "id": "bottom-003",
+     "note": ""
+    },
+    {
+     "id": "shoes-015",
+     "note": ""
+    },
+    {
+     "id": "acc-003",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "POTTERY 화이트 스트라이프 셔츠 + K2 차콜 후드 패딩",
+   "why": "같은 기준의 다른 조합이에요.",
+   "items": [
+    {
+     "id": "top-040",
+     "note": ""
+    },
+    {
+     "id": "outer-019",
+     "note": ""
+    },
+    {
+     "id": "bottom-010",
+     "note": ""
+    },
+    {
+     "id": "shoes-015",
+     "note": ""
+    },
+    {
+     "id": "acc-003",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "파브레가 네이비 체크 셔츠 + DISCOVERY 블랙 롱 패딩",
+   "why": "같은 기준의 다른 조합이에요.",
+   "items": [
+    {
+     "id": "top-108",
+     "note": ""
+    },
+    {
+     "id": "outer-020",
+     "note": ""
+    },
+    {
+     "id": "bottom-003",
+     "note": ""
+    },
+    {
+     "id": "shoes-012",
+     "note": ""
+    },
+    {
+     "id": "acc-003",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "pick": false,
+   "title": "파브레가 그레이 체크 셔츠 + MASION MARGIELA 네이비 퀼팅 코트",
+   "why": "같은 기준의 다른 조합이에요.",
+   "items": [
+    {
+     "id": "top-059",
+     "note": ""
+    },
+    {
+     "id": "outer-021",
+     "note": ""
+    },
+    {
+     "id": "bottom-003",
+     "note": ""
+    },
+    {
+     "id": "shoes-023",
+     "note": ""
+    },
+    {
+     "id": "acc-003",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "no_auto": true,
+ "refs": []
+}
