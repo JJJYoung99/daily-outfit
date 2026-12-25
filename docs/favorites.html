@@ -123,7 +123,7 @@ footer { font-size:12px; color:var(--muted); }
       var art=el('article','outfit main'), fig=el('figure'), img=el('img'); img.alt=v.title+' 코디'; img.loading='lazy';
       // 캐릭터 그림 → 플랫레이 → 옷 사진 묶음 순서로 보여준다(옛 그림 파일이 없어져도 깨지지 않게)
       var key=v.items.map(function(x){return x.id;}).join(','), m=window.CHARMAP||{id:{},items:{}};
-      var srcs=[m.items[key], v.char, (m.saved||{})[sig(v)], v.img].filter(Boolean);  // 날짜-번호로만 찾으면 다른 코디 그림이 나와서 뺌
+      var srcs=[v.char, m.items[key], (m.saved||{})[sig(v)], v.img].filter(Boolean);  // 저장할 때 보던 그림이 먼저(2026-12-25 사용자: 다시 그린 그림으로 바뀌어 있었음), 없으면 지금 그림. 날짜-번호로만 찾으면 다른 코디 그림이 나와서 뺌
       img.onerror=function(){ var s=srcs.shift(); if(s){ img.src=s; return; } img.remove(); var g=el('div','favgrid');
         v.items.forEach(function(it){ var t=el('img'); t.src='items/'+it.id+'.jpg'; t.alt=''; g.appendChild(t); }); fig.appendChild(g); };
       img.src=srcs.shift(); fig.appendChild(img);
