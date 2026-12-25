@@ -107,7 +107,19 @@ def main():
     wd = 0 if work else 6  # pick()은 요일로 근무/휴일을 가르므로 근무일정에 맞춰 넘긴다
     label = ("근무 (늦게 끝나는 날)" if kind == "night" else "근무") if work else "휴일 외출"
     src = "근무 일정표를 보고 정했어요." if known is not None else "근무 일정표에 없는 날이라 요일로 추정했어요."
-    a, b = pick(w, wd, tmr.toordinal()), pick(w, wd, tmr.toordinal() + 7)
+    # 6개 모두 day.json에 써서 illustrate.py가 전부 캐릭터로 그리게 한다(2026-12-25 사용자: 자동 조합의 옛 캐릭터 X)
+    combos, avoid, seen = [], set(), set()
+    for k in range(40):
+        if len(combos) >= 6:
+            break
+        cb = pick(w, wd, tmr.toordinal() + 7 * k, avoid=avoid)
+        key = frozenset(i["id"] for i in cb if i["cat"] != "acc")
+        if key in seen:
+            continue
+        seen.add(key)
+        combos.append(cb)
+        avoid |= {i["id"] for i in cb if i["cat"] in ("top", "outer")}
+    a = combos[0]
     gap = w["high"] - w["low"]
     note = f"최저 {w['low']}°, 최고 {w['high']}°예요." + (" 일교차가 커서 겉옷을 챙기세요." if gap >= 8 else "") + (" 비 소식이 있어 가죽이나 고무 밑창 신발로 골랐어요." if w["rain"] >= 50 else "")
     mk = lambda combo: [{"id": i["id"], "note": ""} for i in combo]
@@ -115,8 +127,9 @@ def main():
     day = {"date": tmr.isoformat(), "weekday": WEEK[tmr.weekday()],
            "weather": {"place": "서울", **w, "note": note},
            "tpo": {"label": label, "source": "오늘은 자동 백업 추천이에요. " + src},
-           "outfits": [{"pick": True, "title": title(a), "why": "무채색 위주에 포인트 컬러는 하나까지만 쓰는 기준으로 날씨에 맞춰 골랐어요.", "items": mk(a)},
-                       {"pick": False, "title": title(b), "why": "같은 기준의 다른 조합이에요.", "items": mk(b)}],
+           "outfits": [{"pick": True, "title": title(a), "why": "무채색 위주에 포인트 컬러는 하나까지만 쓰는 기준으로 날씨에 맞춰 골랐어요.", "items": mk(a)}]
+                      + [{"pick": False, "title": title(cb), "why": "같은 기준의 다른 조합이에요.", "items": mk(cb)} for cb in combos[1:]],
+           "no_auto": True,
            "refs": []}
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(day, ensure_ascii=False, indent=1), encoding="utf-8")

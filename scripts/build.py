@@ -220,7 +220,9 @@ def load_days():
 def all_outfits(d):
     """Claude가 고른 코디(추천 먼저) 뒤에 같은 날씨·격식 기준의 자동 조합을 붙여 TOTAL개로 채운다."""
     outs = sorted(d["outfits"], key=lambda o: not o.get("pick"))
-    if d.get("no_auto"):  # 여행처럼 챙긴 옷만 써야 하는 날은 자동 조합을 붙이지 않는다
+    # 자동 조합은 캐릭터 그림 없이 옛 SVG 캐릭터로 나와서 붙이지 않는다(2026-12-25 사용자).
+    # 코디는 day.json에 6개를 직접 쓰고(루틴·백업 모두), illustrate.py가 전부 그린다. 되살리려면 day.json에 "auto": true.
+    if d.get("no_auto") or not d.get("auto"):
         return outs
     pick_items = [CLOSET[it["id"]] for it in outs[0]["items"] if CLOSET[it["id"]]["cat"] != "acc"]
     formal = round(sum(i["formal"] for i in pick_items) / len(pick_items))
