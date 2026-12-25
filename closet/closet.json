@@ -1701,7 +1701,8 @@
     "warmth": 2,
     "desc": "다크브라운 코튼 투턱 벌룬 팬츠. 사진은 올리브 기운이지만 실제는 짙은 초콜릿 브라운",
     "brand": "시도",
-    "acloset_cat": "정장바지"
+    "acloset_cat": "정장바지",
+    "detail": "very dark chocolate brown cotton two-pleat balloon trousers, wide curved leg tapering slightly at the hem, full length"
   },
   {
     "id": "bottom-007",
@@ -1781,7 +1782,8 @@
     "warmth": 3,
     "desc": "다크그린 벨벳 와이드 팬츠",
     "brand": "MASION MINED",
-    "acloset_cat": "긴바지"
+    "acloset_cat": "긴바지",
+    "detail": "very dark bottle-green velvet/corduroy trousers, almost black-green with a soft sheen, wide straight leg, full length"
   },
   {
     "id": "bottom-013",
@@ -1864,7 +1866,8 @@
     "warmth": 2,
     "desc": "크림 와이드 치노",
     "brand": "쿠어",
-    "acloset_cat": "긴바지"
+    "acloset_cat": "긴바지",
+    "detail": "cream (#e8e0cc) cotton chino trousers, wide curved balloon leg, full length"
   },
   {
     "id": "bottom-019",
