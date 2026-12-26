@@ -583,13 +583,14 @@
     "cat": "top",
     "name": "Millo Archive 그레이 체크 셔츠",
     "sub": "shirt",
-    "color": "gray",
+    "color": "bluegray",
     "formal": 1,
     "sleeve": "l",
     "warmth": 1,
     "desc": "그레이 체크 셔츠",
     "brand": "Millo Archive",
-    "acloset_cat": "셔츠"
+    "acloset_cat": "셔츠",
+    "detail": "light blue-grey and white small gingham-like check flannel shirt"
   },
   {
     "id": "top-042",

@@ -33,18 +33,42 @@ def weather(day):
     with urllib.request.urlopen(url, timeout=20) as r:
         d = json.load(r)["daily"]
     return {"low": round(d["temperature_2m_min"][0]), "high": round(d["temperature_2m_max"][0]),
-            "rain": int(d["precipitation_probability_max"][0] or 0), "summary": WMO.get(d["weather_code"][0], "흐림")}
+            "rain": int(d["precipitation_probability_max"][0] or 0), "summary": WMO.get(d["weather_code"][0], "흐림"),
+            "snow": d["weather_code"][0] in (71, 73, 75, 77, 85, 86)}
 
 
 def accents(items):
     return {i["color"] for i in items if i["color"] not in NEUTRAL}
 
 
-def pick(w, weekday, seed, formal=None, avoid=()):
-    """avoid: top/outer ids to skip so extra picks look different."""
+BROWNS = {"brown", "darkbrown", "camel", "beige", "khaki", "taupe"}
+LIGHTS = {"ivory", "cream", "white", "beige"}
+
+
+def bad_combo(combo):
+    """ROUTINE.md 색 규칙 중 코드로 확인할 수 있는 것(2026-12-26 사용자: 이런 코디가 다시 나오지 않게)."""
+    outer = next((i for i in combo if i["cat"] == "outer"), None)
+    bottom = next((i for i in combo if i["cat"] == "bottom"), None)
+    tops = [i for i in combo if i["cat"] == "top"]
+    if outer and bottom:
+        if outer["color"] == "navy" and bottom["color"] in BROWNS:  # 네이비 아우터 + 브라운 하의 X(12/26)
+            return True
+        if outer["color"] == "navy" and bottom["color"] in LIGHTS:  # 네이비·아이보리 대비 X(사용자 공식)
+            return True
+        if outer["id"] == "outer-029" and bottom["color"] in {"black", "teal", "bluegreen"}:  # 브라운 무스탕 + 블랙·청록 하의 X
+            return True
+        if outer["color"] == "black" and any(t["color"] in LIGHTS for t in tops):  # 밝은 이너엔 블랙 말고 차콜·그레이 아우터
+            return True
+        if outer.get("thin_inner_only") and any(t.get("warmth", 2) >= 3 or t["sub"] in ("hoodie", "sweat") for t in tops):
+            return True  # PRADA 경량 패딩처럼 카라에 힘 있는 아우터 안엔 얇은 니트·티만
+    return False
+
+
+def pick(w, weekday, seed, formal=None, avoid=(), bag=True):
+    """avoid: top/outer/bottom ids to skip so extra picks look different (and recent days are not repeated)."""
     rnd = random.Random(seed)
     avg = (w["low"] + w["high"]) / 2
-    rainy = w["rain"] >= 50
+    rainy = w["rain"] >= 50 or w.get("snow", False)
     if formal is None:
         formal = 2 if weekday < 5 else 1
     # 저가 니트(casual_only)는 아주 편한 휴일(formal 1)에만 쓴다.
@@ -56,9 +80,12 @@ def pick(w, weekday, seed, formal=None, avoid=()):
     tops = by("top", lambda i: i["sleeve"] == sleeve and i["sub"] not in ("tank",) and abs(i["formal"] - formal) <= 1 and i["id"] not in avoid)
     if avg < 15:
         tops = [i for i in tops if i["sub"] in ("knit", "shirt", "sweat", "hoodie", "longsleeve", "polo")]
-    bottoms = by("bottom", lambda i: (i["sub"] != "shorts" or avg >= 25) and (i.get("season") != "summer" or avg >= 20) and abs(i["formal"] - formal) <= 1)
+    if avg < 8:  # 추운 날 셔츠·긴팔 티 한 장만 입는 코디 X(실내에서 아우터를 벗으면 춥다) → 니트·스웨트만
+        tops = [i for i in tops if i["sub"] in ("knit", "sweat", "hoodie")] or tops
+    bottoms = by("bottom", lambda i: (i["sub"] != "shorts" or avg >= 25) and (i.get("season") != "summer" or avg >= 20) and abs(i["formal"] - formal) <= 1 and i["id"] not in avoid)
     want_warm = 3 if avg < 8 else 2 if avg < 15 else 1
-    outers = by("outer", lambda i: i["warmth"] == want_warm and abs(i["formal"] - formal) <= 1 and i["id"] not in avoid) if avg < 20 else []
+    outers = (by("outer", lambda i: i["warmth"] == want_warm and abs(i["formal"] - formal) <= 1 and i["id"] not in avoid)
+              or by("outer", lambda i: i["warmth"] == want_warm and abs(i["formal"] - formal) <= 1)) if avg < 20 else []  # 추운 날 아우터가 빠지는 일 X
     shoes = by("shoes", lambda i: i["sub"] not in ("sport", "sandal") and (i["rain_ok"] or not rainy) and abs(i.get("formal", 2) - formal) <= 1)
     bags = by("acc", lambda i: i["sub"] == "bag" and abs(i.get("formal", 2) - formal) <= 1) or by("acc", lambda i: i["sub"] == "bag")
     for _ in range(400):
@@ -73,11 +100,13 @@ def pick(w, weekday, seed, formal=None, avoid=()):
         # 핏이 붙는 아우터(no_layer_inside) 안에는 얇은 티만: 니트·후드·맨투맨·셔츠를 넣지 않는다
         if outers and combo[1].get("no_layer_inside") and combo[0]["cat"] == "top" and combo[0]["sub"] in ("knit", "hoodie", "sweat", "shirt"):
             continue
+        if bad_combo(combo):
+            continue
         tiers = {tier(i) for i in combo}
         if (len(accents(combo)) <= 1 and max(i["formal"] for i in combo) - min(i["formal"] for i in combo) <= 1
                 and tiers & {"premium", "designer"} and tiers != {"basic"}):
-            return combo + [rnd.choice(bags)]
-    return combo + [rnd.choice(bags)]
+            return combo + ([rnd.choice(bags)] if bag else [])
+    return None  # 규칙을 다 지키는 조합이 없으면 억지로 내지 않는다
 
 
 def work_status(day):
@@ -96,7 +125,9 @@ def work_status(day):
 
 def main():
     now = dt.datetime.now(ZoneInfo("Asia/Seoul"))
-    tmr = (now + dt.timedelta(days=1)).date()
+    # 20:40 예약이 몇 시간 늦게(자정 넘어) 도는 일이 있다(2026-12-26 02:58 실행 → 모레 날짜를 채움).
+    # 정오 전 실행은 전날 밤 실행으로 보고 '오늘'을 대상으로 한다(이미 있으면 아무것도 안 한다).
+    tmr = ((now - dt.timedelta(hours=12)) + dt.timedelta(days=1)).date()
     out = ROOT / "days" / tmr.isoformat() / "day.json"
     if out.exists():
         print("already exists", out)
@@ -108,17 +139,36 @@ def main():
     label = ("근무 (늦게 끝나는 날)" if kind == "night" else "근무") if work else "휴일 외출"
     src = "근무 일정표를 보고 정했어요." if known is not None else "근무 일정표에 없는 날이라 요일로 추정했어요."
     # 6개 모두 day.json에 써서 illustrate.py가 전부 캐릭터로 그리게 한다(2026-12-25 사용자: 자동 조합의 옛 캐릭터 X)
-    combos, avoid, seen = [], set(), set()
-    for k in range(40):
+    # 최근 3일 추천(pick)에 쓴 아우터·상의·하의는 다시 쓰지 않는다(ROUTINE.md 재탕 금지)
+    recent = set()
+    for back in (1, 2, 3):
+        f = ROOT / "days" / (tmr - dt.timedelta(days=back)).isoformat() / "day.json"
+        if f.exists():
+            for o in json.loads(f.read_text(encoding="utf-8")).get("outfits", []):
+                if o.get("pick"):
+                    recent |= {it["id"] for it in o["items"] if not it["id"].startswith(("shoes", "acc"))}
+    ev = ""
+    ef = ROOT / "schedule" / "events.json"
+    if ef.exists():
+        ev = json.loads(ef.read_text(encoding="utf-8")).get("events", {}).get(tmr.isoformat(), "")
+    bag = (not work) or any(k in ev for k in ("약속", "짐", "모임"))  # 근무일엔 가방 X, 퇴근 후 일정·짐이 있으면 O
+    combos, avoid, seen = [], set(recent), set()
+    for k in range(60):
         if len(combos) >= 6:
             break
-        cb = pick(w, wd, tmr.toordinal() + 7 * k, avoid=avoid)
+        cb = pick(w, wd, tmr.toordinal() + 7 * k, avoid=avoid, bag=bag)
+        if cb is None:
+            continue
         key = frozenset(i["id"] for i in cb if i["cat"] != "acc")
         if key in seen:
             continue
         seen.add(key)
         combos.append(cb)
-        avoid |= {i["id"] for i in cb if i["cat"] in ("top", "outer")}
+        avoid |= {i["id"] for i in cb if i["cat"] in ("top", "outer", "bottom")}  # 6개 안에서 하의도 겹치지 않게
+    if not combos:
+        print("fallback: 규칙을 지키는 조합이 없어 쓰지 않음")
+        return
+    w.pop("snow", None)
     a = combos[0]
     gap = w["high"] - w["low"]
     note = f"최저 {w['low']}°, 최고 {w['high']}°예요." + (" 일교차가 커서 겉옷을 챙기세요." if gap >= 8 else "") + (" 비 소식이 있어 가죽이나 고무 밑창 신발로 골랐어요." if w["rain"] >= 50 else "")
