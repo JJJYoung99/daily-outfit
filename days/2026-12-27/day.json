@@ -31,51 +31,53 @@
  "outfits": [
   {
    "pick": true,
-   "title": "AMI 블랙 더블 롱코트 + 멜란지 그레이 브이넥 + 블랙 커브드 + 더비",
-   "why": "유튜브 쇼츠 오델룩 '겨울 남자 꾸안꾸룩'의 멜란지 그레이 브이넥 + 블랙 커브드 + 블랙 더비를 그대로 옮기고, 영하 7도라 짧은 블루종 대신 새로 들인 AMI 오버핏 롱코트를 입혔어요. 20대가 많은 곳에서 힘을 뺀 꾸안꾸 느낌이에요.",
+   "title": "지오송지오 블랙 롱패딩 + TONYWACK 블랙 스웨이드 라이더 + 더니트컴퍼니 블랙 캐시미어 모크넥 + 블랙 초콜릿 투턱 + 더비",
+   "why": "마음에 들어 고르신 12/24 저장 코디(블랙 발마칸 + 스웨이드 라이더 + 블랙 모크넥 + 블랙 초콜릿 투턱)에서 코트만 지오송지오 롱패딩으로 바꿨어요. 저녁 체감 -7°·눈 소식이라 더 따뜻하게. 안쪽은 모크넥 버전이에요.",
    "for": "놀러 감",
    "items": [
     {
-     "id": "outer-066",
+     "id": "outer-005",
      "note": ""
     },
     {
-     "id": "top-124",
+     "id": "outer-030",
      "note": ""
     },
     {
-     "id": "bottom-036",
+     "id": "top-116",
+     "note": ""
+    },
+    {
+     "id": "bottom-040",
      "note": ""
     },
     {
      "id": "shoes-022",
      "note": ""
-    },
-    {
-     "id": "acc-011",
-     "note": ""
     }
    ],
+   "draw": "Layered: a LONG black hooded padded parka (matte, plain, hem to the knee) worn OPEN and draped over a short black suede biker-style jacket (short stand collar with a small snap tab at the throat, long SILVER zip) worn open; under it a fitted jet-black fine cashmere mock-neck sweater with a LOW ribbed neck (no shirt, no collar showing), tucked; very dark almost-black (black-chocolate) two-pleat semi-wide trousers, full length with hems resting on the shoes; black leather derby shoes.",
    "ref": {
-    "src": "유튜브 쇼츠 오델룩 '겨울 남자 꾸안꾸룩 코디법' https://www.youtube.com/shorts/IgX-c773lHs",
+    "src": "사용자가 고른 12/24 저장 코디(코디 페이지 저장함)",
     "map": [
      {
       "part": "아우터",
-      "ref": "네이비 짧은 블루종",
-      "mine": "outer-066",
+      "ref": "RECTO 블랙 발마칸 코트",
+      "mine": "outer-005",
       "status": "바꿈",
-      "why": "체감 -7도라 롱코트로"
+      "why": "너무 추워서 롱패딩으로(사용자)"
      },
      {
       "part": "상의",
-      "ref": "라이트그레이 멜란지 브이넥",
-      "mine": "top-124",
-      "status": "같음"
+      "ref": "블랙 캐시미어 모크넥",
+      "mine": "top-116",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "하의",
-      "ref": "블랙 커브드 와이드",
-      "mine": "bottom-036",
+      "ref": "블랭크룸 블랙 초콜릿 투턱",
+      "mine": "bottom-040",
       "status": "같음"
      },
      {
@@ -89,110 +91,59 @@
   },
   {
    "pick": false,
-   "title": "RECTO 멜란지 그레이 코트 + 블랙 후드 + 블랙 와이드 + 블랙 레더 스니커즈",
-   "why": "인스타그램 owncolor.kr '코트 코디가 어려워??' 5장의 차콜 롱코트 + 블랙 후드 + 블랙 와이드를 옮겼어요. 후드는 오버핏 RECTO 코트와만 입히는 규칙에 맞췄어요.",
+   "title": "지오송지오 블랙 롱패딩 + TONYWACK 블랙 스웨이드 라이더 + 브라운야드 블랙 라운드 니트 + 블랙 초콜릿 투턱 + 더비",
+   "why": "마음에 들어 고르신 12/24 저장 코디(블랙 발마칸 + 스웨이드 라이더 + 블랙 모크넥 + 블랙 초콜릿 투턱)에서 코트만 지오송지오 롱패딩으로 바꿨어요. 저녁 체감 -7°·눈 소식이라 더 따뜻하게. 안쪽은 라운드 니트 버전이에요.",
    "for": "놀러 감",
    "items": [
     {
-     "id": "outer-024",
+     "id": "outer-005",
      "note": ""
     },
     {
-     "id": "top-024",
+     "id": "outer-030",
      "note": ""
     },
     {
-     "id": "bottom-027",
+     "id": "top-029",
      "note": ""
     },
     {
-     "id": "shoes-003",
+     "id": "bottom-040",
+     "note": ""
+    },
+    {
+     "id": "shoes-022",
      "note": ""
     }
    ],
+   "draw": "Layered: a LONG black hooded padded parka (matte, plain, hem to the knee) worn OPEN and draped over a short black suede biker-style jacket (short stand collar with a small snap tab at the throat, long SILVER zip) worn open; under it a plain black crewneck (round neck) knit sweater, relaxed, no collar showing, tucked; very dark almost-black (black-chocolate) two-pleat semi-wide trousers, full length with hems resting on the shoes; black leather derby shoes.",
    "ref": {
-    "src": "인스타그램 owncolor.kr 게시물 https://www.instagram.com/owncolor.kr/p/DfwUKDJEny1/",
+    "src": "사용자가 고른 12/24 저장 코디(코디 페이지 저장함)",
     "map": [
      {
       "part": "아우터",
-      "ref": "차콜 롱코트",
-      "mine": "outer-024",
-      "status": "같음"
-     },
-     {
-      "part": "상의",
-      "ref": "블랙 후드",
-      "mine": "top-024",
-      "status": "같음"
-     },
-     {
-      "part": "하의",
-      "ref": "블랙 와이드",
-      "mine": "bottom-027",
-      "status": "같음"
-     },
-     {
-      "part": "신발",
-      "ref": "(사진에 안 보임)",
-      "mine": "shoes-003",
-      "status": "확인 못 함"
-     }
-    ]
-   }
-  },
-  {
-   "pick": false,
-   "title": "K2 차콜 후드 패딩 + 블랙 캐시미어 모크넥 + 다크브라운 와이드 + 블랙 로퍼",
-   "why": "인스타그램 whtwilludo_o '트리 사냥' 게시물의 블랙 후드 롱 패딩 + 다크브라운 와이드 + 블랙 로퍼를 옮겼어요. 눈 오는 밤에 가장 따뜻한 쪽이에요.",
-   "for": "놀러 감",
-   "items": [
-    {
-     "id": "outer-019",
-     "note": ""
-    },
-    {
-     "id": "top-116",
-     "note": ""
-    },
-    {
-     "id": "bottom-013",
-     "note": ""
-    },
-    {
-     "id": "shoes-005",
-     "note": ""
-    },
-    {
-     "id": "acc-011",
-     "note": ""
-    }
-   ],
-   "ref": {
-    "src": "인스타그램 whtwilludo_o 게시물 https://www.instagram.com/whtwilludo_o/p/DgrlECOHTlO/",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "블랙 후드 롱 패딩",
-      "mine": "outer-019",
+      "ref": "RECTO 블랙 발마칸 코트",
+      "mine": "outer-005",
       "status": "바꿈",
-      "why": "어제 입은 지오송지오 패딩 대신 차콜 후드 패딩"
+      "why": "너무 추워서 롱패딩으로(사용자)"
      },
      {
       "part": "상의",
-      "ref": "(코트 안 블랙 이너)",
-      "mine": "top-116",
-      "status": "같음"
+      "ref": "블랙 캐시미어 모크넥",
+      "mine": "top-029",
+      "status": "바꿈",
+      "why": "라운드 니트로 비교(사용자)"
      },
      {
       "part": "하의",
-      "ref": "다크브라운 와이드 슬랙스",
-      "mine": "bottom-013",
+      "ref": "블랭크룸 블랙 초콜릿 투턱",
+      "mine": "bottom-040",
       "status": "같음"
      },
      {
       "part": "신발",
-      "ref": "블랙 로퍼",
-      "mine": "shoes-005",
+      "ref": "블랙 더비",
+      "mine": "shoes-022",
       "status": "같음"
      }
     ]
@@ -200,61 +151,59 @@
   },
   {
    "pick": false,
-   "title": "블랙 싱글 코트 + 차콜 가디건 + 라이트블루 셔츠 + 차콜 핀스트라이프 와이드 + 페니 로퍼",
-   "why": "유튜브 쇼츠 해피가이정호 '과하지 않고 센스는 챙긴 겨울 코디'의 아이시 블루 셔츠 + 차콜 카디건 + 차콜 와이드 + 페니 로퍼를 옮기고, 추워서 짧은 재킷 대신 블랙 싱글 코트를 입혔어요.",
+   "title": "지오송지오 블랙 롱패딩 + TONYWACK 블랙 스웨이드 라이더 + 미나브 블랙 폴라 + 블랙 초콜릿 투턱 + 더비",
+   "why": "마음에 들어 고르신 12/24 저장 코디(블랙 발마칸 + 스웨이드 라이더 + 블랙 모크넥 + 블랙 초콜릿 투턱)에서 코트만 지오송지오 롱패딩으로 바꿨어요. 저녁 체감 -7°·눈 소식이라 더 따뜻하게. 안쪽은 폴라 버전이에요.",
    "for": "놀러 감",
    "items": [
     {
-     "id": "outer-025",
+     "id": "outer-005",
      "note": ""
     },
     {
-     "id": "outer-060",
+     "id": "outer-030",
      "note": ""
     },
     {
-     "id": "top-003",
+     "id": "top-001",
      "note": ""
     },
     {
-     "id": "bottom-058",
+     "id": "bottom-040",
      "note": ""
     },
     {
-     "id": "shoes-018",
-     "note": ""
-    },
-    {
-     "id": "acc-003",
+     "id": "shoes-022",
      "note": ""
     }
    ],
+   "draw": "Layered: a LONG black hooded padded parka (matte, plain, hem to the knee) worn OPEN and draped over a short black suede biker-style jacket (short stand collar with a small snap tab at the throat, long SILVER zip) worn open; under it a soft black knit with a TALLER folded ribbed turtleneck-style neck covering the neck, tucked; very dark almost-black (black-chocolate) two-pleat semi-wide trousers, full length with hems resting on the shoes; black leather derby shoes.",
    "ref": {
-    "src": "유튜브 쇼츠 해피가이정호 https://www.youtube.com/shorts/TZ-ZFvigAes",
+    "src": "사용자가 고른 12/24 저장 코디(코디 페이지 저장함)",
     "map": [
      {
       "part": "아우터",
-      "ref": "네이비빛 블랙 짧은 울 재킷",
-      "mine": "outer-025",
+      "ref": "RECTO 블랙 발마칸 코트",
+      "mine": "outer-005",
       "status": "바꿈",
-      "why": "체감 -7도라 롱코트로"
+      "why": "너무 추워서 롱패딩으로(사용자)"
      },
      {
       "part": "상의",
-      "ref": "아이시 블루 셔츠",
-      "mine": "top-003",
-      "status": "같음"
+      "ref": "블랙 캐시미어 모크넥",
+      "mine": "top-001",
+      "status": "바꿈",
+      "why": "폴라로 비교(사용자)"
      },
      {
       "part": "하의",
-      "ref": "차콜 커브드 와이드",
-      "mine": "bottom-058",
+      "ref": "블랭크룸 블랙 초콜릿 투턱",
+      "mine": "bottom-040",
       "status": "같음"
      },
      {
       "part": "신발",
-      "ref": "블랙 페니 로퍼",
-      "mine": "shoes-018",
+      "ref": "블랙 더비",
+      "mine": "shoes-022",
       "status": "같음"
      }
     ]
