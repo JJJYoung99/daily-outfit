@@ -2480,11 +2480,11 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "블랙 후드 패딩 파카",
+    "desc": "블랙 후드 롱 패딩 파카",
     "brand": "지오송지오",
     "acloset_cat": "패딩",
     "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)",
-    "detail": "black hooded padded parka, hip length, matte, plain, worn open"
+    "detail": "black hooded padded parka, LONG: hem falls to mid-thigh/knee (long padding coat), matte, plain, worn open"
   },
   {
     "id": "outer-006",
@@ -2708,16 +2708,16 @@
   {
     "id": "outer-022",
     "cat": "outer",
-    "name": "TIME HOMME 블랙 숏 패딩",
+    "name": "TIME HOMME 네이비 숏 패딩",
     "sub": "puffer",
-    "color": "black",
+    "color": "navy",
     "formal": 2,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "블랙 숏 다운 재킷",
+    "desc": "다크 네이비 숏 다운 재킷(셔츠 칼라, 지퍼)",
     "brand": "TIME HOMME",
     "acloset_cat": "패딩",
-    "detail": "thick, puffy black short down jacket, boxy and cropped at the waist (bulky volume, not slim)"
+    "detail": "very dark NAVY blue (around #2a3142, clearly navy, NOT black) matte short down jacket with a shirt-style collar and front zip, softly quilted, boxy and cropped at the waist"
   },
   {
     "id": "outer-023",
