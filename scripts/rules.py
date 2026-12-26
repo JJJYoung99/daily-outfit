@@ -6,11 +6,17 @@ SystemExit로 빌드가 멈춰서 페이지가 올라가지 않는다. 백업 �
 
 손으로 짜는 코디·채팅 추천도 먼저 돌려 본다:
   python3 scripts/rules.py days/2026-12-28/day.json      # 하루치 전체 검사
-  python3 scripts/rules.py combo outer-038 top-020 bottom-042   # 조합 하나 검사(겹쳐 입기·색)
+  python3 scripts/rules.py combo outer-038 top-020 bottom-042 shoes-005 \
+      --event "놀러 감" --ages "20대 후반" --ref "인스타그램 ○○ 게시물" \
+      --src "기상청 시간별 예보" --at "2026-12-27 20:00" --feels -2 --precip 60
+      # 채팅 추천용. 자리·나이대·레퍼런스·날씨가 하나라도 빠지면 통과 못 함.
+      # 이 컴퓨터에서 돌리면 코디 관련 메모리(체감온도·두께·옷 취향·일정)를 먼저 화면에 띄운다.
 
 day.json에 있어야 하는 것(GATE_FROM 이후):
   tpo.checked  : 무엇을 언제 보고 일정을 확인했는지(예: "캘린더·근무표 확인 12/27 21:00")
-  tpo.events   : [{time, kind, ages, dress}] 그날 가는 자리마다 하나씩
+  tpo.events   : [{time, kind, ages, dress, weather}] 그날 가는 자리마다 하나씩
+                 weather = {src, at, feels, precip}: 어디 예보를(기상청 시간별 예보 등) 보고,
+                 그 자리에 나가는 날짜·시각(at)의 체감온도(feels, 숫자)·강수확률(precip, 숫자)
                  kind = 가는 자리 종류(근무, 운동, 식사 약속, 놀러 감, 모임, 데이트, 외출, 일정 없음 …)
                  ages = 오는 사람 나이대. 모르면 지어내지 말고 "확인 못 함"
                  dress = 그 자리 차림(실내·아우터 벗음·단정/편하게 …)
@@ -31,6 +37,53 @@ CASUAL_INNER = {"hoodie", "sweat"}
 REF_KINDS = ("유튜브", "youtube", "인스타", "instagram", "웹툰", "룩북", "lookbook", "핀터레스트", "pinterest",
              "블로그", "무신사", "29cm", "매거진", "http")
 UNKNOWN_AGE = "확인 못 함"
+COLD_FEELS = 0      # 체감 0도 이하면 warmth 3 아우터 필수(기준값은 Claude가 정함, ROUTINE: 평균 8도 미만 warmth 3)
+RAIN_PRECIP = 50    # 강수확률 50% 이상이면 rain_ok 신발만
+MEMORY_DIR = next((m.parent for m in (pathlib.Path.home() / ".claude" / "projects").glob("*/memory/outfit-always-check-calendar.md")),
+                  pathlib.Path("/nonexistent"))
+MEMORY_FILES = ("outfit-always-check-calendar.md", "outfit-check-feels-like-temp.md", "prefers-thick-fabric.md",
+                "acloset-outfit-preferences.md", "no-sloppy-answers-check-history.md")
+
+
+def _num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def weather_problems(w, items=None):
+    """자리별 날씨 검사. w = {src, at, feels, precip}. items를 주면 옷이 그 날씨에 맞는지도 본다."""
+    w, bad = w or {}, []
+    for f, what in (("src", "어느 예보를 봤는지"), ("at", "그 자리에 나가는 날짜·시각")):
+        if not str(w.get(f, "")).strip():
+            bad.append(f"날씨 {f} 없음({what})")
+    feels, precip = _num(w.get("feels")), _num(w.get("precip"))
+    if feels is None:
+        bad.append("날씨 feels(체감온도 숫자) 없음")
+    if precip is None:
+        bad.append("날씨 precip(강수확률 숫자) 없음")
+    if items is not None:
+        if feels is not None and feels <= COLD_FEELS and not any(i["cat"] == "outer" and i.get("warmth", 0) >= 3 for i in items):
+            bad.append(f"체감 {feels:g}도인데 두꺼운 아우터(warmth 3)가 없음")
+        if precip is not None and precip >= RAIN_PRECIP:
+            wet = [i["name"] for i in items if i["cat"] == "shoes" and not i.get("rain_ok")]
+            if wet:
+                bad.append(f"강수확률 {precip:g}%인데 비·눈에 약한 신발: {', '.join(wet)}")
+    return bad
+
+
+def show_memory():
+    """이 컴퓨터에서 돌리면 코디 메모리를 먼저 보여 준다(메모리를 안 보고 짜는 일 방지). 클라우드에선 없음."""
+    if not MEMORY_DIR.exists():
+        return
+    print("=== 코디 메모리(먼저 읽기) ===")
+    for f in MEMORY_FILES:
+        p = MEMORY_DIR / f
+        if p.exists():
+            body = p.read_text(encoding="utf-8").split("---", 2)[-1].strip()
+            print(f"--- {f}\n{body}\n")
+    print("=== 메모리 끝 ===\n")
 
 
 def load_closet():
@@ -97,6 +150,7 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
         bad.append("tpo.events 없음(가는 자리마다 종류·나이대·차림)")
     kinds = set()
     for k, e in enumerate(evs, 1):
+        bad += [f"tpo.events #{k}: {p}" for p in weather_problems(e.get("weather"))]
         for f in ("time", "kind", "ages", "dress"):
             if not str(e.get(f, "")).strip():
                 bad.append(f"tpo.events #{k}: {f} 없음" + (f' (모르면 "{UNKNOWN_AGE}")' if f == "ages" else ""))
@@ -130,6 +184,10 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
             else:
                 items.append(c)
         bad += [f"{tag}: {p}" for p in combo_problems(items)]
+        for e in evs:  # 이 코디가 가는 자리마다 그 시각 날씨로 옷을 검사
+            if e.get("kind") in fr or "전체" in fr:
+                bad += [f'{tag} ({e.get("kind")}): {p}' for p in weather_problems(e.get("weather"), items)
+                        if not p.startswith("날씨 ")]
         for c in items:
             if c["cat"] == "bottom":
                 if c["id"] in bottoms:
@@ -174,8 +232,23 @@ def _all_days():
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a and a[0] == "combo":
+        import argparse
+        ap = argparse.ArgumentParser(prog="rules.py combo")
+        ap.add_argument("ids", nargs="+")
+        for f in ("event", "ages", "ref", "src", "at", "feels", "precip"):
+            ap.add_argument("--" + f, default="")
+        o = ap.parse_args(a[1:])
+        show_memory()
         cl = load_closet()
-        probs = combo_problems([cl[x] for x in a[1:]])
+        miss = [x for x in o.ids if x not in cl]
+        items = [cl[x] for x in o.ids if x in cl]
+        probs = [f"옷장에 없는 옷 {x}" for x in miss] + [f'빼 둔 옷 {i["name"]}' for i in items if i.get("exclude")]
+        probs += [f"--{f} 없음({w})" for f, w in (("event", "어느 자리용인지"), ("ages", '오는 사람 나이대, 모르면 "확인 못 함"'),
+                                                 ("ref", "어디서 뭘 보고 짰는지")) if not getattr(o, f).strip()]
+        if o.ref.strip() and not any(k in o.ref.lower() for k in REF_KINDS):
+            probs.append("--ref에 출처 종류(유튜브·인스타그램·웹툰·룩북·링크)가 없음")
+        probs += combo_problems(items)
+        probs += weather_problems({"src": o.src, "at": o.at, "feels": o.feels, "precip": o.precip}, items)
     elif a:
         d = json.loads(pathlib.Path(a[0]).read_text(encoding="utf-8"))
         days = _all_days(); days[d["date"]] = d
