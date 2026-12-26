@@ -11,6 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CLOSET = [i for i in json.loads((ROOT / "closet" / "closet.json").read_text(encoding="utf-8")) if not i.get("exclude")]
 import sys; sys.path.insert(0, str(ROOT / "scripts"))
 from usage import history, tier  # noqa: E402
+from rules import combo_problems as rules_combo  # noqa: E402
 USED, _ = history()
 TIER_W = {"premium": 2.0, "designer": 1.8, "core": 1.4, "basic": 0.6}
 
@@ -100,7 +101,7 @@ def pick(w, weekday, seed, formal=None, avoid=(), bag=True):
         # 핏이 붙는 아우터(no_layer_inside) 안에는 얇은 티만: 니트·후드·맨투맨·셔츠를 넣지 않는다
         if outers and combo[1].get("no_layer_inside") and combo[0]["cat"] == "top" and combo[0]["sub"] in ("knit", "hoodie", "sweat", "shirt"):
             continue
-        if bad_combo(combo):
+        if bad_combo(combo) or rules_combo(combo):
             continue
         tiers = {tier(i) for i in combo}
         if (len(accents(combo)) <= 1 and max(i["formal"] for i in combo) - min(i["formal"] for i in combo) <= 1
@@ -131,6 +132,11 @@ def main():
     out = ROOT / "days" / tmr.isoformat() / "day.json"
     if out.exists():
         print("already exists", out)
+        return
+    import rules
+    if tmr.isoformat() >= rules.GATE_FROM:
+        # 백업은 일정(자리·나이대)과 레퍼런스를 확인할 수 없다 → 규칙 검사를 통과할 수 없으니 쓰지 않는다
+        print("fallback: 일정·레퍼런스를 확인할 수 없어 자동 추천을 쓰지 않음(rules.py)")
         return
     w = weather(tmr.isoformat())
     known, kind = work_status(tmr)

@@ -853,6 +853,7 @@ def build():
     if not days:
         raise SystemExit("no days")
     check_refs(days)
+    import rules; rules.check_days(days)  # 꼭 지킬 규칙: 일정·자리·나이대·레퍼런스·겹쳐 입기(어기면 빌드 중단)
     (DOCS / "archive").mkdir(parents=True, exist_ok=True)
     mf = DOCS / "img" / "manifest.json"
     manifest = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else {}

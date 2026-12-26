@@ -2747,7 +2747,8 @@
     "desc": "RECTO Kuse Oversized Coat. 짙은 멜란지 그레이(흑백 실이 섞인 다크그레이) 핸드메이드 기모 울 혼방(울68·나일론21·알파카11). 더블브레스티드 노치드 라펠, 무릎 아래 맥시 기장, 아주 큰 오버핏(사용자 확인 12/9). 탈착 벨트 있음",
     "brand": "RECTO",
     "acloset_cat": "코트",
-    "detail": "dark melange charcoal-grey (black and white yarns mixed, reads dark grey, not light grey) brushed handmade wool-alpaca coat, DOUBLE-BREASTED with notched lapels, maxi length below the knee, extremely oversized roomy body, dropped padded shoulders, soft heavy drape"
+    "detail": "dark melange charcoal-grey (black and white yarns mixed, reads dark grey, not light grey) brushed handmade wool-alpaca coat, DOUBLE-BREASTED with notched lapels, maxi length below the knee, extremely oversized roomy body, dropped padded shoulders, soft heavy drape",
+    "fits_hood_inner": true
   },
   {
     "id": "outer-025",
