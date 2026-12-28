@@ -34,8 +34,8 @@
   {
    "pick": true,
    "for": "데이트",
-   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥 + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
-   "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 공식(오버사이즈 블랙 롱코트 + 니트 한 장 + 블랙 와이드 슬랙스 + 블랙 더비). 새로 들인 AMI 오버핏 롱코트가 실루엣을 만들고, 코트를 벗으면 멜란지 그레이 브이넥이 블랙 사이에서 얼굴을 밝혀 줘요. 포인트는 그레이 니트 한 곳, 신발은 좋아하시는 킨치 더비예요.",
+   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥 + BEGIN 차콜 스트라이프 와이드 + 킨치 블랙 더비",
+   "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 공식(오버사이즈 블랙 롱코트 + 니트 한 장 + 블랙 와이드 슬랙스 + 블랙 더비)에서 바지만 차콜 스트라이프로 바꿨어요(12/28 사용자 요청). 새로 들인 AMI 오버핏 롱코트가 실루엣을 만들고, 코트를 벗으면 멜란지 그레이 브이넥이 블랙·차콜 사이에서 얼굴을 밝혀 주고, 스트라이프 세로줄이 다리를 길어 보이게 해요. 포인트는 그레이 니트 한 곳, 신발은 좋아하시는 킨치 더비예요.",
    "items": [
     {
      "id": "outer-066",
@@ -46,8 +46,8 @@
      "note": "실내 메인, 바지 위로 자연스럽게"
     },
     {
-     "id": "bottom-027",
-     "note": "블랙 와이드"
+     "id": "bottom-043",
+     "note": "차콜 스트라이프 와이드"
     },
     {
      "id": "shoes-029",
@@ -58,7 +58,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater, relaxed, untucked, no shirt showing; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater, relaxed, untucked, no shirt showing; charcoal grey pinstripe wide-leg trousers with volume, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
     "map": [
@@ -79,9 +79,9 @@
      {
       "part": "하의",
       "ref": "블랙 와이드 슬랙스",
-      "mine": "SONGZIO 블랙 와이드",
-      "status": "같음",
-      "why": ""
+      "mine": "BEGIN 차콜 스트라이프",
+      "status": "바꿈",
+      "why": "사용자 요청(12/28)으로 스트라이프"
      },
      {
       "part": "신발",
@@ -95,8 +95,8 @@
   },
   {
    "for": "데이트",
-   "title": "RECTO 블랙 발마칸 + ART IF ACTS 블랙 브이넥 + BEGIN 차콜 스트라이프 와이드 + 킨치 블랙 더비",
-   "why": "12/19에 저장하신 '블랙 발마칸 + 블랙 니트 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비'를 바탕으로 했어요. 레퍼런스는 인스타그램 solito(Dgo9-k5kgHy, 차콜 핀스트라이프 와이드 + 블랙 더비)와 웹툰 범태하(블랙 롱코트 + 블랙 이너)예요. 니트만 최근에 입은 블랙 라운드 대신 블랙 브이넥으로 바꿨어요. 블랙·차콜 톤온톤이고, 핀스트라이프 세로줄이 다리를 길어 보이게 해요.",
+   "title": "RECTO 블랙 발마칸 + ART IF ACTS 블랙 브이넥 + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
+   "why": "12/19에 저장하신 '블랙 발마칸 + 블랙 니트 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비'를 바탕으로 했어요. 레퍼런스는 인스타그램 solito(Dgo9-k5kgHy, 차콜 핀스트라이프 와이드 + 블랙 더비)와 웹툰 범태하(블랙 롱코트 + 블랙 이너)예요. 니트는 최근에 입은 블랙 라운드 대신 블랙 브이넥, 바지는 스트라이프를 1번에 넘기고 SONGZIO 블랙 와이드로 바꿔 올블랙으로 갔어요.",
    "items": [
     {
      "id": "outer-026",
@@ -107,8 +107,8 @@
      "note": "블랙 브이넥"
     },
     {
-     "id": "bottom-043",
-     "note": "차콜 스트라이프 와이드"
+     "id": "bottom-027",
+     "note": "블랙 와이드"
     },
     {
      "id": "shoes-029",
@@ -119,7 +119,7 @@
      "note": "실버 반지"
     }
    ],
-   "draw": "a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN; under it a plain black V-neck knit sweater, no shirt showing; charcoal grey pinstripe wide-leg trousers with volume, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole.",
+   "draw": "a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN; under it a plain black V-neck knit sweater, no shirt showing; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole.",
    "ref": {
     "src": "사용자 저장 코디 12/19 + 인스타그램 solito Dgo9-k5kgHy + 웹툰 범태하",
     "map": [
@@ -140,9 +140,9 @@
      {
       "part": "하의",
       "ref": "차콜 핀스트라이프 와이드",
-      "mine": "BEGIN 차콜 스트라이프",
-      "status": "같음",
-      "why": ""
+      "mine": "SONGZIO 블랙 와이드",
+      "status": "바꿈",
+      "why": "스트라이프는 1번 코디로 옮김(12/28)"
      },
      {
       "part": "신발",
