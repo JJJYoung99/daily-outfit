@@ -1303,6 +1303,406 @@
      }
     ]
    }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[레이어드 1] AMI 블랙 롱코트 + NOIR LARMES 블랙 스웨이드 재킷 + ZAVANAS 블랙 긴팔 티 + BEGIN 차콜 스트라이프 + 닥터마틴 + 머플러",
+   "why": "12/24에 저장하신 '코트 안에 스웨이드 재킷' 조합을 AMI 코트와 스트라이프로 바꾼 버전이에요. 상체는 울·스웨이드·면 질감만 다른 올블랙이고, 흰 핀스트라이프 바지와 회색 머플러가 밝기를 줘요. (스웨이드가 붙는 핏이라 안은 얇은 티로)",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고 가장 바깥"
+    },
+    {
+     "id": "outer-031",
+     "note": "코트 안에 지퍼 반쯤"
+    },
+    {
+     "id": "top-035",
+     "note": "얇은 블랙 긴팔 티"
+    },
+    {
+     "id": "bottom-043",
+     "note": "스트라이프 슬랙스"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized black double-breasted long wool coat (AMI, below the knee, roomy, soft shoulders) worn OPEN; layered under the coat a black suede trucker jacket, half zipped; a plain thin black long-sleeve crewneck t-shirt; medium grey slacks with thin white pinstripes, double pleats, wide straight full length; black smooth leather Dr. Martens 1461 mono 3-eye derby shoes with chunky sole; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "인스타 ehae_um·shop_aind 공식(롱코트+니트+흰 셔츠 카라+블랙 투턱 와이드+블랙 더비, style/instagram_study.md) + 사용자 저장 코디 12/24 레이어드",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트 + 재킷 레이어드",
+      "mine": "AMI 코트 + NOIR LARMES 스웨이드",
+      "status": "같음",
+      "why": "12/24 저장 코디 공식"
+     },
+     {
+      "part": "상의",
+      "ref": "흰 셔츠 카라",
+      "mine": "ZAVANAS 블랙 긴팔 티",
+      "status": "바꿈",
+      "why": "스웨이드가 붙는 핏 + 블랙 코트 안 흰 셔츠 대비 규칙"
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 와이드",
+      "mine": "BEGIN 스트라이프",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[레이어드 2] RECTO 그레이 멜란지 코트 + TONYWACK 블랙 스웨이드 재킷 + ART IF ACTS 차콜 헨리넥 + 어나더오피스 다크 차콜 투턱 + 닥터마틴",
+   "why": "회색 코트 안을 블랙 스웨이드 + 차콜 헨리넥으로 채운 다크 톤온톤이에요. 바지까지 차콜이라 길고 차분하게 떨어져요. 가장 '어른스러운' 쪽이에요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "outer-030",
+     "note": "코트 안"
+    },
+    {
+     "id": "top-047",
+     "note": "차콜 헨리넥, 단추 하나 풀어서"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; layered under the coat a black suede rider-style short jacket, open; a charcoal henley long-sleeve tee with the top button undone; very dark charcoal two-pleat wide tailored trousers, full length; black smooth leather Dr. Martens 1461 mono 3-eye derby shoes with chunky sole; a small silver square watch.",
+   "ref": {
+    "src": "인스타 ehae_um·shop_aind 공식(롱코트+니트+흰 셔츠 카라+블랙 투턱 와이드+블랙 더비, style/instagram_study.md) + 사용자 저장 코디 12/24 레이어드",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트 + 재킷 레이어드",
+      "mine": "RECTO 그레이 코트 + TONYWACK 스웨이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 니트",
+      "mine": "ART IF ACTS 차콜 헨리넥",
+      "status": "바꿈",
+      "why": "스웨이드가 붙는 핏이라 얇은 이너로"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 투턱 와이드",
+      "mine": "어나더오피스 다크 차콜 투턱",
+      "status": "바꿈",
+      "why": "블랙 대신 거의 블랙인 차콜"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[레이어드 3] AMI 블랙 롱코트 + RECTO 레더 재킷 + 유니온블루 그레이 브이넥 + ZAVANAS 화이트 티 + 블랭크룸 블랙 초콜릿 투턱 + 닥터마틴",
+   "why": "1-A(그레이 브이넥 + 흰 티)를 그대로 두고 코트 안에 레더 재킷만 한 겹 더했어요. 브이넥이 레더·코트 사이로 보여서 1-A보다 단단하고 입체적이에요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "outer-039",
+     "note": "코트 안"
+    },
+    {
+     "id": "top-124",
+     "note": "그레이 브이넥"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로"
+    },
+    {
+     "id": "bottom-040",
+     "note": "블랙 초콜릿 투턱"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized black double-breasted long wool coat (AMI, below the knee, roomy, soft shoulders) worn OPEN; layered under the coat a black leather short jacket, open; a light melange grey V-neck sweater with a white t-shirt neckline peeking in the V; very dark chocolate (almost black) two-pleat semi-wide tailored trousers, full length; black smooth leather Dr. Martens 1461 mono 3-eye derby shoes with chunky sole; a small silver square watch.",
+   "ref": {
+    "src": "인스타 ehae_um·shop_aind 공식(롱코트+니트+흰 셔츠 카라+블랙 투턱 와이드+블랙 더비, style/instagram_study.md) + 사용자 저장 코디 12/24 레이어드",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트 + 재킷 레이어드",
+      "mine": "AMI 코트 + RECTO 레더",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "V넥 + 흰 티",
+      "mine": "그레이 브이넥 + 흰 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 투턱 와이드",
+      "mine": "블랭크룸 블랙 초콜릿 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[레이어드 4] AMI 블랙 롱코트 + 타임옴므 다크그레이 가디건 + ZAVANAS 블랙 긴팔 티 + SONGZIO 블랙 와이드 + 킨치 더비 + 머플러",
+   "why": "코트 안에 두툼한 다크그레이 골지 가디건을 단추 잠가 입은 버전이에요. 재킷보다 부드럽고 따뜻해서 데이트에 편해요. 블랙-다크그레이-블랙으로 층이 보여요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "outer-064",
+     "note": "단추 잠가서"
+    },
+    {
+     "id": "top-035",
+     "note": "가디건 안 얇은 블랙 티"
+    },
+    {
+     "id": "bottom-027",
+     "note": "블랙 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 더비"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized black double-breasted long wool coat (AMI, below the knee, roomy, soft shoulders) worn OPEN; under it a chunky dark grey heather ribbed wool crewneck cardigan, buttoned up, over a plain black crewneck t-shirt; plain matte black wide straight trousers, full length; black glossy waxed leather plain-toe derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "인스타 ehae_um·shop_aind 공식(롱코트+니트+흰 셔츠 카라+블랙 투턱 와이드+블랙 더비, style/instagram_study.md) + 사용자 저장 코디 12/24 레이어드",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트 + 니트 레이어드",
+      "mine": "AMI 코트 + 타임옴므 가디건",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "흰 티",
+      "mine": "ZAVANAS 블랙 긴팔 티",
+      "status": "바꿈",
+      "why": "블랙 코트 안 밝은 이너 규칙"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드",
+      "mine": "SONGZIO 블랙 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[레이어드 5] RECTO 그레이 멜란지 코트 + ADER ERROR 차콜 니트 집업 + POTTERY 화이트 셔츠 + 어나더오피스 다크 차콜 투턱 + HARUTA 로퍼 + 머플러",
+   "why": "회색 코트 + 차콜 니트 집업 + 흰 셔츠 깃 + 차콜 슬랙스로 회색 톤을 층층이 쌓았어요. 로퍼로 마무리해서 레스토랑 분위기에 가장 잘 맞아요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "outer-044",
+     "note": "지퍼 가슴까지"
+    },
+    {
+     "id": "top-010",
+     "note": "깃을 집업 밖으로"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; under it a charcoal knit zip-up cardigan zipped to mid-chest; a crisp white point-collar shirt with the collar spread out over the zip-up; very dark charcoal two-pleat wide tailored trousers; black leather penny loafers; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "인스타 ehae_um·shop_aind 공식(롱코트+니트+흰 셔츠 카라+블랙 투턱 와이드+블랙 더비, style/instagram_study.md) + 사용자 저장 코디 12/24 레이어드",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트 + 니트 레이어드",
+      "mine": "RECTO 코트 + ADER 니트 집업",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "흰 셔츠 카라",
+      "mine": "POTTERY 화이트 셔츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 와이드",
+      "mine": "어나더오피스 다크 차콜",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비/로퍼",
+      "mine": "HARUTA 로퍼",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[슬랙스 V] AMI 블랙 롱코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 어나더오피스 다크 차콜 투턱 + 닥터마틴 + 머플러",
+   "why": "4번(네이비 브이넥 + 흰 티)에서 청바지만 다크 차콜 투턱 슬랙스로, 신발을 닥터마틴으로 바꿨어요. 저장하신 코디들처럼 슬랙스 + 더비라 더 단정하고 레스토랑에 맞아요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized black double-breasted long wool coat (AMI, below the knee, roomy, soft shoulders) worn OPEN; a very dark navy V-neck sweater with a white t-shirt neckline peeking in the V; very dark charcoal two-pleat wide tailored trousers, full length; black smooth leather Dr. Martens 1461 mono 3-eye derby shoes with chunky sole; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "인스타 ehae_um·shop_aind 공식(롱코트+니트+흰 셔츠 카라+블랙 투턱 와이드+블랙 더비, style/instagram_study.md) + 사용자 저장 코디 12/24 레이어드",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "AMI 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "V넥 + 흰 셔츠 카라",
+      "mine": "네이비 브이넥 + 흰 티",
+      "status": "바꿈",
+      "why": "블랙 코트 안 흰 셔츠 대비 규칙"
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 와이드",
+      "mine": "어나더오피스 다크 차콜",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
   }
  ]
 }
