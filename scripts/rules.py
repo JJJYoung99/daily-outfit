@@ -193,7 +193,8 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
                         if not p.startswith("날씨 ")]
         for c in items:
             if c["cat"] == "bottom":
-                if c["id"] in bottoms:
+                # 사용자가 '아우터만 바꿔 보여 줘'처럼 비교를 요청한 코디(compare)는 같은 바지를 써도 된다(2026-12-28)
+                if c["id"] in bottoms and not o.get("compare"):
                     bad.append(f'{tag}: 하의 {c["name"]}가 #{bottoms[c["id"]]}와 겹침')
                 bottoms.setdefault(c["id"], n)
         if all(e.get("kind") == "근무" for e in evs) and evs and any(c.get("sub") == "bag" for c in items):
