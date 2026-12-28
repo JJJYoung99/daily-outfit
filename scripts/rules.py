@@ -189,8 +189,9 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
         bad += [f"{tag}: {p}" for p in combo_problems(items)]
         for e in evs:  # 이 코디가 가는 자리마다 그 시각 날씨로 옷을 검사
             if e.get("kind") in fr or "전체" in fr:
+                # 사용자가 직접 요청한 얇은 아우터 코디는 cold_note(추위 대책)를 적으면 warmth 3 검사만 건너뛴다(2026-12-28 레더 재킷 요청)
                 bad += [f'{tag} ({e.get("kind")}): {p}' for p in weather_problems(e.get("weather"), items)
-                        if not p.startswith("날씨 ")]
+                        if not p.startswith("날씨 ") and not (o.get("cold_note") and "warmth 3" in p)]
         for c in items:
             if c["cat"] == "bottom":
                 # 사용자가 '아우터만 바꿔 보여 줘'처럼 비교를 요청한 코디(compare)는 같은 바지를 써도 된다(2026-12-28)
