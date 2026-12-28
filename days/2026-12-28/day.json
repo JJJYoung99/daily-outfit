@@ -104,7 +104,7 @@
   {
    "for": "데이트",
    "title": "[4-C] 4번 + 타임옴므 다크그레이 캐시미어 머플러",
-   "why": "4번 그대로(AMI 블랙 코트·네이비 브이넥·흰 티·우영미 연청 와이드·킨치 더비)에 다크그레이 머플러만 둘렀어요. 블랙 코트와 연청 사이 대비가 부드러워지고, 밤 귀가길 추위도 막아요.",
+   "why": "4번 그대로(AMI 블랙 코트·네이비 브이넥·흰 티·쿠어 라이트블루 와이드·킨치 더비)에 다크그레이 머플러만 둘렀어요. 블랙 코트와 연청 사이 대비가 부드러워지고, 밤 귀가길 추위도 막아요.",
    "items": [
     {
      "id": "outer-066",
@@ -119,8 +119,8 @@
      "note": "V 사이로 흰 티가 보이게"
     },
     {
-     "id": "bottom-025",
-     "note": "라이트블루 와이드"
+     "id": "bottom-005",
+     "note": "미드 블루 와이드, 밑단 한 번 롤업"
     },
     {
      "id": "shoes-029",
@@ -135,7 +135,7 @@
      "note": "바깥에선 한 번 둘러요(체감 -5°)"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, hem opening almost as wide as the thigh, high rise, slant pockets, full length pooling slightly on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch; a dark charcoal grey cashmere scarf with fringed ends draped loosely once around the neck, ends hanging down the front (white tee and V-neck still visible).",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch; a dark charcoal grey cashmere scarf with fringed ends draped loosely once around the neck, ends hanging down the front (white tee and V-neck still visible).",
    "ref": {
     "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
@@ -156,9 +156,9 @@
      {
       "part": "하의",
       "ref": "라이트블루 데님",
-      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
-      "status": "같음",
-      "why": ""
+      "mine": "쿠어 라이트블루 와이드 청바지",
+      "status": "바꿈",
+      "why": "사용자 요청(12/28): 우영미보다 맑은 미드 블루"
      },
      {
       "part": "신발",
@@ -173,7 +173,7 @@
   },
   {
    "for": "데이트",
-   "title": "AMI 블랙 롱코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
+   "title": "AMI 블랙 롱코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + 쿠어 라이트블루 와이드 + 킨치 블랙 더비",
    "why": "6번에서 아우터만 AMI 블랙 오버핏 롱코트로(12/28 사용자). 블랙 코트가 연청을 더 또렷하게 띄워서 대비가 선명하고, 멜란지 코트보다 도시적인 느낌이에요.",
    "items": [
     {
@@ -189,8 +189,8 @@
      "note": "V 사이로 흰 티가 보이게"
     },
     {
-     "id": "bottom-025",
-     "note": "라이트블루 와이드"
+     "id": "bottom-005",
+     "note": "미드 블루 와이드, 밑단 한 번 롤업"
     },
     {
      "id": "shoes-029",
@@ -201,7 +201,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, hem opening almost as wide as the thigh, high rise, slant pockets, full length pooling slightly on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
@@ -222,9 +222,9 @@
      {
       "part": "하의",
       "ref": "라이트블루 데님",
-      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
-      "status": "같음",
-      "why": ""
+      "mine": "쿠어 라이트블루 와이드 청바지",
+      "status": "바꿈",
+      "why": "사용자 요청(12/28): 우영미보다 맑은 미드 블루"
      },
      {
       "part": "신발",
@@ -239,7 +239,7 @@
   },
   {
    "for": "데이트",
-   "title": "RECTO 블랙 발마칸 코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
+   "title": "RECTO 블랙 발마칸 코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + 쿠어 라이트블루 와이드 + 킨치 블랙 더비",
    "why": "4번에서 코트만 RECTO 블랙 발마칸으로. 라펠 없는 깔끔한 칼라라 AMI 더블보다 덜 묵직하고 단정해요. 연청이 더 캐주얼하게 살아요.",
    "items": [
     {
@@ -255,8 +255,8 @@
      "note": "V 사이로 흰 티가 보이게"
     },
     {
-     "id": "bottom-025",
-     "note": "라이트블루 와이드"
+     "id": "bottom-005",
+     "note": "미드 블루 와이드, 밑단 한 번 롤업"
     },
     {
      "id": "shoes-029",
@@ -267,7 +267,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a roomy black wool balmacaan long coat (small pointed turn-down collar, NO lapels, concealed placket, below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, hem opening almost as wide as the thigh, high rise, slant pockets, full length pooling slightly on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a roomy black wool balmacaan long coat (small pointed turn-down collar, NO lapels, concealed placket, below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
@@ -288,9 +288,9 @@
      {
       "part": "하의",
       "ref": "라이트블루 데님",
-      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
-      "status": "같음",
-      "why": ""
+      "mine": "쿠어 라이트블루 와이드 청바지",
+      "status": "바꿈",
+      "why": "사용자 요청(12/28): 우영미보다 맑은 미드 블루"
      },
      {
       "part": "신발",
@@ -305,7 +305,7 @@
   },
   {
    "for": "데이트",
-   "title": "PRADA 블랙 숏 패딩 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
+   "title": "PRADA 블랙 숏 패딩 + ART IF ACTS 네이비 브이넥 + 흰 티 + 쿠어 라이트블루 와이드 + 킨치 블랙 더비",
    "why": "4번에서 아우터를 PRADA 블랙 숏 패딩으로. 짧은 기장이라 연청 와이드가 길게 보이고 훨씬 가볍고 캐주얼해요. 차 타고 내리기도 편해요.",
    "items": [
     {
@@ -321,8 +321,8 @@
      "note": "V 사이로 흰 티가 보이게"
     },
     {
-     "id": "bottom-025",
-     "note": "라이트블루 와이드"
+     "id": "bottom-005",
+     "note": "미드 블루 와이드, 밑단 한 번 롤업"
     },
     {
      "id": "shoes-029",
@@ -333,7 +333,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a black light down jacket with a firm stand collar, horizontal quilting and a front zip, short waist length, worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, hem opening almost as wide as the thigh, high rise, slant pockets, full length pooling slightly on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a black light down jacket with a firm stand collar, horizontal quilting and a front zip, short waist length, worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
@@ -354,9 +354,9 @@
      {
       "part": "하의",
       "ref": "라이트블루 데님",
-      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
-      "status": "같음",
-      "why": ""
+      "mine": "쿠어 라이트블루 와이드 청바지",
+      "status": "바꿈",
+      "why": "사용자 요청(12/28): 우영미보다 맑은 미드 블루"
      },
      {
       "part": "신발",
@@ -387,8 +387,8 @@
      "note": "V 사이로 흰 티가 보이게"
     },
     {
-     "id": "bottom-025",
-     "note": "라이트블루 와이드"
+     "id": "bottom-005",
+     "note": "미드 블루 와이드, 밑단 한 번 롤업"
     },
     {
      "id": "shoes-018",
@@ -403,7 +403,7 @@
      "note": "밖에서만 한 번 둘러요(체감 -5°)"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, hem opening almost as wide as the thigh, high rise, slant pockets, full length pooling slightly on the shoes; black leather penny loafers with a slim sole, a sliver of black socks showing; a small silver square watch; a dark charcoal grey cashmere scarf with fringed ends draped loosely once around the neck, ends hanging down the front over the open coat (white tee and V-neck still visible).",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black leather penny loafers with a slim sole, a sliver of black socks showing; a small silver square watch; a dark charcoal grey cashmere scarf with fringed ends draped loosely once around the neck, ends hanging down the front over the open coat (white tee and V-neck still visible).",
    "ref": {
     "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
@@ -424,9 +424,9 @@
      {
       "part": "하의",
       "ref": "라이트블루 데님",
-      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
-      "status": "같음",
-      "why": ""
+      "mine": "쿠어 라이트블루 와이드 청바지",
+      "status": "바꿈",
+      "why": "사용자 요청(12/28): 우영미보다 맑은 미드 블루"
      },
      {
       "part": "신발",
@@ -457,8 +457,8 @@
      "note": "V 사이로 흰 티가 보이게"
     },
     {
-     "id": "bottom-025",
-     "note": "라이트블루 와이드"
+     "id": "bottom-005",
+     "note": "미드 블루 와이드, 밑단 한 번 롤업"
     },
     {
      "id": "shoes-029",
@@ -469,7 +469,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed soft melange grey cashmere-wool V-neck sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, hem opening almost as wide as the thigh, high rise, slant pockets, full length pooling slightly on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed soft melange grey cashmere-wool V-neck sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
@@ -490,9 +490,9 @@
      {
       "part": "하의",
       "ref": "라이트블루 데님",
-      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
-      "status": "같음",
-      "why": ""
+      "mine": "쿠어 라이트블루 와이드 청바지",
+      "status": "바꿈",
+      "why": "사용자 요청(12/28): 우영미보다 맑은 미드 블루"
      },
      {
       "part": "신발",
