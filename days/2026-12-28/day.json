@@ -1175,6 +1175,134 @@
      }
     ]
    }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[핀 A] RECTO 다크 멜란지 더블 코트 + ZAVANAS 화이트 긴팔 티 + WOOYOUNGMI 라이트블루 와이드 + 그레이 레더 스니커즈",
+   "why": "핀터레스트 A처럼 롱코트 안에 흰 티 한 장 + 물빠진 연청 와이드 + 밝은 스니커즈. 가장 단순하고 힘 뺀 조합이에요. 블랙 코트에 흰 티 한 장은 대비가 세서 RECTO 회색 코트로 했어요. 실내는 따뜻하지만 흰 티 한 장이라 코트는 차에 두지 말고 입고 다니세요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-070",
+     "note": "흰 긴팔 티 한 장, 바지 밖으로"
+    },
+    {
+     "id": "bottom-025",
+     "note": "물빠진 연청 와이드"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 저먼 트레이너"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy, draped) worn OPEN; under it ONLY a plain white long-sleeve crewneck t-shirt, relaxed, untucked; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, high rise, full length pooling slightly on the shoes; light grey leather German army trainers with grey suede toe overlay and gum sole; a small silver square watch.",
+   "ref": {
+    "src": "핀터레스트 레퍼런스(사용자에게 보낸 1228_pinterest_refs.jpg) A: 블랙 롱코트 + 흰 티 + 연청 와이드 + 화이트 스니커즈",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "RECTO 다크 멜란지 더블 코트",
+      "status": "바꿈",
+      "why": "블랙 코트 + 흰 티 한 장은 대비가 세서(규칙) 회색 코트로"
+     },
+     {
+      "part": "상의",
+      "ref": "흰 티",
+      "mine": "ZAVANAS 화이트 긴팔 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "물빠진 연청 와이드",
+      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "화이트 스니커즈",
+      "mine": "그레이 레더 스니커즈",
+      "status": "바꿈",
+      "why": "화이트 대신 그레이 저먼 트레이너"
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[핀 C] RECTO 다크 멜란지 더블 코트 + 유니온블루 그레이 브이넥 + POTTERY 화이트 셔츠 + WOOYOUNGMI 라이트블루 와이드 + HARUTA 블랙 페니 로퍼",
+   "why": "핀터레스트 C 그대로예요: 차콜 롱코트 + 그레이 브이넥 니트 + 흰 셔츠 깃과 밑단을 밖으로 + 연청 와이드 + 블랙 로퍼. 무채색 위에 연청 하나, 셔츠 흰색이 얼굴과 허리를 밝혀 줘요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-124",
+     "note": "그레이 브이넥"
+    },
+    {
+     "id": "top-010",
+     "note": "깃과 밑단을 니트 밖으로"
+    },
+    {
+     "id": "bottom-025",
+     "note": "물빠진 연청 와이드"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy, draped) worn OPEN; under it a soft melange grey V-neck sweater with a crisp white shirt underneath: the white pointed collar spread over the V-neck and the white shirt hem hanging out below the sweater; LIGHT-WASH faded pale blue VERY WIDE two-pleat jeans: extremely roomy straight leg from hip to hem, high rise, full length pooling slightly on the shoes; black leather penny loafers; a small silver square watch.",
+   "ref": {
+    "src": "핀터레스트 레퍼런스(사용자에게 보낸 1228_pinterest_refs.jpg) C: 차콜 롱코트 + 그레이 브이넥 + 흰 셔츠 + 연청 + 로퍼",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "차콜 롱코트",
+      "mine": "RECTO 다크 멜란지 더블 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "그레이 브이넥 + 흰 셔츠",
+      "mine": "유니온블루 그레이 브이넥 + POTTERY 화이트 셔츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "연청 와이드",
+      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 로퍼",
+      "mine": "HARUTA 블랙 페니 로퍼",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
   }
  ]
 }
