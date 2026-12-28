@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-28",
+ "weekday": "월",
+ "weather": {
+  "place": "서울",
+  "summary": "맑음",
+  "low": -5,
+  "high": 3,
+  "rain": 2,
+  "note": "저녁 5시 이후 체감 -3°~-5°, 비 소식 없어요. 두꺼운 아우터로 골랐어요."
+ },
+ "tpo": {
+  "label": "휴일 · 오후 미용실 → 저녁 데이트(카페 → 저녁 식사)",
+  "source": "캘린더 확인: 오전 운동(직접 고름), 오후 미용실, 17시부터 저녁 약속. 사용자: 데이트 자리.",
+  "checked": "Google 캘린더(개인·근무·기본)·사용자 말 확인 12/28 09:15",
+  "events": [
+   {
+    "time": "17:00~23:00",
+    "kind": "데이트",
+    "ages": "확인 못 함",
+    "dress": "실내에서 아우터 벗음, 단정하고 분위기 있게, 차로 이동",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보",
+     "at": "2026-12-28 17:00~23:00",
+     "feels": -5,
+     "precip": 2
+    }
+   }
+  ]
+ },
+ "no_auto": true,
+ "refs": [],
+ "outfits": [
+  {
+   "pick": true,
+   "for": "데이트",
+   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥 + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
+   "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 공식(오버사이즈 블랙 롱코트 + 니트 한 장 + 블랙 와이드 슬랙스 + 블랙 더비). 새로 들인 AMI 오버핏 롱코트가 실루엣을 만들고, 코트를 벗으면 멜란지 그레이 브이넥이 블랙 사이에서 얼굴을 밝혀 줘요. 포인트는 그레이 니트 한 곳, 신발은 좋아하시는 킨치 더비예요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-124",
+     "note": "실내 메인, 바지 위로 자연스럽게"
+    },
+    {
+     "id": "bottom-027",
+     "note": "블랙 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater, relaxed, untucked, no shirt showing; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "오버사이즈 블랙 롱코트",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "mine": "유니온블루 그레이 브이넥",
+      "status": "같음",
+      "why": "데이트라 얼굴 가까이를 밝게"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드 슬랙스",
+      "mine": "SONGZIO 블랙 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "title": "RECTO 블랙 발마칸 + ART IF ACTS 블랙 브이넥 + BEGIN 차콜 스트라이프 와이드 + 킨치 블랙 더비",
+   "why": "12/19에 저장하신 '블랙 발마칸 + 블랙 니트 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비'를 바탕으로 했어요. 레퍼런스는 인스타그램 solito(Dgo9-k5kgHy, 차콜 핀스트라이프 와이드 + 블랙 더비)와 웹툰 범태하(블랙 롱코트 + 블랙 이너)예요. 니트만 최근에 입은 블랙 라운드 대신 블랙 브이넥으로 바꿨어요. 블랙·차콜 톤온톤이고, 핀스트라이프 세로줄이 다리를 길어 보이게 해요.",
+   "items": [
+    {
+     "id": "outer-026",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-032",
+     "note": "블랙 브이넥"
+    },
+    {
+     "id": "bottom-043",
+     "note": "차콜 스트라이프 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-004",
+     "note": "실버 반지"
+    }
+   ],
+   "draw": "a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN; under it a plain black V-neck knit sweater, no shirt showing; charcoal grey pinstripe wide-leg trousers with volume, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole.",
+   "ref": {
+    "src": "사용자 저장 코디 12/19 + 인스타그램 solito Dgo9-k5kgHy + 웹툰 범태하",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "RECTO 블랙 발마칸",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 니트",
+      "mine": "ART IF ACTS 블랙 브이넥",
+      "status": "바꿈",
+      "why": "블랙 라운드 니트는 12/26에 입음"
+     },
+     {
+      "part": "하의",
+      "ref": "차콜 핀스트라이프 와이드",
+      "mine": "BEGIN 차콜 스트라이프",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "title": "RECTO 다크 멜란지 그레이 더블 코트 + ART IF ACTS 네이비 브이넥 + 화이트 티 + 어나더 오피스 다크 차콜 투턱 + 킨치 블랙 더비",
+   "why": "유튜브 여성 시점 패션 채널(해피가이정호 쇼츠)에서 호평한 '루즈 브이넥 + 흰 티 깃 + 차콜 투턱 와이드'를 옮긴 12/9 저장 코디를 바탕으로 했어요. 네이비 브이넥 안쪽으로 흰 티가 살짝 보이고, 하의는 거의 블랙인 다크 차콜 투턱이에요. 그레이·네이비·차콜 중간 톤이라 부드러운 인상이에요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "단추를 열고"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥, 바지 위로"
+    },
+    {
+     "id": "top-070",
+     "note": "V 안쪽으로 살짝만"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱, 복숭아뼈를 덮는 기장"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-004",
+     "note": "실버 반지"
+    }
+   ],
+   "draw": "an oversized dark melange grey double-breasted long wool coat worn OPEN; under it a relaxed navy V-neck knit sweater with a white t-shirt neckline just visible inside the V; very dark charcoal (almost black) two-pleat trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole.",
+   "ref": {
+    "src": "유튜브 해피가이정호 쇼츠 TZ-ZFvigAes(여성 시점) + 사용자 저장 코디 12/9",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(없음)",
+      "mine": "RECTO 다크 멜란지 더블 코트",
+      "status": "바꿈",
+      "why": "겨울이라"
+     },
+     {
+      "part": "상의",
+      "ref": "그레이 루즈 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + 화이트 티",
+      "status": "바꿈",
+      "why": "12/9 저장 코디대로 네이비"
+     },
+     {
+      "part": "하의",
+      "ref": "차콜 투턱 와이드",
+      "mine": "어나더 오피스 다크 차콜 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 구두",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  }
+ ]
+}
