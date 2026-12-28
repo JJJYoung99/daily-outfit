@@ -845,6 +845,204 @@
     ]
    },
    "compare": true
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[정호 1] AMI 블랙 롱코트 + 네이비 브이넥 + 흰 티 + 쿠어 라이트블루 와이드 청바지 + 그레이 레더 스니커즈",
+   "why": "보내 주신 해피가이정호 쇼츠 첫 장면 그대로예요: 다크네이비 브이넥 사이 흰 티, 통 넓은 블루 데님, 그레이 저먼 트레이너. 더비 대신 스니커즈라 가장 힘이 빠지고 편해 보여요. 밖이 추워서 AMI 롱코트만 더했어요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥, 바지 밖으로"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로 흰 티"
+    },
+    {
+     "id": "bottom-005",
+     "note": "블루 와이드, 길게"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 저먼 트레이너"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a plain dark NAVY V-neck knit sweater, relaxed and slightly boxy, worn out over the trousers, with a white t-shirt neckline clearly visible inside the V; clean medium blue VERY WIDE straight-leg jeans with light whiskering, long, hems pooling over the shoes; light grey leather German army trainers with grey suede toe overlay and gum sole; a small silver square watch.",
+   "ref": {
+    "src": "유튜브 해피가이정호 쇼츠 '센스 있는 가을 니트 코디'(사용자가 12/28 보낸 캡처: 다크네이비 브이넥 + 흰 티)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(사진엔 없음, 실내 착장)",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가"
+     },
+     {
+      "part": "상의",
+      "ref": "다크네이비 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "미드 블루 와이드 데님",
+      "mine": "쿠어 라이트블루 와이드 청바지",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "그레이 저먼 트레이너",
+      "mine": "그레이 레더 스니커즈",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[정호 2] AMI 블랙 롱코트 + 네이비 브이넥 + 흰 티 + BEGIN 차콜 스트라이프 와이드 + 킨치 블랙 더비",
+   "why": "보내 주신 쇼츠 두 번째 장면이에요: 다크네이비 브이넥 + 흰 티에 차콜 핀스트라이프 투턱 와이드. 그레이 니트와는 겹쳤지만 네이비 니트라 스트라이프가 깔끔하게 살아요. 저녁 비스트로엔 이쪽이 더 단정해요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥, 바지 밖으로"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로 흰 티"
+    },
+    {
+     "id": "bottom-043",
+     "note": "차콜 스트라이프 투턱 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a plain dark NAVY V-neck knit sweater, relaxed and slightly boxy, worn out over the trousers, with a white t-shirt neckline clearly visible inside the V; dark charcoal grey pinstripe two-pleat VERY WIDE voluminous trousers, full length pooling on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "유튜브 해피가이정호 쇼츠 '센스 있는 가을 니트 코디'(사용자가 12/28 보낸 캡처: 다크네이비 브이넥 + 흰 티)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(사진엔 없음, 실내 착장)",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가"
+     },
+     {
+      "part": "상의",
+      "ref": "다크네이비 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "차콜 핀스트라이프 투턱 와이드",
+      "mine": "BEGIN 차콜 스트라이프 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "(사진엔 안 보임)",
+      "mine": "킨치 블랙 더비",
+      "status": "바꿈",
+      "why": "사진에 신발이 안 보여 좋아하시는 더비로"
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "compare": true,
+   "title": "[하온] AMI 블랙 롱코트 + ADER ERROR 차콜 니트 집업 + IEY 그레이 긴팔 티 + siiido 블랙 커브드 청바지 + 클락스 블랙 스웨이드 슈즈",
+   "why": "보내 주신 hauon_kr 쇼츠(블랙 하이넥 니트 집업 + 그레이 이너 + 워싱 블랙 데님 + 블랙 스웨이드 슈즈) 그대로예요. 옷장에 블랙 니트 집업이 없어서 가장 비슷한 ADER ERROR 차콜 골지 하이넥 집업으로, 안은 그레이 긴팔 티로 목에 살짝 보이게 했어요. 실내에선 코트를 벗으면 사진과 같은 모습이고, 밖은 추워서 AMI 롱코트를 걸쳐요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "outer-044",
+     "note": "지퍼를 가슴까지 올리고 목은 살짝 열어요"
+    },
+    {
+     "id": "top-060",
+     "note": "집업 안 그레이 긴팔 티"
+    },
+    {
+     "id": "bottom-036",
+     "note": "워싱 블랙 커브드"
+    },
+    {
+     "id": "shoes-004",
+     "note": "블랙 스웨이드 슈즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a dark charcoal ribbed knit zip-up jacket with a high funnel neck, zipped up to mid-chest so a medium grey t-shirt shows at the neck, hip length; washed faded BLACK denim jeans (greyish black wash) with a relaxed wide straight leg, full length; black suede low lace-up shoes on a flat black crepe sole; a small silver square watch.",
+   "ref": {
+    "src": "유튜브 쇼츠 hauon_kr '청바지 하나로 일주일 코디하는 법'(사용자가 12/28 보낸 캡처)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(사진엔 없음)",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 하이넥 니트 집업 + 그레이 이너",
+      "mine": "ADER ERROR 차콜 니트 집업 + IEY 그레이 긴팔 티",
+      "status": "바꿈",
+      "why": "블랙 니트 집업이 없어 가장 비슷한 차콜 골지 하이넥 집업으로"
+     },
+     {
+      "part": "하의",
+      "ref": "워싱 블랙 데님",
+      "mine": "siiido 블랙 커브드 청바지",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 스웨이드 로퍼",
+      "mine": "클락스 블랙 스웨이드 슈즈",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
   }
  ]
 }
