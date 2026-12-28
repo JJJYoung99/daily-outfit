@@ -34,203 +34,24 @@
   {
    "pick": true,
    "for": "데이트",
-   "title": "RECTO 다크 멜란지 더블 코트 + 밀리토라 아이보리 골지 크루넥 + siiido 블루그레이 벨포트 청바지 + 킨치 블랙 더비",
-   "why": "느좋남 공식 그대로예요: 차콜 코트 안에 아이보리 니트로 얼굴 가까이를 환하게, 아래는 기본 진청 데님으로 힘을 뺐어요. 색은 차콜·아이보리·진청 세 가지, 밝은 건 니트 하나. 두툼한 골지라 코트를 벗어도 따뜻하고 부드러워 보여요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "앞을 열고. 운전할 땐 벗어 두세요"
-    },
-    {
-     "id": "top-122",
-     "note": "두툼한 아이보리 골지 크루넥, 바지 밖으로"
-    },
-    {
-     "id": "bottom-024",
-     "note": "진청 와이드"
-    },
-    {
-     "id": "shoes-029",
-     "note": "킨치 블랙 더비"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 사각 시계"
-    }
-   ],
-   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee) worn OPEN; under it a thick warm-ivory ribbed cotton crewneck sweater (uniform vertical ribs), relaxed, worn out over the jeans; very dark blue-grey wide jeans with a slight curve, full length, hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
-   "ref": {
-    "src": "매거진(GQ코리아 '느낌 좋은 남자' 기사·보그 코리아 '닮은 색끼리') + 블로그(포가드 겨울 데이트룩): 힘 뺀 기본템, 얼굴 가까이 밝은 니트, 3색 이하",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "차콜·네이비 코트",
-      "mine": "RECTO 다크 멜란지 더블 코트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "아이보리 니트",
-      "mine": "밀리토라 아이보리 골지 크루넥",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "진청 데님·슬랙스",
-      "mine": "siiido 블루그레이 벨포트 청바지",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "부츠·더비",
-      "mine": "킨치 블랙 더비",
-      "status": "같음",
-      "why": ""
-     }
-    ]
-   }
-  },
-  {
-   "for": "데이트",
-   "title": "퍼스트플로어 오트밀 그레이 수티앵 코트 + siiido 오트밀 리브 모크넥 + 어나더 오피스 다크 차콜 투턱 + 킨치 블랙 더비",
-   "why": "보그가 말한 '닮은 색끼리'예요. 오트밀 그레이 코트와 오트밀 니트를 톤온톤으로 겹치고, 바지는 코트보다 어두운 다크 차콜로 눌렀어요. 디테일 없는 수티앵 코트라 깔끔하고 차분한, 가장 '느낌 좋은' 무드예요.",
-   "items": [
-    {
-     "id": "outer-004",
-     "note": "단추를 열고"
-    },
-    {
-     "id": "top-117",
-     "note": "오트밀 리브 모크넥"
-    },
-    {
-     "id": "bottom-019",
-     "note": "다크 차콜 투턱"
-    },
-    {
-     "id": "shoes-029",
-     "note": "킨치 블랙 더비"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 사각 시계"
-    }
-   ],
-   "draw": "a warm taupe oatmeal-grey wool-cashmere balmacaan long coat with a small collar and hidden placket, worn OPEN; under it a greyish-oatmeal chunky ribbed mock-neck sweater, relaxed, worn out; very dark neutral charcoal two-pleat wide trousers, full length; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
-   "ref": {
-    "src": "매거진(GQ코리아 '느낌 좋은 남자' 기사·보그 코리아 '닮은 색끼리') + 블로그(포가드 겨울 데이트룩): 힘 뺀 기본템, 얼굴 가까이 밝은 니트, 3색 이하",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "밝은 톤 코트",
-      "mine": "퍼스트플로어 오트밀 그레이 수티앵 코트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "같은 계열 니트(톤온톤)",
-      "mine": "siiido 오트밀 리브 모크넥",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "어두운 슬랙스",
-      "mine": "어나더 오피스 다크 차콜 투턱",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "더비",
-      "mine": "킨치 블랙 더비",
-      "status": "같음",
-      "why": ""
-     }
-    ]
-   }
-  },
-  {
-   "for": "데이트",
-   "title": "MASION MARGIELA 네이비 퀼팅 코트 + 밀리토라 아이보리 골지 크루넥 + siiido 생지 커브드 청바지 + HARUTA 블랙 페니 로퍼",
-   "why": "'네이비 코트 안에 아이보리 니트를 입으면 인상이 환해진다'는 데이트룩 공식이에요. 1번과 니트는 같고 코트만 네이비 퀼팅으로 바꿔 더 가볍고 부드러워요. 아래는 생지 데님과 블랙 로퍼로 단정하게 눌렀어요.",
-   "items": [
-    {
-     "id": "outer-021",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-122",
-     "note": "아이보리 골지 크루넥"
-    },
-    {
-     "id": "bottom-022",
-     "note": "생지 커브드"
-    },
-    {
-     "id": "shoes-018",
-     "note": "블랙 페니 로퍼"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 사각 시계"
-    }
-   ],
-   "draw": "a dark navy quilted down long coat, double-breasted with notched lapels and wavy channel quilting, worn OPEN; under it a thick warm-ivory ribbed cotton crewneck sweater, relaxed, worn out; very dark charcoal-black raw denim jeans with a curved wide leg (NOT blue), full length; black leather penny loafers; a small silver square watch.",
-   "ref": {
-    "src": "매거진(GQ코리아 '느낌 좋은 남자' 기사·보그 코리아 '닮은 색끼리') + 블로그(포가드 겨울 데이트룩): 힘 뺀 기본템, 얼굴 가까이 밝은 니트, 3색 이하",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "네이비·차콜 코트",
-      "mine": "MASION MARGIELA 네이비 퀼팅 코트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "아이보리 니트",
-      "mine": "밀리토라 아이보리 골지 크루넥",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "진청 데님",
-      "mine": "siiido 생지 커브드 청바지",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "로퍼·첼시",
-      "mine": "HARUTA 블랙 페니 로퍼",
-      "status": "같음",
-      "why": ""
-     }
-    ]
-   }
-  },
-  {
-   "for": "데이트",
-   "title": "AMI 블랙 롱코트 + 더니트컴퍼니 그레이 캐시미어 모크넥 + WOOYOUNGMI 라이트블루 와이드 청바지 + 킨치 블랙 더비",
-   "why": "블랙 코트를 입고 싶을 때의 느좋남 버전이에요. 안은 그레이 캐시미어 한 장으로 얼굴을 부드럽게, 아래는 연청 와이드로 힘을 뺐어요(보내 주신 사진의 '니트 + 연청 + 더비'). 블랙·그레이·연청 세 가지예요.",
+   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥 + 흰 티(빼 입기) + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
+   "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 공식(오버사이즈 블랙 롱코트 + 니트 한 장 + 블랙 와이드 슬랙스 + 블랙 더비). 니트는 바지에 넣지 않고 밖으로 빼서 힘을 뺐어요(12/28 사용자). 코트를 벗으면 멜란지 그레이 브이넥이 블랙 사이에서 얼굴을 밝혀 줘요.",
    "items": [
     {
      "id": "outer-066",
      "note": "앞을 열고. 운전할 땐 벗어 두세요"
     },
     {
-     "id": "top-115",
-     "note": "그레이 캐시미어 모크넥"
+     "id": "top-124",
+     "note": "바지 밖으로 빼서 입기(넣지 않음)"
     },
     {
-     "id": "bottom-025",
-     "note": "연청 와이드"
+     "id": "top-070",
+     "note": "브이넥 사이로 흰 티가 살짝 보이게"
+    },
+    {
+     "id": "bottom-027",
+     "note": "블랙 와이드"
     },
     {
      "id": "shoes-029",
@@ -241,27 +62,158 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a neutral heather-grey fine cashmere sweater with a low mock neck, relaxed, worn out; LIGHT-WASH pale blue WIDE-leg jeans with a roomy relaxed leg, long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
-    "src": "매거진(GQ코리아 '느낌 좋은 남자' 기사·보그 코리아 '닮은 색끼리') + 블로그(포가드 겨울 데이트룩): 힘 뺀 기본템, 얼굴 가까이 밝은 니트, 3색 이하 + 유튜브 쇼츠 캡처(사용자가 보낸 사진)",
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
     "map": [
      {
       "part": "아우터",
-      "ref": "코트",
+      "ref": "오버사이즈 블랙 롱코트",
       "mine": "AMI 블랙 더블 롱 코지 코트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
-      "ref": "부드러운 톤 니트",
-      "mine": "더니트컴퍼니 그레이 캐시미어 모크넥",
+      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "mine": "유니온블루 그레이 브이넥",
+      "status": "같음",
+      "why": "데이트라 얼굴 가까이를 밝게"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드 슬랙스",
+      "mine": "SONGZIO 블랙 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "title": "[1번 + 렉토 회색 코트] RECTO 다크 멜란지 더블 코트 + 그레이 브이넥 + 흰 티(빼 입기) + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
+   "why": "1번에서 아우터만 RECTO 다크 멜란지 그레이 더블 코트로(12/28 사용자). 그레이 코트·그레이 니트 톤온톤이라 블랙 코트보다 부드럽고, 바지는 코트보다 어두운 블랙이라 아래가 정리돼요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-124",
+     "note": "바지 밖으로 빼서 입기(넣지 않음)"
+    },
+    {
+     "id": "top-070",
+     "note": "브이넥 사이로 흰 티가 살짝 보이게"
+    },
+    {
+     "id": "bottom-027",
+     "note": "블랙 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "an oversized dark melange grey double-breasted long wool coat (dropped shoulders, below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "오버사이즈 블랙 롱코트",
+      "mine": "RECTO 다크 멜란지 더블 코트",
+      "status": "바꿈",
+      "why": "사용자 요청으로 회색 코트 비교"
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "mine": "유니온블루 그레이 브이넥",
+      "status": "같음",
+      "why": "데이트라 얼굴 가까이를 밝게"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드 슬랙스",
+      "mine": "SONGZIO 블랙 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   },
+   "compare": true
+  },
+  {
+   "for": "데이트",
+   "title": "RECTO 멜란지 더블 코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
+   "why": "보내 주신 사진 착장을 옷장 옷으로 그대로 옮겼어요: 네이비 브이넥 안에 흰 티를 V 사이로 보이게, 연청 와이드 데님(사용자: 조금 더 와이드하게), 블랙 더비. 겉은 그레이 멜란지 롱코트로 부드럽게 감쌌어요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥, 바지 밖으로"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로 흰 티가 보이게"
+    },
+    {
+     "id": "bottom-025",
+     "note": "라이트블루 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "an oversized dark melange grey double-breasted long wool coat worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue WIDE-leg jeans: roomy relaxed wide straight leg with plenty of room from thigh to hem (clearly wider than regular straight jeans), long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(사진엔 없음, 실내 착장)",
+      "mine": "RECTO 다크 멜란지 더블 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가"
+     },
+     {
+      "part": "상의",
+      "ref": "네이비 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
       "status": "같음",
       "why": ""
      },
      {
       "part": "하의",
-      "ref": "연청 와이드 데님",
+      "ref": "라이트블루 데님",
       "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
       "status": "같음",
       "why": ""
@@ -275,6 +227,72 @@
      }
     ]
    }
+  },
+  {
+   "for": "데이트",
+   "title": "[6번 + 아미 블랙 코트] AMI 블랙 롱코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
+   "why": "6번에서 아우터만 AMI 블랙 오버핏 롱코트로(12/28 사용자). 블랙 코트가 연청을 더 또렷하게 띄워서 대비가 선명하고, 멜란지 코트보다 도시적인 느낌이에요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥, 바지 밖으로"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로 흰 티가 보이게"
+    },
+    {
+     "id": "bottom-025",
+     "note": "라이트블루 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue WIDE-leg jeans: roomy relaxed wide straight leg with plenty of room from thigh to hem (clearly wider than regular straight jeans), long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(사진엔 없음, 실내 착장)",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가, 사용자 요청으로 블랙 코트 비교"
+     },
+     {
+      "part": "상의",
+      "ref": "네이비 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "라이트블루 데님",
+      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   },
+   "compare": true
   }
  ]
 }
