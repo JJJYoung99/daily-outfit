@@ -218,6 +218,189 @@
      }
     ]
    }
+  },
+  {
+   "for": "데이트",
+   "title": "[1번 변형] AMI 블랙 롱코트 + 그레이 브이넥 + siiido 딥 인디고 생지 커브드 청바지 + 킨치 블랙 더비",
+   "why": "상의·아우터 고정 비교(12/28 사용자 요청). 코트·니트는 그대로 두고 바지만 거의 검정에 가까운 생지 데님으로. 슬랙스보다 힘을 빼서 카페-식사 데이트에 편안해 보여요. siiido 공식 코디도 생지 + 블랙 더비예요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-124",
+     "note": "니트 한 장"
+    },
+    {
+     "id": "bottom-022",
+     "note": "생지 청바지"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY, bare neck inside the V, NO t-shirt or shirt underneath, relaxed, untucked; extremely dark blue-black raw denim jeans with a curved barrel wide leg, no fading, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀) — 상의·아우터 고정, 바지만 변형",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "오버사이즈 블랙 롱코트",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "mine": "유니온블루 그레이 브이넥",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드 슬랙스",
+      "mine": "siiido 딥 인디고 생지 커브드 청바지",
+      "status": "바꿈",
+      "why": "바지 비교용 변형(사용자 요청)"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "title": "[1번 변형] AMI 블랙 롱코트 + 그레이 브이넥 + MASION MINED 다크그린 벨벳 긴바지 + 킨치 블랙 더비",
+   "why": "상의·아우터 고정 비교(12/28 사용자 요청). 바지만 거의 검정에 가까운 다크그린 벨벳으로. 멀리선 블랙, 가까이선 광택과 색이 보여서 저녁 식당 조명에서 분위기가 나요. 보온도 가장 좋아요(체감 -5°).",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-124",
+     "note": "니트 한 장"
+    },
+    {
+     "id": "bottom-012",
+     "note": "다크그린 벨벳 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY, bare neck inside the V, NO t-shirt or shirt underneath, relaxed, untucked; very dark bottle-green velvet wide straight trousers, almost black-green with a soft sheen, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀) — 상의·아우터 고정, 바지만 변형",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "오버사이즈 블랙 롱코트",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "mine": "유니온블루 그레이 브이넥",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드 슬랙스",
+      "mine": "MASION MINED 다크그린 벨벳 긴바지",
+      "status": "바꿈",
+      "why": "바지 비교용 변형(사용자 요청)"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "데이트",
+   "title": "[1번 변형] AMI 블랙 롱코트 + 그레이 브이넥 + SOLID HOMME 블랙 테이퍼드 정장바지 + 킨치 블랙 더비",
+   "why": "상의·아우터 고정 비교(12/28 사용자 요청). 바지를 블랙 와이드보다 슬림한 스트레이트로. 롱코트가 오버핏이라 아래를 좁히면 Y자 실루엣이 돼서 더 단정하고 키가 커 보여요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-124",
+     "note": "니트 한 장"
+    },
+    {
+     "id": "bottom-042",
+     "note": "블랙 슬림 스트레이트"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY, bare neck inside the V, NO t-shirt or shirt underneath, relaxed, untucked; black wool slim-straight trousers, gently tapered (not skinny), hem covering the ankle bone and resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀) — 상의·아우터 고정, 바지만 변형",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "오버사이즈 블랙 롱코트",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "mine": "유니온블루 그레이 브이넥",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드 슬랙스",
+      "mine": "SOLID HOMME 블랙 테이퍼드 정장바지",
+      "status": "바꿈",
+      "why": "바지 비교용 변형(사용자 요청)"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
   }
  ]
 }
