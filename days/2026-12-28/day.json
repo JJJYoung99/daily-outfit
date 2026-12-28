@@ -99,11 +99,11 @@
   },
   {
    "for": "데이트",
-   "title": "[1번 + 렉토 회색 코트] RECTO 다크 멜란지 더블 코트 + 그레이 브이넥 + 흰 티(빼 입기) + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
-   "why": "1번에서 아우터만 RECTO 다크 멜란지 그레이 더블 코트로(12/28 사용자). 그레이 코트·그레이 니트 톤온톤이라 블랙 코트보다 부드럽고, 바지는 코트보다 어두운 블랙이라 아래가 정리돼요.",
+   "title": "[1-A] 1번 + 타임옴므 다크그레이 캐시미어 머플러",
+   "why": "1번 그대로에 다크그레이 캐시미어 머플러만 한 번 둘렀어요. 블랙 코트와 그레이 니트 사이를 머플러가 이어 줘서 톤이 자연스럽고, 밤 귀가길 체감 -5°도 막아 줘요. 실내에선 풀어 두면 1번과 같아요.",
    "items": [
     {
-     "id": "outer-024",
+     "id": "outer-066",
      "note": "앞을 열고. 운전할 땐 벗어 두세요"
     },
     {
@@ -125,18 +125,22 @@
     {
      "id": "acc-008",
      "note": "실버 사각 시계"
+    },
+    {
+     "id": "acc-011",
+     "note": "밖에서만 한 번 둘러요(체감 -5°)"
     }
    ],
-   "draw": "an oversized dark melange grey double-breasted long wool coat (dropped shoulders, below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch; a dark charcoal grey cashmere scarf with fringed ends draped loosely once around the neck, ends hanging down the front over the open coat (white tee and V-neck still visible).",
    "ref": {
     "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
     "map": [
      {
       "part": "아우터",
       "ref": "오버사이즈 블랙 롱코트",
-      "mine": "RECTO 다크 멜란지 더블 코트",
-      "status": "바꿈",
-      "why": "사용자 요청으로 회색 코트 비교"
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "상의",
@@ -165,72 +169,73 @@
   },
   {
    "for": "데이트",
-   "title": "RECTO 멜란지 더블 코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
-   "why": "보내 주신 사진 착장을 옷장 옷으로 그대로 옮겼어요: 네이비 브이넥 안에 흰 티를 V 사이로 보이게, 연청 와이드 데님(사용자: 조금 더 와이드하게), 블랙 더비. 겉은 그레이 멜란지 롱코트로 부드럽게 감쌌어요.",
+   "title": "[1-B] 1번에서 바지·신발만: 어나더 오피스 다크 차콜 투턱 + HARUTA 블랙 페니 로퍼",
+   "why": "1번의 위(블랙 코트·그레이 브이넥·흰 티)는 그대로, 바지를 블랙 와이드보다 살짝 밝은 다크 차콜 투턱으로, 신발을 페니 로퍼로 바꿔 더 가볍고 단정하게 했어요. 비스트로 저녁에 어울리는 쪽이에요.",
    "items": [
     {
-     "id": "outer-024",
+     "id": "outer-066",
      "note": "앞을 열고. 운전할 땐 벗어 두세요"
     },
     {
-     "id": "top-033",
-     "note": "네이비 브이넥, 바지 밖으로"
+     "id": "top-124",
+     "note": "바지 밖으로 빼서 입기(넣지 않음)"
     },
     {
      "id": "top-070",
-     "note": "V 사이로 흰 티가 보이게"
+     "note": "브이넥 사이로 흰 티가 살짝 보이게"
     },
     {
-     "id": "bottom-025",
-     "note": "라이트블루 와이드"
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱"
     },
     {
-     "id": "shoes-029",
-     "note": "킨치 블랙 더비"
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
     },
     {
      "id": "acc-008",
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "an oversized dark melange grey double-breasted long wool coat worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue WIDE-leg jeans: roomy relaxed wide straight leg with plenty of room from thigh to hem (clearly wider than regular straight jeans), long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; very dark neutral charcoal two-pleat wide trousers, full length with hems resting on the shoes; black leather penny loafers with a slim sole, a sliver of black socks showing; a small silver square watch.",
    "ref": {
-    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
     "map": [
      {
       "part": "아우터",
-      "ref": "(사진엔 없음, 실내 착장)",
-      "mine": "RECTO 다크 멜란지 더블 코트",
-      "status": "바꿈",
-      "why": "체감 -5°라 롱코트 추가"
+      "ref": "오버사이즈 블랙 롱코트",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "상의",
-      "ref": "네이비 브이넥 + 흰 티",
-      "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
+      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "mine": "유니온블루 그레이 브이넥",
       "status": "같음",
-      "why": ""
+      "why": "데이트라 얼굴 가까이를 밝게"
      },
      {
       "part": "하의",
-      "ref": "라이트블루 데님",
-      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
-      "status": "같음",
-      "why": ""
+      "ref": "블랙 와이드 슬랙스",
+      "mine": "어나더 오피스 다크 차콜 투턱",
+      "status": "바꿈",
+      "why": "1번 변형: 바지 톤 살짝 밝게"
      },
      {
       "part": "신발",
       "ref": "블랙 더비",
-      "mine": "킨치 블랙 더비",
-      "status": "같음",
-      "why": ""
+      "mine": "HARUTA 블랙 페니 로퍼",
+      "status": "바꿈",
+      "why": "1번 변형: 로퍼로 가볍게"
      }
     ]
-   }
+   },
+   "compare": true
   },
   {
    "for": "데이트",
-   "title": "[6번 + 아미 블랙 코트] AMI 블랙 롱코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
+   "title": "AMI 블랙 롱코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 + 킨치 블랙 더비",
    "why": "6번에서 아우터만 AMI 블랙 오버핏 롱코트로(12/28 사용자). 블랙 코트가 연청을 더 또렷하게 띄워서 대비가 선명하고, 멜란지 코트보다 도시적인 느낌이에요.",
    "items": [
     {
@@ -275,6 +280,142 @@
       "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
       "status": "같음",
       "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "라이트블루 데님",
+      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   },
+   "compare": true
+  },
+  {
+   "for": "데이트",
+   "title": "[4-A] 4번 + HARUTA 블랙 페니 로퍼 + 타임옴므 머플러",
+   "why": "4번(블랙 코트·네이비 브이넥·흰 티·연청 와이드)에서 더비를 페니 로퍼로 바꾸고 다크그레이 머플러를 더했어요. 로퍼가 연청을 더 가볍게 보이게 하고, 머플러가 블랙 코트와 연청 사이 대비를 부드럽게 해 줘요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥, 바지 밖으로"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로 흰 티가 보이게"
+    },
+    {
+     "id": "bottom-025",
+     "note": "라이트블루 와이드"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    },
+    {
+     "id": "acc-011",
+     "note": "밖에서만 한 번 둘러요(체감 -5°)"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue WIDE-leg jeans: roomy relaxed wide straight leg with plenty of room from thigh to hem (clearly wider than regular straight jeans), long, hems slightly stacking on the shoes; black leather penny loafers with a slim sole, a sliver of black socks showing; a small silver square watch; a dark charcoal grey cashmere scarf with fringed ends draped loosely once around the neck, ends hanging down the front over the open coat (white tee and V-neck still visible).",
+   "ref": {
+    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(사진엔 없음, 실내 착장)",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가, 사용자 요청으로 블랙 코트 비교"
+     },
+     {
+      "part": "상의",
+      "ref": "네이비 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "라이트블루 데님",
+      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "HARUTA 블랙 페니 로퍼",
+      "status": "바꿈",
+      "why": "4번 변형: 로퍼로 가볍게"
+     }
+    ]
+   },
+   "compare": true
+  },
+  {
+   "for": "데이트",
+   "title": "[4-B] 4번에서 니트만: 유니온블루 그레이 브이넥",
+   "why": "4번에서 네이비 니트만 1번의 그레이 브이넥으로 바꿨어요. 블랙·그레이·연청으로 색이 더 무채색에 가깝고, 그레이 니트와 연청이 부드럽게 이어져요. 1번과 4번의 중간이에요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "앞을 열고. 운전할 땐 벗어 두세요"
+    },
+    {
+     "id": "top-124",
+     "note": "그레이 브이넥, 바지 밖으로"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로 흰 티가 보이게"
+    },
+    {
+     "id": "bottom-025",
+     "note": "라이트블루 와이드"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 사각 시계"
+    }
+   ],
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a fitted-relaxed soft melange grey cashmere-wool V-neck sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue WIDE-leg jeans: roomy relaxed wide straight leg with plenty of room from thigh to hem (clearly wider than regular straight jeans), long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "ref": {
+    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "(사진엔 없음, 실내 착장)",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가, 사용자 요청으로 블랙 코트 비교"
+     },
+     {
+      "part": "상의",
+      "ref": "네이비 브이넥 + 흰 티",
+      "mine": "유니온블루 그레이 브이넥 + ZAVANAS 화이트 티",
+      "status": "바꿈",
+      "why": "4번 변형: 니트를 그레이로"
      },
      {
       "part": "하의",
