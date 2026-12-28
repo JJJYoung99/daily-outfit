@@ -34,7 +34,7 @@
   {
    "pick": true,
    "for": "데이트",
-   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥(빼 입기) + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
+   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥 + 흰 티(빼 입기) + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
    "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 공식(오버사이즈 블랙 롱코트 + 니트 한 장 + 블랙 와이드 슬랙스 + 블랙 더비). 니트는 바지에 넣지 않고 밖으로 빼서 힘을 뺐어요(12/28 사용자). 코트를 벗으면 멜란지 그레이 브이넥이 블랙 사이에서 얼굴을 밝혀 줘요.",
    "items": [
     {
@@ -44,6 +44,10 @@
     {
      "id": "top-124",
      "note": "바지 밖으로 빼서 입기(넣지 않음)"
+    },
+    {
+     "id": "top-070",
+     "note": "브이넥 사이로 흰 티가 살짝 보이게"
     },
     {
      "id": "bottom-027",
@@ -58,7 +62,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY (bare neck inside the V, NO t-shirt or shirt underneath), worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
     "map": [
@@ -221,7 +225,7 @@
   },
   {
    "for": "데이트",
-   "title": "[1번 변형] AMI 블랙 롱코트 + 그레이 브이넥 + siiido 딥 인디고 생지 커브드 청바지 + 킨치 블랙 더비",
+   "title": "[1번 변형] AMI 블랙 롱코트 + 그레이 브이넥 + 흰 티 + siiido 딥 인디고 생지 커브드 청바지 + 킨치 블랙 더비",
    "why": "상의·아우터 고정 비교(12/28 사용자 요청). 코트·니트는 그대로 두고 바지만 거의 검정에 가까운 생지 데님으로. 슬랙스보다 힘을 빼서 카페-식사 데이트에 편안해 보여요. siiido 공식 코디도 생지 + 블랙 더비예요.",
    "items": [
     {
@@ -231,6 +235,10 @@
     {
      "id": "top-124",
      "note": "니트 한 장"
+    },
+    {
+     "id": "top-070",
+     "note": "브이넥 사이로 흰 티가 살짝 보이게"
     },
     {
      "id": "bottom-022",
@@ -245,7 +253,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY, bare neck inside the V, NO t-shirt or shirt underneath, relaxed, untucked; extremely dark blue-black raw denim jeans with a curved barrel wide leg, no fading, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, relaxed, untucked; extremely dark blue-black raw denim jeans with a curved barrel wide leg, no fading, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀) — 상의·아우터 고정, 바지만 변형",
     "map": [
@@ -282,7 +290,7 @@
   },
   {
    "for": "데이트",
-   "title": "[밝은 바지] AMI 블랙 롱코트 + 그레이 브이넥 + WOOYOUNGMI 라이트블루 와이드 청바지 + 킨치 블랙 더비",
+   "title": "[밝은 바지] AMI 블랙 롱코트 + 그레이 브이넥 + 흰 티 + WOOYOUNGMI 라이트블루 와이드 청바지 + 킨치 블랙 더비",
    "why": "아미 코트 코디에서 바지만 밝게(12/28 사용자). 블랙 코트·블랙 더비 사이에 라이트블루 데님이 들어가 무게가 확 가벼워지고, 그레이 니트와 연한 데님이 부드럽게 이어져요. 보내 주신 사진처럼 '단정한 니트 + 연청 + 더비'의 느좋남 공식이에요.",
    "items": [
     {
@@ -292,6 +300,10 @@
     {
      "id": "top-124",
      "note": "바지 밖으로 빼서"
+    },
+    {
+     "id": "top-070",
+     "note": "브이넥 사이로 흰 티가 살짝 보이게"
     },
     {
      "id": "bottom-025",
@@ -306,7 +318,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY (bare neck inside the V, no t-shirt), worn OUT over the trousers, not tucked; LIGHT-WASH pale blue wide straight-leg jeans, full length, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater with a plain white t-shirt neckline visible inside the V, worn OUT over the trousers, not tucked; LIGHT-WASH pale blue wide straight-leg jeans, full length, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 블랙 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
@@ -322,7 +334,7 @@
       "ref": "블랙 브이넥 + 흰 티",
       "mine": "유니온블루 그레이 브이넥",
       "status": "바꿈",
-      "why": "아미 코트 코디의 그레이 니트 유지(사용자 요청)"
+      "why": "아미 코트 코디의 그레이 니트 유지(사용자 요청), 흰 티는 사진처럼"
      },
      {
       "part": "하의",
@@ -343,16 +355,16 @@
   },
   {
    "for": "데이트",
-   "title": "[사진 그대로] RECTO 멜란지 더블 코트 + ART IF ACTS 블랙 브이넥 + 흰 티 + TOFFEE 라이트블루 스트레이트 + 킨치 블랙 더비",
-   "why": "보내 주신 사진 착장을 옷장 옷으로 그대로 옮겼어요: 블랙 브이넥 안에 흰 티를 V 사이로 보이게, 연청 스트레이트 데님, 블랙 더비. 겉은 블랙 코트에 흰 티가 붙으면 대비가 세서 그레이 멜란지 롱코트로 부드럽게 감쌌어요.",
+   "title": "[사진 그대로] RECTO 멜란지 더블 코트 + ART IF ACTS 네이비 브이넥 + 흰 티 + TOFFEE 라이트블루 스트레이트 + 킨치 블랙 더비",
+   "why": "보내 주신 사진 착장을 옷장 옷으로 그대로 옮겼어요: 네이비 브이넥 안에 흰 티를 V 사이로 보이게, 연청 스트레이트 데님, 블랙 더비. 겉은 그레이 멜란지 롱코트로 부드럽게 감쌌어요.",
    "items": [
     {
      "id": "outer-024",
      "note": "앞을 열고. 운전할 땐 벗어 두세요"
     },
     {
-     "id": "top-032",
-     "note": "블랙 브이넥, 바지 밖으로"
+     "id": "top-033",
+     "note": "네이비 브이넥, 바지 밖으로"
     },
     {
      "id": "top-070",
@@ -371,9 +383,9 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "an oversized dark melange grey double-breasted long wool coat worn OPEN; under it a fitted-relaxed plain black V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue straight-leg jeans, long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "an oversized dark melange grey double-breasted long wool coat worn OPEN; under it a fitted-relaxed plain dark NAVY V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue straight-leg jeans, long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
-    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 블랙 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
+    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 네이비 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
      {
       "part": "아우터",
@@ -384,8 +396,8 @@
      },
      {
       "part": "상의",
-      "ref": "블랙 브이넥 + 흰 티",
-      "mine": "ART IF ACTS 블랙 브이넥 + ZAVANAS 화이트 티",
+      "ref": "네이비 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티",
       "status": "같음",
       "why": ""
      },

@@ -123,7 +123,10 @@ def combo_problems(items):
                 bad.append(f'네이비·아이보리 대비 X: {o["name"]} + {bottom["name"]}')
             if o["id"] == "outer-029" and bottom["color"] in {"black", "teal", "bluegreen"}:
                 bad.append(f'브라운 무스탕 + 블랙·청록 하의 X: {bottom["name"]}')
-        if o["color"] == "black" and any(t["color"] in LIGHTS for t in tops):
+        # 니트 안에 받쳐 V 사이로만 보이는 흰 티는 괜찮다(2026-12-28 사용자: "흰티는 그대로 둬야지")
+        light = [t for t in tops if t["color"] in LIGHTS]
+        peek = light and all(t["sub"] in THIN_SUBS for t in light) and any(t["color"] not in LIGHTS and t["sub"] == "knit" for t in tops)
+        if o["color"] == "black" and light and not peek:
             bad.append(f'블랙 아우터 안에 밝은 이너 X(차콜·그레이 아우터로): {o["name"]}')
     for t in tops:
         if t.get("no_layer_inside") and len(tops) > 1:
