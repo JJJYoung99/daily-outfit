@@ -724,6 +724,12 @@ FAV_JS = r"""
       d.appendChild(b); art.appendChild(fig); art.appendChild(d); box.appendChild(art);
     });
   }
+  // 따로 보관한 코디도 저장 취소: 이 브라우저에서 숨긴다(2026-12-28 사용자: 저장 취소 버튼이 없음)
+  var HK='hiddenFavs', hid; try{ hid=JSON.parse(localStorage.getItem(HK))||[]; }catch(e){ hid=[]; }
+  document.querySelectorAll('[data-fav]').forEach(function(a){ if(hid.indexOf(a.getAttribute('data-fav'))>=0) a.remove(); });
+  document.querySelectorAll('[data-unfav]').forEach(function(b){ b.addEventListener('click', function(){
+    var id=b.getAttribute('data-unfav'); hid.push(id); try{ localStorage.setItem(HK, JSON.stringify(hid)); }catch(e){}
+    var a=b.closest('[data-fav]'); if(a) a.remove(); }); });
   fetch('charmap.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(m){window.CHARMAP=m;}).catch(function(){}).then(draw);
 })();
 """
@@ -786,10 +792,11 @@ def build_favorites():
                 dst.write_bytes((ITEMS / f"{c['id']}.jpg").read_bytes())
             rows += (f'<li><img class="thumb" src="items/{c["id"]}.jpg" alt="" loading="lazy"><div>'
                      f'<span class="part">{e(c.get("acloset_cat") or PART[c["cat"]])}</span><strong>{e(c["name"])}</strong></div></li>')
-        cards += (f'<article class="outfit main"><figure><img src="fav/{v["id"]}.jpg" alt="{e(v["title"])} 코디" loading="lazy"></figure>'
+        cards += (f'<article class="outfit main" data-fav="{e(v["id"])}"><figure><img src="fav/{v["id"]}.jpg" alt="{e(v["title"])} 코디" loading="lazy"></figure>'
                   f'<div class="desc"><div class="otitle"><span class="badge">저장</span><h3>{e(v["title"])}</h3></div>'
                   f'<p class="note">{e(fmt_date(v["date"], v["weekday"]))} · {e(v.get("weather"))} · {e(v.get("tpo"))}</p>'
-                  f'<p class="why">{e(v["why"])}</p><ul class="items">{rows}</ul></div></article>')
+                  f'<p class="why">{e(v["why"])}</p><ul class="items">{rows}</ul>'
+                  f'<button class="save" type="button" data-unfav="{e(v["id"])}">저장 취소</button></div></article>')
     if not cards:
         cards = '<p class="note">아직 저장한 코디가 없어요.</p>'
     (DOCS / "favorites.html").write_text(f"""<!doctype html>

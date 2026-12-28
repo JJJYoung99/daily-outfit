@@ -34,8 +34,8 @@
   {
    "pick": true,
    "for": "데이트",
-   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥 + BEGIN 차콜 스트라이프 와이드 + 킨치 블랙 더비",
-   "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 공식(오버사이즈 블랙 롱코트 + 니트 한 장 + 블랙 와이드 슬랙스 + 블랙 더비)에서 바지만 차콜 스트라이프로 바꿨어요(12/28 사용자 요청). 새로 들인 AMI 오버핏 롱코트가 실루엣을 만들고, 코트를 벗으면 멜란지 그레이 브이넥이 블랙·차콜 사이에서 얼굴을 밝혀 주고, 스트라이프 세로줄이 다리를 길어 보이게 해요. 포인트는 그레이 니트 한 곳, 신발은 좋아하시는 킨치 더비예요.",
+   "title": "AMI 블랙 더블 롱 코트 + 유니온블루 그레이 캐시미어울 브이넥(빼 입기) + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
+   "why": "레퍼런스: 웹툰 「시든 꽃에 눈물을」 범태하 공식(오버사이즈 블랙 롱코트 + 니트 한 장 + 블랙 와이드 슬랙스 + 블랙 더비). 니트는 바지에 넣지 않고 밖으로 빼서 힘을 뺐어요(12/28 사용자). 코트를 벗으면 멜란지 그레이 브이넥이 블랙 사이에서 얼굴을 밝혀 줘요.",
    "items": [
     {
      "id": "outer-066",
@@ -43,11 +43,11 @@
     },
     {
      "id": "top-124",
-     "note": "실내 메인, 바지 위로 자연스럽게"
+     "note": "바지 밖으로 빼서 입기(넣지 않음)"
     },
     {
-     "id": "bottom-043",
-     "note": "차콜 스트라이프 와이드"
+     "id": "bottom-027",
+     "note": "블랙 와이드"
     },
     {
      "id": "shoes-029",
@@ -58,7 +58,7 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater, relaxed, untucked, no shirt showing; charcoal grey pinstripe wide-leg trousers with volume, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY (bare neck inside the V, NO t-shirt or shirt underneath), worn OUT over the trousers: the sweater hem hangs loose and covers the waistband and hips, NOT tucked in, NO waistband or pleats visible; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
     "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀)",
     "map": [
@@ -79,9 +79,9 @@
      {
       "part": "하의",
       "ref": "블랙 와이드 슬랙스",
-      "mine": "BEGIN 차콜 스트라이프",
-      "status": "바꿈",
-      "why": "사용자 요청(12/28)으로 스트라이프"
+      "mine": "SONGZIO 블랙 와이드",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "신발",
@@ -95,8 +95,8 @@
   },
   {
    "for": "데이트",
-   "title": "RECTO 블랙 발마칸 + ART IF ACTS 블랙 브이넥 + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
-   "why": "12/19에 저장하신 '블랙 발마칸 + 블랙 니트 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비'를 바탕으로 했어요. 레퍼런스는 인스타그램 solito(Dgo9-k5kgHy, 차콜 핀스트라이프 와이드 + 블랙 더비)와 웹툰 범태하(블랙 롱코트 + 블랙 이너)예요. 니트는 최근에 입은 블랙 라운드 대신 블랙 브이넥, 바지는 스트라이프를 1번에 넘기고 SONGZIO 블랙 와이드로 바꿔 올블랙으로 갔어요.",
+   "title": "RECTO 블랙 발마칸 + ART IF ACTS 블랙 브이넥 + BEGIN 차콜 스트라이프 와이드 + 킨치 블랙 더비",
+   "why": "12/19에 저장하신 '블랙 발마칸 + 블랙 니트 + 차콜 핀스트라이프 볼륨 팬츠 + 블랙 더비'를 바탕으로 했어요. 레퍼런스는 인스타그램 solito(Dgo9-k5kgHy, 차콜 핀스트라이프 와이드 + 블랙 더비)와 웹툰 범태하(블랙 롱코트 + 블랙 이너)예요. 니트만 최근에 입은 블랙 라운드 대신 블랙 브이넥으로 바꿨어요. 위가 블랙이라 스트라이프 세로줄이 또렷하게 살아요.",
    "items": [
     {
      "id": "outer-026",
@@ -107,8 +107,8 @@
      "note": "블랙 브이넥"
     },
     {
-     "id": "bottom-027",
-     "note": "블랙 와이드"
+     "id": "bottom-043",
+     "note": "차콜 스트라이프 와이드"
     },
     {
      "id": "shoes-029",
@@ -119,7 +119,7 @@
      "note": "실버 반지"
     }
    ],
-   "draw": "a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN; under it a plain black V-neck knit sweater, no shirt showing; black wide-leg trousers, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole.",
+   "draw": "a roomy black wool balmacaan long coat (small turn-down collar, no lapels, below the knee) worn OPEN; under it a plain black V-neck knit sweater, no shirt showing; charcoal grey pinstripe wide-leg trousers with volume, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole.",
    "ref": {
     "src": "사용자 저장 코디 12/19 + 인스타그램 solito Dgo9-k5kgHy + 웹툰 범태하",
     "map": [
@@ -140,9 +140,9 @@
      {
       "part": "하의",
       "ref": "차콜 핀스트라이프 와이드",
-      "mine": "SONGZIO 블랙 와이드",
-      "status": "바꿈",
-      "why": "스트라이프는 1번 코디로 옮김(12/28)"
+      "mine": "BEGIN 차콜 스트라이프",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "신발",
@@ -282,8 +282,8 @@
   },
   {
    "for": "데이트",
-   "title": "[1번 변형] AMI 블랙 롱코트 + 그레이 브이넥 + MASION MINED 다크그린 벨벳 긴바지 + 킨치 블랙 더비",
-   "why": "상의·아우터 고정 비교(12/28 사용자 요청). 바지만 거의 검정에 가까운 다크그린 벨벳으로. 멀리선 블랙, 가까이선 광택과 색이 보여서 저녁 식당 조명에서 분위기가 나요. 보온도 가장 좋아요(체감 -5°).",
+   "title": "[밝은 바지] AMI 블랙 롱코트 + 그레이 브이넥 + WOOYOUNGMI 라이트블루 와이드 청바지 + 킨치 블랙 더비",
+   "why": "아미 코트 코디에서 바지만 밝게(12/28 사용자). 블랙 코트·블랙 더비 사이에 라이트블루 데님이 들어가 무게가 확 가벼워지고, 그레이 니트와 연한 데님이 부드럽게 이어져요. 보내 주신 사진처럼 '단정한 니트 + 연청 + 더비'의 느좋남 공식이에요.",
    "items": [
     {
      "id": "outer-066",
@@ -291,11 +291,11 @@
     },
     {
      "id": "top-124",
-     "note": "니트 한 장"
+     "note": "바지 밖으로 빼서"
     },
     {
-     "id": "bottom-012",
-     "note": "다크그린 벨벳 와이드"
+     "id": "bottom-025",
+     "note": "라이트블루 와이드"
     },
     {
      "id": "shoes-029",
@@ -306,30 +306,30 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY, bare neck inside the V, NO t-shirt or shirt underneath, relaxed, untucked; very dark bottle-green velvet wide straight trousers, almost black-green with a soft sheen, full length with hems resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY (bare neck inside the V, no t-shirt), worn OUT over the trousers, not tucked; LIGHT-WASH pale blue wide straight-leg jeans, full length, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
-    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀) — 상의·아우터 고정, 바지만 변형",
+    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 블랙 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
      {
       "part": "아우터",
-      "ref": "오버사이즈 블랙 롱코트",
+      "ref": "(사진엔 없음, 실내 착장)",
       "mine": "AMI 블랙 더블 롱 코지 코트",
-      "status": "같음",
-      "why": ""
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가"
      },
      {
       "part": "상의",
-      "ref": "니트 한 장(블랙·차콜·그레이)",
+      "ref": "블랙 브이넥 + 흰 티",
       "mine": "유니온블루 그레이 브이넥",
-      "status": "같음",
-      "why": ""
+      "status": "바꿈",
+      "why": "아미 코트 코디의 그레이 니트 유지(사용자 요청)"
      },
      {
       "part": "하의",
-      "ref": "블랙 와이드 슬랙스",
-      "mine": "MASION MINED 다크그린 벨벳 긴바지",
-      "status": "바꿈",
-      "why": "바지 비교용 변형(사용자 요청)"
+      "ref": "라이트블루 와이드 데님",
+      "mine": "WOOYOUNGMI 라이트블루 와이드 청바지",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "신발",
@@ -343,20 +343,24 @@
   },
   {
    "for": "데이트",
-   "title": "[1번 변형] AMI 블랙 롱코트 + 그레이 브이넥 + SOLID HOMME 블랙 테이퍼드 정장바지 + 킨치 블랙 더비",
-   "why": "상의·아우터 고정 비교(12/28 사용자 요청). 바지를 블랙 와이드보다 슬림한 스트레이트로. 롱코트가 오버핏이라 아래를 좁히면 Y자 실루엣이 돼서 더 단정하고 키가 커 보여요.",
+   "title": "[사진 그대로] RECTO 멜란지 더블 코트 + ART IF ACTS 블랙 브이넥 + 흰 티 + TOFFEE 라이트블루 스트레이트 + 킨치 블랙 더비",
+   "why": "보내 주신 사진 착장을 옷장 옷으로 그대로 옮겼어요: 블랙 브이넥 안에 흰 티를 V 사이로 보이게, 연청 스트레이트 데님, 블랙 더비. 겉은 블랙 코트에 흰 티가 붙으면 대비가 세서 그레이 멜란지 롱코트로 부드럽게 감쌌어요.",
    "items": [
     {
-     "id": "outer-066",
+     "id": "outer-024",
      "note": "앞을 열고. 운전할 땐 벗어 두세요"
     },
     {
-     "id": "top-124",
-     "note": "니트 한 장"
+     "id": "top-032",
+     "note": "블랙 브이넥, 바지 밖으로"
     },
     {
-     "id": "bottom-042",
-     "note": "블랙 슬림 스트레이트"
+     "id": "top-070",
+     "note": "V 사이로 흰 티가 보이게"
+    },
+    {
+     "id": "bottom-023",
+     "note": "라이트블루 스트레이트"
     },
     {
      "id": "shoes-029",
@@ -367,30 +371,30 @@
      "note": "실버 사각 시계"
     }
    ],
-   "draw": "a VERY oversized black wool double-breasted long coat (deeply dropped shoulders, roomy boxy body, hem below the knee) worn OPEN; under it a soft melange grey cashmere-wool V-neck sweater ONLY, bare neck inside the V, NO t-shirt or shirt underneath, relaxed, untucked; black wool slim-straight trousers, gently tapered (not skinny), hem covering the ankle bone and resting on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
+   "draw": "an oversized dark melange grey double-breasted long wool coat worn OPEN; under it a fitted-relaxed plain black V-neck knit sweater with a white t-shirt clearly visible inside the V, sweater worn out over the jeans; LIGHT-WASH pale blue straight-leg jeans, long, hems slightly stacking on the shoes; black glossy waxed-leather plain-toe derby shoes with a slightly wrinkled worn-in look and a chunky black rubber sole; a small silver square watch.",
    "ref": {
-    "src": "웹툰 「시든 꽃에 눈물을」 범태하 공식(ROUTINE 기본 틀) — 상의·아우터 고정, 바지만 변형",
+    "src": "유튜브 쇼츠 캡처(사용자가 12/28 보낸 사진: 블랙 브이넥 + 흰 티 + 라이트블루 와이드 데님 + 블랙 더비)",
     "map": [
      {
       "part": "아우터",
-      "ref": "오버사이즈 블랙 롱코트",
-      "mine": "AMI 블랙 더블 롱 코지 코트",
-      "status": "같음",
-      "why": ""
+      "ref": "(사진엔 없음, 실내 착장)",
+      "mine": "RECTO 다크 멜란지 더블 코트",
+      "status": "바꿈",
+      "why": "체감 -5°라 롱코트 추가"
      },
      {
       "part": "상의",
-      "ref": "니트 한 장(블랙·차콜·그레이)",
-      "mine": "유니온블루 그레이 브이넥",
+      "ref": "블랙 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 블랙 브이넥 + ZAVANAS 화이트 티",
       "status": "같음",
       "why": ""
      },
      {
       "part": "하의",
-      "ref": "블랙 와이드 슬랙스",
-      "mine": "SOLID HOMME 블랙 테이퍼드 정장바지",
-      "status": "바꿈",
-      "why": "바지 비교용 변형(사용자 요청)"
+      "ref": "라이트블루 데님",
+      "mine": "TOFFEE 라이트블루 스트레이트 청바지",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "신발",
