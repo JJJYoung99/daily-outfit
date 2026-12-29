@@ -42,7 +42,76 @@
  },
  "outfits": [
   {
-   "pick": true,
+   "for": "소개팅",
+   "title": "IN SILENCE 블랙 싱글 롱코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + 킨치 더비 + 머플러",
+   "why": "어제 4-C(네이비 브이넥 + 흰 티 + 블루 와이드 + 더비 + 머플러)에서 코트만 IN SILENCE 블랙 싱글로 바꿨어요. 소개팅이 취소돼도 출근룩으로 그대로 괜찮아요.",
+   "items": [
+    {
+     "id": "outer-025",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥"
+    },
+    {
+     "id": "top-080",
+     "note": "V 사이로"
+    },
+    {
+     "id": "bottom-005",
+     "note": "라이트블루 와이드, 밑단 한 번 접어"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 더비"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized black wool single-breasted long coat with notched lapels (below the knee, roomy) worn OPEN; a very dark navy V-neck sweater, untucked, with a white t-shirt neckline peeking in the V; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed leather plain-toe derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat; a small silver square watch.",
+   "ref": {
+    "src": "사용자가 고른 12/28 1-A·4번 공식(블랙 롱코트 + 브이넥 + V 사이 흰 티 + 와이드 + 더비 + 머플러) — 인스타 happy_guy_jungho·esosyfashion 레퍼런스",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "IN SILENCE 블랙 싱글 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "브이넥 + 흰 티",
+      "mine": "네이비 브이넥 + 흰 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "와이드",
+      "mine": "쿠어 라이트블루 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   },
+   "pick": true
+  },
+  {
    "for": "소개팅",
    "title": "RECTO 블랙 발마칸 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + GLW 블랙 와이드 청바지 + 킨치 더비 + 머플러",
    "why": "어제 고르신 1-A·4번 공식(블랙 롱코트 + 브이넥 사이 흰 티 + 와이드 + 더비 + 머플러) 그대로예요. 어제 입은 옷은 겹치지 않게 코트는 RECTO 발마칸, 바지는 블랙 와이드 청바지로 바꿨어요. 니트 한 장이라 출근에도 편해요.",
@@ -109,7 +178,8 @@
       "why": ""
      }
     ]
-   }
+   },
+   "compare": true
   },
   {
    "for": "소개팅",
@@ -171,76 +241,6 @@
       "part": "신발",
       "ref": "블랙 더비",
       "mine": "HARUTA 로퍼",
-      "status": "같음",
-      "why": ""
-     }
-    ]
-   }
-  },
-  {
-   "for": "소개팅",
-   "compare": true,
-   "title": "IN SILENCE 블랙 싱글 롱코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + 킨치 더비 + 머플러",
-   "why": "어제 4-C(네이비 브이넥 + 흰 티 + 블루 와이드 + 더비 + 머플러)에서 코트만 IN SILENCE 블랙 싱글로 바꿨어요.",
-   "items": [
-    {
-     "id": "outer-025",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-033",
-     "note": "네이비 브이넥"
-    },
-    {
-     "id": "top-080",
-     "note": "V 사이로"
-    },
-    {
-     "id": "bottom-005",
-     "note": "라이트블루 와이드, 밑단 한 번 접어"
-    },
-    {
-     "id": "shoes-029",
-     "note": "킨치 더비"
-    },
-    {
-     "id": "acc-011",
-     "note": "머플러"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
-    }
-   ],
-   "draw": "an oversized black wool single-breasted long coat with notched lapels (below the knee, roomy) worn OPEN; a very dark navy V-neck sweater, untucked, with a white t-shirt neckline peeking in the V; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed leather plain-toe derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat; a small silver square watch.",
-   "ref": {
-    "src": "사용자가 고른 12/28 1-A·4번 공식(블랙 롱코트 + 브이넥 + V 사이 흰 티 + 와이드 + 더비 + 머플러) — 인스타 happy_guy_jungho·esosyfashion 레퍼런스",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "블랙 롱코트",
-      "mine": "IN SILENCE 블랙 싱글 코트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "브이넥 + 흰 티",
-      "mine": "네이비 브이넥 + 흰 티",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "와이드",
-      "mine": "쿠어 라이트블루 와이드",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "블랙 더비",
-      "mine": "킨치 더비",
       "status": "같음",
       "why": ""
      }
