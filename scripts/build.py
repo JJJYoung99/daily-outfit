@@ -888,6 +888,11 @@ def build():
     _today = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).strftime("%Y-%m-%d")
     _future = [d for d in days if d["date"] > _today]
     _front = _future[-1] if _future else days[0]
+    # 18시 전에는 오늘 코디가 첫 화면(2026-12-29 사용자: 아침에 내일 코디가 떠서 "오늘 거 없다"고 봄)
+    _now_h = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).hour
+    _todays = [d for d in days if d["date"] == _today]
+    if _todays and _now_h < 18:
+        _front = _todays[0]
     (DOCS / "index.html").write_text(render(_front, [d for d in days if d is not _front][:12], ""), encoding="utf-8")
     build_style()
     build_favorites()

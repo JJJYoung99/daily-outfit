@@ -13,7 +13,6 @@
     "acloset_cat": "니트",
     "casual_only": true,
     "comfort": "low",
-    "exclude": "on_hold",
     "detail": "slightly faded soft black (a touch lighter than jet black) mock-neck knit with a taller ribbed neck, slightly thick smooth mid-gauge, relaxed casual feel, holds its shape, with slits (cut-outs) at the side hem"
   },
   {
@@ -55,8 +54,7 @@
     "warmth": 2,
     "desc": "라이트그레이 크루넥 니트. 얇고 몸에 붙어 촤르르 흘러내리는 핏이라 단독 착용은 안 어울림(사용자 확인 2026-12-17) — 쓸 때는 셔츠·재킷 안 이너로만",
     "brand": "더니트컴퍼니",
-    "acloset_cat": "니트",
-    "low_priority": true
+    "acloset_cat": "니트"
   },
   {
     "id": "top-005",
@@ -159,8 +157,7 @@
     "desc": "블랙 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "plain black tee",
-    "low_priority": true
+    "detail": "plain black tee"
   },
   {
     "id": "top-012",
@@ -216,7 +213,6 @@
     "desc": "차콜 NYC 후디",
     "brand": "",
     "acloset_cat": "후드",
-    "low_priority": true,
     "detail": "washed charcoal hoodie with cream NYC varsity lettering"
   },
   {
@@ -287,8 +283,7 @@
     "desc": "블랙 케이블 니트 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "니트",
-    "no_layer_inside": true,
-    "low_priority": true
+    "no_layer_inside": true
   },
   {
     "id": "top-021",
@@ -317,8 +312,7 @@
     "brand": "TONYWACK",
     "acloset_cat": "가디건",
     "no_layer_inside": true,
-    "detail": "burnt olive (khaki-olive) crew-neck cardigan in baby alpaca-merino blend, short length, ribbed edges, off-center boutonniere button at upper chest, dark buttons",
-    "low_priority": true
+    "detail": "burnt olive (khaki-olive) crew-neck cardigan in baby alpaca-merino blend, short length, ribbed edges, off-center boutonniere button at upper chest, dark buttons"
   },
   {
     "id": "top-023",
@@ -390,8 +384,7 @@
     "brand": "",
     "acloset_cat": "니트",
     "casual_only": true,
-    "comfort": "low",
-    "exclude": "on_hold"
+    "comfort": "low"
   },
   {
     "id": "top-028",
@@ -406,8 +399,7 @@
     "brand": "",
     "acloset_cat": "니트",
     "casual_only": true,
-    "comfort": "low",
-    "exclude": "on_hold"
+    "comfort": "low"
   },
   {
     "id": "top-029",
@@ -434,8 +426,7 @@
     "warmth": 2,
     "desc": "차콜 폴로 니트, 사이즈 3이라 몸에 붙는 핏(사용자 확인 12/8·12/17). 입으면 출근룩 느낌 — 약속·주력 코디 메인 X",
     "brand": "POTTERY",
-    "acloset_cat": "니트",
-    "low_priority": true
+    "acloset_cat": "니트"
   },
   {
     "id": "top-031",
@@ -450,7 +441,6 @@
     "brand": "ZARA",
     "acloset_cat": "니트",
     "casual_only": true,
-    "low_priority": true,
     "detail": "thick chunky dark grey marled crewneck sweater with a thick ribbed neckline, slightly rough pilling yarn, casual look"
   },
   {
@@ -493,8 +483,7 @@
     "desc": "그레이 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "medium grey tee",
-    "low_priority": true
+    "detail": "medium grey tee"
   },
   {
     "id": "top-035",
@@ -548,8 +537,7 @@
     "warmth": 1,
     "desc": "아이보리(베이지 기운) 셔츠 (히든버튼). 핏이 많이 붙어 지금은 쉬는 옷",
     "brand": "LEARVE",
-    "acloset_cat": "셔츠",
-    "exclude": "on_hold"
+    "acloset_cat": "셔츠"
   },
   {
     "id": "top-039",
@@ -702,7 +690,6 @@
     "desc": "라이트그레이 긴팔티. 목이 넓어 댄디·크롭 느낌의 재킷(스웨이드 등)과 안 어울림(사용자 확인)",
     "brand": "AAA",
     "acloset_cat": "긴팔 티",
-    "low_priority": true,
     "detail": "light grey long-sleeve tee with wide neckline"
   },
   {
@@ -928,7 +915,6 @@
     "desc": "그레이 깅엄 셔츠",
     "brand": "H&M",
     "acloset_cat": "셔츠",
-    "low_priority": true,
     "detail": "grey and black micro gingham shirt, regular fit"
   },
   {
@@ -1083,8 +1069,7 @@
     "desc": "차콜 그래픽 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "charcoal tee with white smudged photo graphic",
-    "low_priority": true
+    "detail": "charcoal tee with white smudged photo graphic"
   },
   {
     "id": "top-077",
@@ -1098,8 +1083,7 @@
     "desc": "블루그레이 그래픽 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "blue-grey tee with dark face graphic",
-    "low_priority": true
+    "detail": "blue-grey tee with dark face graphic"
   },
   {
     "id": "top-078",
@@ -1618,8 +1602,7 @@
     "brand": "더니트컴퍼니",
     "acloset_cat": "니트",
     "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 크림)",
-    "detail": "off-white, almost pure white (very faint ivory, not beige) ultra-fine 100% cashmere sweater with a low mock neck, very thin, soft and drapey, regular fit",
-    "exclude": "fit_now"
+    "detail": "off-white, almost pure white (very faint ivory, not beige) ultra-fine 100% cashmere sweater with a low mock neck, very thin, soft and drapey, regular fit"
   },
   {
     "id": "bottom-001",
@@ -1648,7 +1631,6 @@
     "desc": "블랙 투턱 와이드 슬랙스",
     "brand": "유스",
     "acloset_cat": "정장바지",
-    "exclude": "on_hold",
     "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)"
   },
   {
@@ -1675,8 +1657,7 @@
     "warmth": 2,
     "desc": "그레이워시 와이드 데님. 밑위가 길어 어색함(사용자 확인)",
     "brand": "노이어",
-    "acloset_cat": "청바지",
-    "low_priority": true
+    "acloset_cat": "청바지"
   },
   {
     "id": "bottom-005",
@@ -1717,8 +1698,7 @@
     "warmth": 2,
     "desc": "그레이 기운이 도는 다크브라운 투턱 슬랙스",
     "brand": "블랭크룸",
-    "acloset_cat": "정장바지",
-    "low_priority": true
+    "acloset_cat": "정장바지"
   },
   {
     "id": "bottom-008",
@@ -1798,8 +1778,7 @@
     "warmth": 2,
     "desc": "다크브라운 와이드 치노. 투턱 주름이 있어 골반 쪽이 떠 보임(사용자 확인)",
     "brand": "쿠어",
-    "acloset_cat": "긴바지",
-    "low_priority": true
+    "acloset_cat": "긴바지"
   },
   {
     "id": "bottom-014",
@@ -1826,8 +1805,7 @@
     "warmth": 2,
     "desc": "블랙 스트레이트 데님. 골반 쪽이 타이트함(사용자 확인)",
     "brand": "JUNNE",
-    "acloset_cat": "청바지",
-    "low_priority": true
+    "acloset_cat": "청바지"
   },
   {
     "id": "bottom-016",
@@ -1883,7 +1861,6 @@
     "desc": "거의 블랙에 가까운 다크 차콜 투턱 스트레이트 슬랙스(사용자 확인 2026-12-24: 그린그레이 아님)",
     "brand": "어나더 오피스",
     "acloset_cat": "정장바지",
-    "low_priority": true,
     "detail": "very dark neutral CHARCOAL GREY trousers, almost black (NOT green, NOT olive, NOT khaki), two pleats, wide roomy straight leg, NOT slim or tapered, plain smooth wool-like fabric"
   },
   {
@@ -1897,8 +1874,7 @@
     "warmth": 2,
     "desc": "네이비 투턱 와이드 슬랙스",
     "brand": "노이어",
-    "acloset_cat": "정장바지",
-    "low_priority": true
+    "acloset_cat": "정장바지"
   },
   {
     "id": "bottom-021",
@@ -2046,8 +2022,7 @@
     "warmth": 2,
     "desc": "그레이워시 와이드 데님 (2). 밑위가 길어 어색함(사용자 확인)",
     "brand": "노이어",
-    "acloset_cat": "청바지",
-    "low_priority": true
+    "acloset_cat": "청바지"
   },
   {
     "id": "bottom-032",
@@ -2060,8 +2035,7 @@
     "warmth": 2,
     "desc": "딥그린에 가까운 그레이 와이드 팬츠. 골반 쪽이 볼록하게 떠서 핏이 어색함 — 쓸 때는 골반을 덮는 긴 상의·아우터와만",
     "brand": "어나더 오피스",
-    "acloset_cat": "긴바지",
-    "low_priority": true
+    "acloset_cat": "긴바지"
   },
   {
     "id": "bottom-033",
@@ -2075,7 +2049,6 @@
     "desc": "HAYES G&P MILITARY CARGO PANTS(KHAKI), 사이즈 3 (2025-10 구매). 공식 색: 카키(짙은 올리브 카키). 플랩 포켓 밀리터리 카고, 커브드 와이드.",
     "brand": "siiido",
     "acloset_cat": "카고바지",
-    "exclude": "on_hold",
     "detail": "dark olive khaki military cargo pants with flap thigh pockets, curved wide leg"
   },
   {
@@ -2102,8 +2075,7 @@
     "warmth": 1,
     "desc": "다크브라운 나일론 와이드 팬츠. 투턱 주름이 있어 골반 쪽이 떠 보임(사용자 확인)",
     "brand": "INSPECTOR",
-    "acloset_cat": "긴바지",
-    "low_priority": true
+    "acloset_cat": "긴바지"
   },
   {
     "id": "bottom-036",
@@ -2144,8 +2116,7 @@
     "warmth": 2,
     "desc": "블랙 와이드 데님",
     "brand": "GLW",
-    "acloset_cat": "청바지",
-    "low_priority": true
+    "acloset_cat": "청바지"
   },
   {
     "id": "bottom-039",
@@ -2158,8 +2129,7 @@
     "warmth": 2,
     "desc": "블랙 투턱 벌룬 데님",
     "brand": "ART IF ACTS",
-    "acloset_cat": "청바지",
-    "low_priority": true
+    "acloset_cat": "청바지"
   },
   {
     "id": "bottom-040",
@@ -2173,7 +2143,6 @@
     "desc": "블랭크룸 MARTY TROUSERS_BLACK CHOCOLATE. 블랙에 가까운 아주 진한 초콜릿 브라운 투턱 세미와이드(허벅지 단면 36.5cm). 코튼·레이온 사계절 두께(사용자 확인 12/9)",
     "brand": "블랭크룸",
     "acloset_cat": "정장바지",
-    "low_priority": true,
     "detail": "very dark chocolate brown, almost black, two-pleat tailored trousers, semi-wide straight leg, smooth cotton-rayon",
     "photo_note": "옷장 사진이 쿠어 그레이 여름바지로 잘못 들어가 있음(사용자 지적 12/19). 실제 블랭크룸 바지 사진 필요"
   },
@@ -2289,8 +2258,7 @@
     "desc": "블랙 밴딩 테이퍼드 슬랙스",
     "brand": "ZARA",
     "acloset_cat": "정장바지",
-    "season": "summer",
-    "low_priority": true
+    "season": "summer"
   },
   {
     "id": "bottom-049",
@@ -2359,7 +2327,6 @@
     "desc": "다크브라운 투턱 와이드 슬랙스(네이비로 등록돼 있었지만 실제 다크브라운, 사용자 확인 12/9)",
     "brand": "쿠어",
     "acloset_cat": "정장바지",
-    "low_priority": true,
     "detail": "dark brown two-pleat wide slacks"
   },
   {
@@ -2373,8 +2340,7 @@
     "warmth": 2,
     "desc": "라이트베이지 투턱 치노",
     "brand": "쿠어",
-    "acloset_cat": "긴바지",
-    "low_priority": true
+    "acloset_cat": "긴바지"
   },
   {
     "id": "bottom-055",
@@ -2387,8 +2353,7 @@
     "warmth": 2,
     "desc": "다크브라운 투턱 벌룬 슬랙스",
     "brand": "쿠어",
-    "acloset_cat": "정장바지",
-    "low_priority": true
+    "acloset_cat": "정장바지"
   },
   {
     "id": "bottom-056",
@@ -2678,8 +2643,7 @@
     "warmth": 3,
     "desc": "차콜 후드 다운 파카",
     "brand": "K2",
-    "acloset_cat": "패딩",
-    "low_priority": true
+    "acloset_cat": "패딩"
   },
   {
     "id": "outer-020",
@@ -2734,8 +2698,7 @@
     "desc": "카멜 더블 롱코트",
     "brand": "쿠어",
     "acloset_cat": "코트",
-    "detail": "rich camel brown (around #a8703a, warm medium-deep, not light beige) wool DOUBLE-BREASTED long coat with peak lapels and dark brown buttons, knee-length or slightly below, relaxed fit",
-    "exclude": "fit_now"
+    "detail": "rich camel brown (around #a8703a, warm medium-deep, not light beige) wool DOUBLE-BREASTED long coat with peak lapels and dark brown buttons, knee-length or slightly below, relaxed fit"
   },
   {
     "id": "outer-024",
@@ -2839,7 +2802,6 @@
     "brand": "TONYWACK",
     "acloset_cat": "재킷",
     "no_layer_inside": true,
-    "low_priority": true,
     "detail": "black suede biker-style jacket with a short stand collar that closes at the throat with a small snap-button tab, long SILVER metal front zip, slim zipped hand pockets, hip length",
     "no_shirt_inside": true
   },
@@ -2871,7 +2833,6 @@
     "brand": "TONYWACK",
     "acloset_cat": "재킷",
     "no_layer_inside": true,
-    "low_priority": true,
     "detail": "black suede zip-up blouson with a pointed shirt collar, SILVER metal front zip, hip length, clean minimal"
   },
   {
@@ -2887,8 +2848,7 @@
     "brand": "TONYWACK",
     "acloset_cat": "블레이저",
     "no_work": true,
-    "no_layer_inside": true,
-    "low_priority": true
+    "no_layer_inside": true
   },
   {
     "id": "outer-034",
@@ -2903,8 +2863,7 @@
     "brand": "TONYWACK",
     "acloset_cat": "블레이저",
     "no_work": true,
-    "no_layer_inside": true,
-    "low_priority": true
+    "no_layer_inside": true
   },
   {
     "id": "outer-035",
@@ -2988,8 +2947,7 @@
     "warmth": 2,
     "desc": "블랙 레더 오버핏 재킷",
     "brand": "ZARA",
-    "acloset_cat": "재킷",
-    "low_priority": true
+    "acloset_cat": "재킷"
   },
   {
     "id": "outer-041",
@@ -3203,8 +3161,7 @@
     "desc": "그레이 라운드 가디건 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "가디건",
-    "no_layer_inside": true,
-    "low_priority": true
+    "no_layer_inside": true
   },
   {
     "id": "outer-057",
@@ -3232,8 +3189,7 @@
     "desc": "그레이 멜란지 가디건. 안에 다른 옷을 받쳐 입지 않고 단추를 잠가 단독으로 입음 — 몸에 붙는 핏(사용자 확인 2026-12-17), 주력 코디 X",
     "brand": "RECTO",
     "acloset_cat": "가디건",
-    "no_inner": true,
-    "low_priority": true
+    "no_inner": true
   },
   {
     "id": "outer-059",
@@ -3247,8 +3203,7 @@
     "desc": "네이비 노르딕 니트 집업 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "니트 집업",
-    "no_layer_inside": true,
-    "low_priority": true
+    "no_layer_inside": true
   },
   {
     "id": "outer-060",
@@ -3520,7 +3475,6 @@
     "brand": "STCO",
     "acloset_cat": "구두",
     "work_low": true,
-    "exclude": "on_hold",
     "no_work": true,
     "photo": "내 사진에서 손을 지움(자동)"
   },
@@ -3770,7 +3724,6 @@
     "desc": "차콜 핀스트라이프 투턱 와이드 슬랙스 (Slacks Product. 72) — 원단이 얇아 추운 날(체감 5° 이하) X(사용자 확인 2026-12-17)",
     "brand": "ADER ERROR",
     "acloset_cat": "정장바지",
-    "low_priority": true,
     "photo": "모델 착용 사진에서 얼굴·다리 등을 잘라냄(제품 단독 사진 못 찾음)",
     "detail": "very dark charcoal (near black-grey) wide slacks with faint tone-on-tone pinstripes that read almost solid from afar"
   },

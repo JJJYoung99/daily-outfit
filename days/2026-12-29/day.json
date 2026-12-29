@@ -42,8 +42,322 @@
  },
  "outfits": [
   {
+   "pick": true,
    "for": "소개팅",
-   "title": "RECTO 그레이 멜란지 코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + 킨치 더비 + 머플러",
+   "title": "[다시 쓰는 옷] 쿠어 카멜 더블 코트 + 더니트컴퍼니 크림 캐시미어 모크넥 + 유스 블랙 투턱 + HARUTA 로퍼",
+   "why": "12/22에 직접 저장하신 '카멜 코트 + 크림 캐시미어 모크넥 + 블랙 투턱 + 로퍼' 조합이에요. 쉬던 카멜 코트와 크림 모크넥, 유스 투턱을 다시 꺼냈어요. 따뜻한 색이라 첫 만남에 부드럽고, 겹쳐 입지 않아 출근에도 편해요. 소개팅이 없어도 출근룩으로 괜찮아요.",
+   "items": [
+    {
+     "id": "outer-023",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-114",
+     "note": "크림 캐시미어 모크넥"
+    },
+    {
+     "id": "bottom-002",
+     "note": "블랙 투턱"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized rich camel-brown double-breasted long wool coat with peak lapels (below the knee, roomy) worn OPEN; an off-white ultra-fine cashmere low mock-neck sweater, untucked; black two-pleat wide tailored trousers, full length; black leather penny loafers; a small silver square watch.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기 12/22 카멜 코트+크림 모크넥+블랙 투턱+로퍼) + 다시 쓰기로 한 옷(2026-12-29 사용자), 인스타 ehae_um 공식: 롱코트+니트 한 장+투턱 와이드+블랙 더비(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "쿠어 카멜 더블 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "더니트컴퍼니 크림 모크넥",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 슬랙스",
+      "mine": "유스 블랙 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 로퍼/더비",
+      "mine": "HARUTA 로퍼",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "소개팅",
+   "compare": true,
+   "title": "[다시 쓰는 옷] 쿠어 카멜 더블 코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 유스 블랙 투턱 + 킨치 더비 + 머플러",
+   "why": "카멜 코트에 어제 좋아하신 '네이비 브이넥 + V 사이 흰 티'를 넣었어요. 카멜·네이비·블랙 3색이라 단정해요.",
+   "items": [
+    {
+     "id": "outer-023",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥"
+    },
+    {
+     "id": "top-080",
+     "note": "V 사이로"
+    },
+    {
+     "id": "bottom-002",
+     "note": "블랙 투턱"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 더비"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized rich camel-brown double-breasted long wool coat with peak lapels (below the knee, roomy) worn OPEN; a very dark navy V-neck sweater, untucked, with a white t-shirt neckline peeking in the V; black two-pleat wide tailored trousers, full length; black glossy waxed leather plain-toe derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기 12/22 카멜 코트+크림 모크넥+블랙 투턱+로퍼) + 다시 쓰기로 한 옷(2026-12-29 사용자), 인스타 ehae_um 공식: 롱코트+니트 한 장+투턱 와이드+블랙 더비(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "쿠어 카멜 더블 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "네이비 브이넥 + 흰 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 슬랙스",
+      "mine": "유스 블랙 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 로퍼/더비",
+      "mine": "킨치 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "소개팅",
+   "compare": true,
+   "title": "[다시 쓰는 옷] 쿠어 카멜 더블 코트 + TONYWACK 블랙 케이블 니트 + 쿠어 다크브라운 투턱 + HARUTA 로퍼",
+   "why": "카멜 코트 + 블랙 케이블 니트 + 다크브라운 투턱의 브라운 톤온톤이에요. 케이블 짜임이 두툼해서 따뜻하고 분위기 있어요.",
+   "items": [
+    {
+     "id": "outer-023",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-020",
+     "note": "블랙 케이블 니트"
+    },
+    {
+     "id": "bottom-053",
+     "note": "다크브라운 투턱"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized rich camel-brown double-breasted long wool coat with peak lapels (below the knee, roomy) worn OPEN; a black chunky cable-knit crewneck sweater, relaxed, untucked; dark brown two-pleat wide tailored trousers, full length; black leather penny loafers; a small silver square watch.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기 12/22 카멜 코트+크림 모크넥+블랙 투턱+로퍼) + 다시 쓰기로 한 옷(2026-12-29 사용자), 인스타 ehae_um 공식: 롱코트+니트 한 장+투턱 와이드+블랙 더비(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "쿠어 카멜 더블 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "TONYWACK 블랙 케이블 니트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 슬랙스",
+      "mine": "쿠어 다크브라운 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 로퍼/더비",
+      "mine": "HARUTA 로퍼",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "소개팅",
+   "compare": true,
+   "title": "[다시 쓰는 옷] RECTO 그레이 멜란지 코트 + POTTERY 차콜 폴로 니트 + 노이어 네이비 투턱 + STCO 블랙 윙팁",
+   "why": "회색 코트 + 차콜 카라 니트 + 네이비 투턱에 쉬던 윙팁 구두를 꺼냈어요. 카라 니트라 셔츠 없이도 단정해요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-030",
+     "note": "차콜 폴로 니트"
+    },
+    {
+     "id": "bottom-020",
+     "note": "네이비 투턱"
+    },
+    {
+     "id": "shoes-016",
+     "note": "블랙 윙팁"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; a charcoal knitted polo-collar sweater (soft knit collar, short button placket), untucked; dark navy two-pleat wide tailored trousers, full length; black leather wingtip brogue shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기 12/22 카멜 코트+크림 모크넥+블랙 투턱+로퍼) + 다시 쓰기로 한 옷(2026-12-29 사용자), 인스타 ehae_um 공식: 롱코트+니트 한 장+투턱 와이드+블랙 더비(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "RECTO 그레이 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "POTTERY 차콜 폴로 니트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 슬랙스",
+      "mine": "노이어 네이비 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 로퍼/더비",
+      "mine": "STCO 윙팁",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "소개팅",
+   "compare": true,
+   "title": "[다시 쓰는 옷] RECTO 그레이 멜란지 코트 + TONYWACK 블랙 케이블 니트 + ADER ERROR 차콜 핀스트라이프 와이드 + 닥터마틴",
+   "why": "회색 코트 + 블랙 케이블 니트 + 차콜 핀스트라이프 와이드의 무채색이에요. 저장하신 스트라이프 슬랙스 코디들과 같은 결이에요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-020",
+     "note": "블랙 케이블 니트"
+    },
+    {
+     "id": "bottom-058",
+     "note": "차콜 핀스트라이프 와이드"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; a black chunky cable-knit crewneck sweater, relaxed, untucked; very dark charcoal wide slacks with faint tone-on-tone pinstripes, full length; black smooth leather Dr. Martens 1461 mono derby shoes; a small silver square watch.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기 12/22 카멜 코트+크림 모크넥+블랙 투턱+로퍼) + 다시 쓰기로 한 옷(2026-12-29 사용자), 인스타 ehae_um 공식: 롱코트+니트 한 장+투턱 와이드+블랙 더비(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "RECTO 그레이 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "TONYWACK 블랙 케이블 니트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 슬랙스",
+      "mine": "ADER ERROR 핀스트라이프 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 로퍼/더비",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "소개팅",
+   "title": "[오전 버전] RECTO 그레이 멜란지 코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + 킨치 더비 + 머플러",
    "why": "어제 4번 RECTO 버전(회색 코트 + 네이비 브이넥 + 흰 티 + 블루 와이드)이에요. 블랙 코트보다 부드러워요. 소개팅이 취소돼도 출근룩으로 그대로 괜찮아요.",
    "items": [
     {
@@ -105,11 +419,11 @@
      }
     ]
    },
-   "pick": true
+   "compare": true
   },
   {
    "for": "소개팅",
-   "title": "RECTO 블랙 발마칸 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + GLW 블랙 와이드 청바지 + 킨치 더비 + 머플러",
+   "title": "[오전 버전] RECTO 블랙 발마칸 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + GLW 블랙 와이드 청바지 + 킨치 더비 + 머플러",
    "why": "어제 고르신 1-A·4번 공식(블랙 롱코트 + 브이넥 사이 흰 티 + 와이드 + 더비 + 머플러) 그대로예요. 어제 입은 옷은 겹치지 않게 코트는 RECTO 발마칸, 바지는 블랙 와이드 청바지로 바꿨어요. 니트 한 장이라 출근에도 편해요.",
    "items": [
     {
@@ -180,7 +494,7 @@
   {
    "for": "소개팅",
    "compare": true,
-   "title": "RECTO 블랙 발마칸 + ART IF ACTS 블랙 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + HARUTA 로퍼 + 머플러",
+   "title": "[오전 버전] RECTO 블랙 발마칸 + ART IF ACTS 블랙 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + HARUTA 로퍼 + 머플러",
    "why": "esosy 레퍼런스(블랙 브이넥 + 흰 티 + 블루 와이드 + 블랙 로퍼)를 블랙 발마칸으로. 위는 블랙, 아래는 밝은 블루라 가볍고 깔끔해요.",
    "items": [
     {
