@@ -45,7 +45,7 @@
 
 ## 1. 내일 날씨
 - **원본은 기상청 날씨누리(weather.go.kr)다(2026-12-18).** 최저·최고·강수확률·시간대별 체감온도를 기상청 기준으로 적고, 기상청에 없는 '눈·비 소식' 같은 문구를 다른 출처에서 가져와 쓰지 않는다.
-- (클라우드 환경에선 Open-Meteo가 막혀 있을 수 있다. 막히면 바로 WebSearch로 넘어간다.)
+- **클라우드 루틴은 먼저 `schedule/weather.json`을 연다(2026-12-29).** 클라우드 환경은 날씨 사이트가 막혀 있어서, GitHub Actions(`.github/workflows/weather.yml`)가 매일 17:00·19:30 KST에 Open-Meteo 시간별 예보를 이 파일에 저장해 둔다. `saved_at`이 오늘이면 `days.<내일>`의 low·high·rain과 `hours."HH:MM"`의 feels·precip을 그대로 쓰고, tpo.events의 weather는 `{"src":"Open-Meteo 시간별 예보(GitHub Actions 저장본)","at":"<내일> HH:MM~HH:MM","feels":..,"precip":..}`로 적는다. 파일이 없거나 오늘 저장본이 아닐 때만 아래 방법을 쓴다. 숫자를 지어내지 않는다.
 - `curl -s "https://api.open-meteo.com/v1/forecast?latitude=37.53&longitude=126.98&timezone=Asia%2FSeoul&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&start_date=<내일>&end_date=<내일>"`
 - 막히면 WebSearch로 "서울 내일 날씨"를 찾는다. 일정 장소가 서울 밖이면 그 지역 날씨를 쓴다.
 
@@ -54,7 +54,8 @@
 - 내일이 `covered` 밖이면 일정표가 없는 날이다. 아래 캘린더를 보고, 그것도 안 되면 요일로 추정하되 tpo.source에 "근무 일정표에 없는 날이라 추정했다"고 적는다.
 - 근무일이어도 캘린더에 퇴근 후 약속이 있으면 함께 소화하는 코디로 고른다.
 - **`schedule/events.json`을 먼저 본다(2026-12-18 추가).** 내일 날짜가 있으면 그 일정이 TPO다. 클라우드에서 캘린더를 못 봐도 이 파일로 판단한다. 일정 있는 날을 '휴일 외출'로 뭉뚱그린 사고가 있었다(12/19).
-- Google Calendar 커넥터로 내일 00:00~모레 00:00 일정을 본다(list_events, 오프셋 없이). 기본 캘린더만 보지 말고 list_calendars로 '개인' 캘린더까지 본다.
+- Google Calendar 커넥터로 내일 00:00~모레 00:00 일정을 본다(list_events, 오프셋 없이). 기본 캘린더만 보지 말고 list_calendars로 '개인'·'근무' 캘린더까지 본다.
+- **events.json에 내일 줄이 없으면 루틴이 직접 채운다(2026-12-29).** 이 맥의 일정 옮기기 작업이 멈추는 날이 있어서(12/26~28), 캘린더를 본 뒤 events.json에 내일 날짜 한 줄을 같은 형식으로 넣고 day.json과 함께 커밋한다. 이름·행사명·상호·'소개팅'·'데이트' 같은 단어는 빼고 "근무(11~19시) → 19:30 저녁 약속(실내, 아우터 벗음, 단정한 차림)"처럼 일반화한다. 캘린더 도구도 없으면 work.json만으로 판단하고 events.json에 "근무(11~19시), 퇴근 후 일정 확인 못 함"처럼 사실만 적는다.
 - 일정을 보고 TPO를 정한다: 근무, 결혼식(하객룩), 학회/발표, 약속/데이트, 휴일 외출 등. 일정이 이어지면 하나의 코디로 다 소화하게 고른다.
 - **공개 페이지다.** 일정 제목, 사람 이름, 정확한 장소(예식장 이름 등)는 절대 쓰지 않는다. "근무", "저녁 약속", "결혼식 → 데이트"처럼 일반화한다. 지역은 구 단위까지만.
 - 캘린더에 접근할 수 없고 events.json에도 없으면 평일=근무, 주말=휴일 외출로 정하고 tpo.source에 그렇게 적는다. 휴일이라도 위 '사용자 공식'을 벗어나지 않는다.
