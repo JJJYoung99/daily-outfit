@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-30",
+ "weekday": "수",
+ "weather": {
+  "place": "서울",
+  "summary": "구름 조금",
+  "low": -4,
+  "high": 5,
+  "rain": 0,
+  "note": "출근길 체감 -6°, 퇴근 밤 9시 체감 -3°예요. 비·눈은 없고 낮에도 영하권이라 두꺼운 코트나 롱패딩에 니트 한 장으로 골랐어요."
+ },
+ "tpo": {
+  "label": "근무(11~21시, 야간)",
+  "source": "Google 캘린더 근무 캘린더에서 11~21시 야간 근무 확인, 개인 캘린더에는 내일 일정 없음",
+  "checked": "Google 캘린더(근무·개인·기본) 확인 12/29 09:20",
+  "events": [
+   {
+    "time": "11:00~21:00",
+    "kind": "근무",
+    "ages": "확인 못 함",
+    "dress": "근무(실내, 단정하고 편하게)",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본)",
+     "at": "2026-12-30 10:00~11:00 출근길, 21:00 퇴근",
+     "feels": -6,
+     "precip": 0
+    }
+   }
+  ]
+ },
+ "outfits": [
+  {
+   "pick": true,
+   "for": "근무",
+   "title": "RECTO 블랙 발마칸 코트 + 브라운야드 블랙 니트 + 시도 다크브라운 투턱 + 그레이 레더 스니커즈",
+   "why": "체감 -6°까지 내려가는 야간 근무일이라 warmth 3 블랙 코트에 블랙 니트 한 장으로 짰어요. 포인트는 시도 다크브라운 투턱 하나뿐이고, 신발은 그레이 레더 스니커즈로 힘을 뺐어요. 근무 내내 실내라 니트 한 겹이어도 편해요.",
+   "items": [
+    {
+     "id": "outer-026",
+     "note": "블랙 발마칸"
+    },
+    {
+     "id": "top-029",
+     "note": "블랙 니트 한 장"
+    },
+    {
+     "id": "bottom-006",
+     "note": "하의 포인트"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 레더"
+    },
+    {
+     "id": "acc-008",
+     "note": "시계"
+    }
+   ],
+   "draw": "a black balmacaan wool coat, semi-oversized, calf length, worn open; a plain black crew-neck knit sweater; dark chocolate-brown two-pleat balloon trousers, full length covering ankles; light grey smooth leather German-trainer sneakers; a small silver square watch.",
+   "ref": {
+    "src": "웹 매거진(W Korea·GQ Korea) 블랙 코트 + 니트 + 슬랙스 기사 + 웹툰 「시든 꽃에 눈물을」 범태하 공식 + 사용자 공식(블랙 상의, 포인트는 하의 한 군데)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "RECTO 블랙 발마칸",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 니트",
+      "mine": "브라운야드 블랙 니트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "브라운 투턱",
+      "mine": "시도 다크브라운 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "레더 스니커즈",
+      "mine": "그레이 레더 스니커즈",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": "근무",
+   "title": "DISCOVERY 블랙 롱패딩 + 포터리 차콜 캐시미어 + 아트이프액츠 블랙 벌룬 데님 + 아이보리 레더 스니커즈",
+   "why": "퇴근이 밤 9시라 가장 따뜻한 블랙 롱패딩으로 한 벌 더 짰어요. 차콜 캐시미어 한 장에 블랙 벌룬 데님이라 편하고, 아이보리 스니커즈로 발끝만 밝게 끊었어요.",
+   "items": [
+    {
+     "id": "outer-020",
+     "note": "블랙 롱패딩"
+    },
+    {
+     "id": "top-120",
+     "note": "차콜 캐시미어"
+    },
+    {
+     "id": "bottom-021",
+     "note": "블랙 벌룬"
+    },
+    {
+     "id": "shoes-015",
+     "note": "아이보리 스니커즈"
+    }
+   ],
+   "draw": "a black long puffer parka with fur-trimmed hood, calf length, worn open; a charcoal grey cashmere crew-neck sweater; black balloon denim jeans full length covering ankles; ivory smooth leather German-trainer sneakers.",
+   "ref": {
+    "src": "웹 매거진(W Korea·GQ Korea) 블랙 코트 + 니트 + 슬랙스 기사 + 웹툰 「시든 꽃에 눈물을」 범태하 공식 + 사용자 공식(블랙 상의, 포인트는 하의 한 군데)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱패딩",
+      "mine": "DISCOVERY 블랙 롱패딩",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "포터리 차콜 캐시미어",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 와이드",
+      "mine": "아트이프액츠 블랙 벌룬 데님",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "레더 스니커즈",
+      "mine": "아이보리 레더 스니커즈",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": "근무",
+   "title": "퍼스트플로어 오트밀 그레이 코트 + 더니트컴퍼니 블랙 캐시미어 + SOLID HOMME 블랙 슬랙스 + 킨치 블랙 더비",
+   "why": "오트밀 그레이 코트를 바깥에 두고 안은 블랙 캐시미어와 블랙 슬랙스로 맞춘 톤온톤이에요. 캐시미어가 얇아서 안에 흰 긴팔 티를 받쳤어요. 근무일이라 더비는 킨치 블랙 더비 하나만 써요.",
+   "items": [
+    {
+     "id": "outer-004",
+     "note": "오트밀 그레이 코트"
+    },
+    {
+     "id": "top-116",
+     "note": "블랙 캐시미어 모크넥"
+    },
+    {
+     "id": "top-070",
+     "note": "얇은 이너"
+    },
+    {
+     "id": "bottom-042",
+     "note": "블랙 슬랙스"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "시계"
+    }
+   ],
+   "draw": "an oatmeal-grey taupe long wool coat with pleated sutien collar, worn open; a thin black cashmere mock-neck sweater over a white long-sleeve tee; black straight slacks full length covering ankles; glossy black leather derby shoes; a small silver square watch.",
+   "ref": {
+    "src": "웹 매거진(W Korea·GQ Korea) 블랙 코트 + 니트 + 슬랙스 기사 + 웹툰 「시든 꽃에 눈물을」 범태하 공식 + 사용자 공식(블랙 상의, 포인트는 하의 한 군데)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "퍼스트플로어 오트밀 그레이 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "더니트컴퍼니 블랙 캐시미어",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 슬랙스",
+      "mine": "SOLID HOMME 블랙 슬랙스",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": "근무",
+   "title": "MASION MARGIELA 네이비 퀼팅 코트 + 아트이프액츠 블랙 브이넥 + 딥 인디고 커브드 + 뉴발란스 그레이",
+   "why": "퀼팅 롱 다운코트라 야간 퇴근길에도 따뜻하고, 안은 블랙 브이넥에 흰 티가 살짝 보여요. 네이비 코트에는 브라운·아이보리 하의를 피해 딥 인디고 데님으로 맞췄어요.",
+   "items": [
+    {
+     "id": "outer-021",
+     "note": "네이비 퀼팅 코트"
+    },
+    {
+     "id": "top-032",
+     "note": "블랙 브이넥"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이 흰 티"
+    },
+    {
+     "id": "bottom-022",
+     "note": "인디고 커브드"
+    },
+    {
+     "id": "shoes-026",
+     "note": "뉴발란스 그레이"
+    }
+   ],
+   "draw": "a dark navy quilted long down coat, calf length, worn open; a black V-neck knit sweater with a white tee neckline peeking at the V; deep indigo near-black raw curved denim jeans full length; grey New Balance 2002 sneakers.",
+   "ref": {
+    "src": "웹 매거진(W Korea·GQ Korea) 블랙 코트 + 니트 + 슬랙스 기사 + 웹툰 「시든 꽃에 눈물을」 범태하 공식 + 사용자 공식(블랙 상의, 포인트는 하의 한 군데)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱 다운코트",
+      "mine": "마르지엘라 네이비 퀼팅 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 + 티",
+      "mine": "블랙 브이넥 + 흰 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "다크 데님",
+      "mine": "딥 인디고 커브드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "그레이 스니커즈",
+      "mine": "뉴발란스 그레이",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": "근무",
+   "title": "AMI 블랙 더블 롱코트 + 유니온블루 그레이 브이넥 + siiido 브라운 커브드 + 아이보리 레더 스니커즈",
+   "why": "AMI 블랙 롱코트 안에 멜란지 그레이 브이넥과 흰 티가 살짝 보이게 입고, 하의 한 군데만 브라운으로 포인트를 줬어요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "블랙 더블 롱코트"
+    },
+    {
+     "id": "top-124",
+     "note": "그레이 브이넥"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이 흰 티"
+    },
+    {
+     "id": "bottom-037",
+     "note": "브라운 커브드"
+    },
+    {
+     "id": "shoes-015",
+     "note": "아이보리 스니커즈"
+    }
+   ],
+   "draw": "a black oversized double-breasted long wool coat, worn open; a melange grey cashmere-wool V-neck sweater with a white tee neckline peeking at the V; brown matte cotton curved trousers full length; ivory leather German-trainer sneakers.",
+   "ref": {
+    "src": "웹 매거진(W Korea·GQ Korea) 블랙 코트 + 니트 + 슬랙스 기사 + 웹툰 「시든 꽃에 눈물을」 범태하 공식 + 사용자 공식(블랙 상의, 포인트는 하의 한 군데)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "AMI 블랙 더블 롱코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "유니온블루 그레이 브이넥",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "브라운 커브드",
+      "mine": "siiido 브라운 커브드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "레더 스니커즈",
+      "mine": "아이보리 레더 스니커즈",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": "근무",
+   "title": "TIME HOMME 네이비 숏패딩 + 더니트컴퍼니 그레이 모크넥 + EEC 그레이 스트레이트 + 뉴발란스 그레이",
+   "why": "짧은 패딩에 그레이 톤온톤이에요. 체감 -6°의 출근길에 따뜻하고 가벼워서 병원에서 벗고 입기 편해요.",
+   "items": [
+    {
+     "id": "outer-022",
+     "note": "네이비 숏패딩"
+    },
+    {
+     "id": "top-115",
+     "note": "그레이 캐시미어 모크넥"
+    },
+    {
+     "id": "bottom-030",
+     "note": "그레이 데님"
+    },
+    {
+     "id": "shoes-026",
+     "note": "뉴발란스 그레이"
+    }
+   ],
+   "draw": "a dark navy short down jacket with shirt collar, zipped; a neutral medium grey cashmere mock-neck sweater; grey blue straight denim jeans full length; grey New Balance 2002 sneakers.",
+   "ref": {
+    "src": "웹 매거진(W Korea·GQ Korea) 블랙 코트 + 니트 + 슬랙스 기사 + 웹툰 「시든 꽃에 눈물을」 범태하 공식 + 사용자 공식(블랙 상의, 포인트는 하의 한 군데)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "숏패딩",
+      "mine": "TIME HOMME 네이비 숏패딩",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "니트 한 장",
+      "mine": "그레이 캐시미어 모크넥",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "그레이 데님",
+      "mine": "EEC 그레이 스트레이트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "그레이 스니커즈",
+      "mine": "뉴발란스 그레이",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  }
+ ],
+ "no_auto": true,
+ "refs": [
+  {
+   "label": "W Korea · 블랙 코트로 일주일 나기",
+   "url": "https://www.wkorea.com/2026/11/30/블랙-코트로-일주일-나기-시크한-출근-룩에서-우아한/"
+  },
+  {
+   "label": "W Korea · 겨울 코트 안에 입기 좋은 그레이 니트 스타일링 6",
+   "url": "https://www.wkorea.com/?p=265906"
+  }
+ ]
+}
