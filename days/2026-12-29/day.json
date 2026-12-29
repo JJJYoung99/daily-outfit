@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-29",
+ "weekday": "화",
+ "weather": {
+  "place": "서울",
+  "summary": "맑음",
+  "low": -5,
+  "high": 3,
+  "rain": 0,
+  "note": "아침 출근길 체감 -7°, 저녁 7~9시 체감 -3~-4°, 비·눈 없음. 롱코트 + 머플러로 골랐어요."
+ },
+ "tpo": {
+  "label": "근무(11~19시) → 19:30 소개팅(이탈리안 레스토랑)",
+  "source": "캘린더 확인: 근무 11~19시, 19:30 저녁 약속(소개팅, 실내 레스토랑, 아우터 벗음)",
+  "checked": "Google 캘린더(근무·개인) 확인 12/29 09:05",
+  "events": [
+   {
+    "time": "11:00~19:00",
+    "kind": "근무",
+    "dress": "출근",
+    "ages": "확인 못 함",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보",
+     "at": "2026-12-29 10:00~11:00 출근길",
+     "feels": -7,
+     "precip": 0
+    }
+   },
+   {
+    "time": "19:30~21:30",
+    "kind": "소개팅",
+    "dress": "실내에서 아우터 벗음, 단정하고 깔끔하게",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보",
+     "at": "2026-12-29 19:00~22:00",
+     "feels": -4,
+     "precip": 0
+    },
+    "ages": "확인 못 함"
+   }
+  ]
+ },
+ "outfits": [
+  {
+   "pick": true,
+   "for": "소개팅",
+   "title": "RECTO 그레이 멜란지 코트 + ADER ERROR 차콜 니트 집업 + POTTERY 화이트 셔츠 + 어나더오피스 다크 차콜 투턱 + HARUTA 로퍼 + 머플러",
+   "why": "어제 레이어드 5번이에요. 회색 코트 → 차콜 니트 집업 → 흰 셔츠 깃 → 차콜 슬랙스로 회색을 층층이 쌓아 단정하고 부드러워요. 첫 만남·이탈리안 레스토랑에 가장 무난하고, 실내에서 코트 벗어도 니트 집업 + 셔츠로 완성돼요. 아침 출근 체감 -7°라 머플러 꼭.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "outer-044",
+     "note": "지퍼 가슴까지"
+    },
+    {
+     "id": "top-010",
+     "note": "깃을 집업 밖으로"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; under it a charcoal knit zip-up cardigan zipped to mid-chest; a crisp white point-collar shirt with the collar spread out over the zip-up; very dark charcoal two-pleat wide tailored trousers; black leather penny loafers; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "인스타 ehae_um·shop_aind 공식(롱코트+니트+흰 셔츠 카라+블랙 투턱 와이드+블랙 더비, style/instagram_study.md) + 사용자 저장 코디 12/24 레이어드",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트 + 니트 레이어드",
+      "mine": "RECTO 코트 + ADER 니트 집업",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "흰 셔츠 카라",
+      "mine": "POTTERY 화이트 셔츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 와이드",
+      "mine": "어나더오피스 다크 차콜",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비/로퍼",
+      "mine": "HARUTA 로퍼",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": "소개팅",
+   "title": "RECTO 블랙 발마칸 + NOIR LARMES 블랙 스웨이드 재킷 + ZAVANAS 블랙 긴팔 티 + BEGIN 차콜 스트라이프 + 닥터마틴 + 머플러",
+   "why": "12/24에 저장하신 '발마칸 + 스웨이드 재킷' 조합 그대로에 스트라이프 슬랙스를 맞췄어요. 실내에서 코트 벗으면 스웨이드 재킷 + 스트라이프가 남아 분위기 있어요. 스웨이드가 붙는 핏이라 안은 얇은 티.",
+   "items": [
+    {
+     "id": "outer-026",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "outer-031",
+     "note": "코트 안, 지퍼 반쯤"
+    },
+    {
+     "id": "top-035",
+     "note": "얇은 블랙 긴팔 티"
+    },
+    {
+     "id": "bottom-043",
+     "note": "스트라이프 슬랙스"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    }
+   ],
+   "draw": "an oversized black balmacaan long wool coat with a small stand-fold collar and hidden placket (below the knee, roomy raglan shoulders) worn OPEN; layered under the coat a black suede trucker jacket, half zipped; a plain thin black long-sleeve crewneck t-shirt; medium grey slacks with thin white pinstripes, double pleats, wide straight full length; black smooth leather Dr. Martens 1461 mono 3-eye derby shoes with chunky sole; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기) 공식 + 인스타 ehae_um·shop_aind 공식(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "발마칸 + 스웨이드 재킷",
+      "mine": "RECTO 발마칸 + NOIR LARMES 스웨이드",
+      "status": "같음",
+      "why": "12/24 저장 코디"
+     },
+     {
+      "part": "상의",
+      "ref": "흰 셔츠",
+      "mine": "블랙 긴팔 티",
+      "status": "바꿈",
+      "why": "스웨이드가 붙는 핏"
+     },
+     {
+      "part": "하의",
+      "ref": "다크 차콜 투턱",
+      "mine": "BEGIN 스트라이프",
+      "status": "바꿈",
+      "why": "스트라이프 저장본(12/19)"
+     },
+     {
+      "part": "신발",
+      "ref": "닥터마틴",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   },
+   "compare": true
+  },
+  {
+   "for": "소개팅",
+   "title": "RECTO 그레이 멜란지 코트 + ART IF ACTS 네이비 브이넥 + POTTERY 화이트 셔츠 + 어나더오피스 다크 차콜 투턱 + 닥터마틴 + 머플러",
+   "why": "12/8에 저장하신 '네이비 브이넥 + 흰 셔츠 깃' 조합을 회색 롱코트 + 차콜 슬랙스로 옮겼어요. 실내에서 코트 벗으면 네이비 니트 + 흰 깃이라 얼굴이 밝고 깔끔해요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-033",
+     "note": "네이비 브이넥"
+    },
+    {
+     "id": "top-010",
+     "note": "깃만 V 위로"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-011",
+     "note": "머플러"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; a very dark navy V-neck sweater with a crisp white point-collar shirt underneath, collar points sitting over the V; very dark charcoal two-pleat wide tailored trousers, full length; black smooth leather Dr. Martens 1461 mono 3-eye derby shoes with chunky sole; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat; a small silver square watch.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기) 공식 + 인스타 ehae_um·shop_aind 공식(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "RECTO 그레이 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "네이비 V + 흰 셔츠",
+      "mine": "ART IF ACTS 네이비 V + POTTERY 셔츠",
+      "status": "같음",
+      "why": "12/8 저장"
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 슬랙스",
+      "mine": "어나더오피스 다크 차콜",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "더비",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   },
+   "compare": true
+  },
+  {
+   "for": "소개팅",
+   "title": "RECTO 그레이 멜란지 코트 + RECTO 블랙 레더 재킷 + 포터리 차콜 캐시미어 크루넥 + BEGIN 차콜 스트라이프 + 닥터마틴",
+   "why": "12/25에 저장하신 '레더 재킷 + 차콜 캐시미어' 조합을 회색 롱코트 안에 넣었어요. 코트를 벗으면 레더 + 캐시미어 + 스트라이프로 가장 '멋 낸' 느낌이에요.",
+   "items": [
+    {
+     "id": "outer-024",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "outer-039",
+     "note": "코트 안"
+    },
+    {
+     "id": "top-120",
+     "note": "차콜 캐시미어 크루넥"
+    },
+    {
+     "id": "bottom-043",
+     "note": "스트라이프 슬랙스"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 1461"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; layered under the coat a black leather short jacket, open; a charcoal compact cashmere crewneck sweater; medium grey slacks with thin white pinstripes, double pleats, wide straight full length; black smooth leather Dr. Martens 1461 mono 3-eye derby shoes with chunky sole; a small silver square watch.",
+   "ref": {
+    "src": "사용자 저장 코디(즐겨찾기) 공식 + 인스타 ehae_um·shop_aind 공식(style/instagram_study.md)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트 + 레더",
+      "mine": "RECTO 그레이 코트 + RECTO 레더",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "차콜 캐시미어",
+      "mine": "포터리 차콜 크루넥",
+      "status": "같음",
+      "why": "12/25 저장"
+     },
+     {
+      "part": "하의",
+      "ref": "투턱 슬랙스",
+      "mine": "BEGIN 스트라이프",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "더비",
+      "mine": "닥터마틴 1461",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   },
+   "compare": true
+  }
+ ],
+ "no_auto": true,
+ "refs": []
+}
