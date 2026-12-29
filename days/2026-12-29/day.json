@@ -43,11 +43,11 @@
  "outfits": [
   {
    "for": "소개팅",
-   "title": "IN SILENCE 블랙 싱글 롱코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + 킨치 더비 + 머플러",
-   "why": "어제 4-C(네이비 브이넥 + 흰 티 + 블루 와이드 + 더비 + 머플러)에서 코트만 IN SILENCE 블랙 싱글로 바꿨어요. 소개팅이 취소돼도 출근룩으로 그대로 괜찮아요.",
+   "title": "RECTO 그레이 멜란지 코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + 킨치 더비 + 머플러",
+   "why": "어제 4번 RECTO 버전(회색 코트 + 네이비 브이넥 + 흰 티 + 블루 와이드)이에요. 블랙 코트보다 부드러워요. 소개팅이 취소돼도 출근룩으로 그대로 괜찮아요.",
    "items": [
     {
-     "id": "outer-025",
+     "id": "outer-024",
      "note": "앞을 열고"
     },
     {
@@ -69,20 +69,16 @@
     {
      "id": "acc-011",
      "note": "머플러"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
     }
    ],
-   "draw": "an oversized black wool single-breasted long coat with notched lapels (below the knee, roomy) worn OPEN; a very dark navy V-neck sweater, untucked, with a white t-shirt neckline peeking in the V; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed leather plain-toe derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat; a small silver square watch.",
+   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; a very dark navy V-neck sweater, untucked, with a white t-shirt neckline peeking in the V; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed leather plain-toe derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
    "ref": {
     "src": "사용자가 고른 12/28 1-A·4번 공식(블랙 롱코트 + 브이넥 + V 사이 흰 티 + 와이드 + 더비 + 머플러) — 인스타 happy_guy_jungho·esosyfashion 레퍼런스",
     "map": [
      {
       "part": "아우터",
       "ref": "블랙 롱코트",
-      "mine": "IN SILENCE 블랙 싱글 코트",
+      "mine": "RECTO 그레이 코트",
       "status": "같음",
       "why": ""
      },
@@ -241,138 +237,6 @@
       "part": "신발",
       "ref": "블랙 더비",
       "mine": "HARUTA 로퍼",
-      "status": "같음",
-      "why": ""
-     }
-    ]
-   }
-  },
-  {
-   "for": "소개팅",
-   "compare": true,
-   "title": "IN SILENCE 블랙 싱글 롱코트 + ART IF ACTS 블랙 브이넥 + ZAVANAS 화이트 티 + ART IF ACTS 블랙 투턱 청바지 + 닥터마틴 + 머플러",
-   "why": "1-A의 올블랙 버전이에요. 블랙 코트·블랙 브이넥·블랙 투턱 데님에 V 사이 흰 티와 회색 머플러만 밝게.",
-   "items": [
-    {
-     "id": "outer-025",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-032",
-     "note": "블랙 브이넥"
-    },
-    {
-     "id": "top-080",
-     "note": "V 사이로"
-    },
-    {
-     "id": "bottom-039",
-     "note": "블랙 투턱 청바지"
-    },
-    {
-     "id": "shoes-022",
-     "note": "닥터마틴 1461"
-    },
-    {
-     "id": "acc-011",
-     "note": "머플러"
-    }
-   ],
-   "draw": "an oversized black wool single-breasted long coat with notched lapels (below the knee, roomy) worn OPEN; a plain black V-neck wool sweater, untucked, with a white t-shirt neckline peeking in the V; black two-pleat wide denim trousers, roomy, full length; black smooth leather Dr. Martens 1461 mono derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
-   "ref": {
-    "src": "사용자가 고른 12/28 1-A·4번 공식(블랙 롱코트 + 브이넥 + V 사이 흰 티 + 와이드 + 더비 + 머플러) — 인스타 happy_guy_jungho·esosyfashion 레퍼런스",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "블랙 롱코트",
-      "mine": "IN SILENCE 블랙 싱글 코트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "브이넥 + 흰 티",
-      "mine": "블랙 브이넥 + 흰 티",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "와이드",
-      "mine": "ART IF ACTS 블랙 투턱 청바지",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "블랙 더비",
-      "mine": "닥터마틴 1461",
-      "status": "같음",
-      "why": ""
-     }
-    ]
-   }
-  },
-  {
-   "for": "소개팅",
-   "compare": true,
-   "title": "RECTO 그레이 멜란지 코트 + ART IF ACTS 네이비 브이넥 + ZAVANAS 화이트 티 + 쿠어 라이트블루 와이드 + 킨치 더비 + 머플러",
-   "why": "어제 4번 RECTO 버전(회색 코트 + 네이비 브이넥 + 흰 티 + 블루 와이드)이에요. 블랙 코트보다 부드러워요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-033",
-     "note": "네이비 브이넥"
-    },
-    {
-     "id": "top-080",
-     "note": "V 사이로"
-    },
-    {
-     "id": "bottom-005",
-     "note": "라이트블루 와이드, 밑단 한 번 접어"
-    },
-    {
-     "id": "shoes-029",
-     "note": "킨치 더비"
-    },
-    {
-     "id": "acc-011",
-     "note": "머플러"
-    }
-   ],
-   "draw": "an oversized dark melange charcoal-grey double-breasted long wool coat (below the knee, roomy) worn OPEN; a very dark navy V-neck sweater, untucked, with a white t-shirt neckline peeking in the V; clean MEDIUM-LIGHT BLUE wide straight-leg jeans (classic mid-blue wash, no yellow cast), roomy relaxed leg, hems turned up in one wide cuff just above the shoes; black glossy waxed leather plain-toe derby shoes; a long dark grey cashmere fringe scarf draped loosely around the neck, both ends hanging down inside the open coat.",
-   "ref": {
-    "src": "사용자가 고른 12/28 1-A·4번 공식(블랙 롱코트 + 브이넥 + V 사이 흰 티 + 와이드 + 더비 + 머플러) — 인스타 happy_guy_jungho·esosyfashion 레퍼런스",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "블랙 롱코트",
-      "mine": "RECTO 그레이 코트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "브이넥 + 흰 티",
-      "mine": "네이비 브이넥 + 흰 티",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "와이드",
-      "mine": "쿠어 라이트블루 와이드",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "블랙 더비",
-      "mine": "킨치 더비",
       "status": "같음",
       "why": ""
      }
