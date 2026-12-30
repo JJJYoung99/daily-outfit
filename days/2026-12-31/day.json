@@ -43,21 +43,21 @@
  "no_auto": true,
  "outfits": [
   {
-   "pick": true,
+   "pick": false,
    "for": [
     "근무",
     "저녁 약속"
    ],
-   "title": "MASION MARGIELA 네이비 퀼팅 롱코트 + 포터리 차콜 캐시미어 크루넥 + 어나더 오피스 다크 차콜 투턱 + HARUTA 블랙 페니 로퍼",
-   "why": "퇴근하고 집에 들르지 않고 바로 가는 날이라 한 벌로 근무와 저녁 자리를 다 소화하게 짰어요. 웹툰 6화 범태하 컷(다크 롱코트 + 다크 니트 + 블랙 팬츠)의 틀에서 색은 바깥 코트(네이비) 한 군데에만 두고, 안은 차콜 니트와 거의 블랙인 차콜 슬랙스로 맞춰 코트를 벗어도 올블랙이 아니에요. 밤 체감 -10° 안팎이라 다운 롱코트, 근무일이라 신발은 끈 없는 로퍼예요. 블랙 울 롱코트들은 최근 3일 안에 입었거나 빼 달라고 한 옷이라 넣지 않았어요.",
+   "title": "AMI 블랙 더블 롱코트 + 포터리 차콜 캐시미어 크루넥 + 어나더 오피스 다크 차콜 투턱 + HARUTA 블랙 페니 로퍼",
+   "why": "퇴근하고 집에 들르지 않고 바로 가는 날이라 한 벌로 근무와 저녁 자리를 다 소화해요. 웹툰 30화 범태하 컷(블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠)을 옮기고 니트만 차콜로 한 단계 밝혔어요. 블랙·차콜 무채색 톤온톤이라 색이 섞이지 않고, 코트를 벗어도 올블랙이 아니에요. 밤 체감 -10° 안팎이라 종아리 기장 울 롱코트, 근무일이라 신발은 끈 없는 로퍼예요.",
    "items": [
     {
-     "id": "outer-021",
-     "note": "네이비 퀼팅 롱 다운코트, 색은 여기 한 군데만"
+     "id": "outer-066",
+     "note": "앞을 열어 입고, 밤에 추우면 잠그기"
     },
     {
      "id": "top-120",
-     "note": "차콜 캐시미어 크루넥, 코트 벗어도 한 겹으로 충분"
+     "note": "차콜 캐시미어 크루넥, 블랙 사이를 한 단계 밝게 끊기"
     },
     {
      "id": "bottom-019",
@@ -72,44 +72,37 @@
      "note": "실버 시계"
     }
    ],
-   "draw": "a dark navy quilted long down coat worn open; a charcoal grey heather cashmere crew neck sweater, relaxed fit; very dark charcoal almost black two-pleat wide straight trousers covering the ankle; black penny loafers with black socks; a small silver square watch.",
+   "draw": "a black double-breasted very oversized maxi wool coat with wide peaked lapels worn open, mid-calf length; a charcoal grey heather cashmere crew neck sweater, relaxed fit, no t-shirt visible at the neck; very dark charcoal almost black two-pleat wide straight trousers covering the ankle; black penny loafers with black socks; a small silver square watch.",
    "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 6화 범태하: 차콜 롱코트 + 블랙 터틀넥 + 블랙 팬츠 + 카멜 머플러",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 30화 범태하: 블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠 + 블랙 더비",
     "map": [
      {
       "part": "아우터",
-      "ref": "차콜 롱코트",
-      "mine": "MASION MARGIELA 네이비 퀼팅 롱코트",
-      "status": "바꿈",
-      "why": "밤 체감 -10°, 울 롱코트는 최근 3일 안에 입음"
+      "ref": "블랙 롱코트",
+      "mine": "AMI 블랙 더블 롱코트",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "상의",
-      "ref": "블랙 터틀넥",
+      "ref": "블랙 라운드 니트",
       "mine": "포터리 차콜 캐시미어 크루넥",
       "status": "바꿈",
-      "why": "코트를 벗는 자리라 한 단계 밝게"
+      "why": "코트를 벗는 자리라 올블랙을 피해 한 단계 밝게"
      },
      {
       "part": "하의",
       "ref": "블랙 팬츠",
       "mine": "어나더 오피스 다크 차콜 투턱",
-      "status": "바꿈",
-      "why": "거의 블랙인 차콜"
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "신발",
-      "ref": "컷에 신발이 안 보임",
+      "ref": "블랙 더비",
       "mine": "HARUTA 블랙 페니 로퍼",
       "status": "바꿈",
-      "why": "근무일이라 끈 없는 로퍼, 레퍼런스에 없는 부분"
-     },
-     {
-      "part": "소품",
-      "ref": "카멜 머플러",
-      "mine": "없음",
-      "status": "바꿈",
-      "why": "머플러 없음"
+      "why": "근무일이라 끈 없는 로퍼"
      }
     ]
    }
