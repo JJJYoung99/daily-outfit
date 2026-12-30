@@ -42,78 +42,12 @@
  },
  "outfits": [
   {
-   "pick": true,
-   "for": [
-    "근무",
-    "저녁 약속"
-   ],
-   "title": "RECTO 그레이 코트 + 워시드 블랙 셔츠 넣어 입기 + 다크 차콜 투턱 + 그레이 레더 스니커즈",
-   "why": "웹툰 99화 범태하 컷(블랙 셔츠를 바지 안에 넣어 입기 + 블랙 슬랙스)에 6화의 다크 차콜 롱코트를 입혔어요. 니트 없이 셔츠 한 장이라 실내에서 깔끔하고, 블랙 셔츠와 다크 차콜 바지가 무채색 톤온톤이에요. 바지가 코트보다 어두워서 순서도 맞아요.",
-   "items": [
-    {
-     "id": "outer-024",
-     "note": "앞을 열고"
-    },
-    {
-     "id": "top-042",
-     "note": "워시드 블랙 셔츠, 단추 하나 풀고 바지 안에 넣기"
-    },
-    {
-     "id": "bottom-019",
-     "note": "다크 차콜 투턱(넉넉한 핏)"
-    },
-    {
-     "id": "shoes-023",
-     "note": "그레이 레더 스니커즈"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
-    }
-   ],
-   "draw": "an oversized dark melange grey long wool coat worn OPEN; a washed faded black cotton button-up shirt with chest pocket, top button open, neatly TUCKED INTO the trousers with a thin black leather belt visible; near-black dark charcoal two-pleat relaxed straight-wide tailored trousers covering the ankle; light grey leather german trainer sneakers; a small silver square watch. No scarf.",
-   "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 99화 범태하: 블랙 셔츠 넣어 입기 + 블랙 슬랙스 + 벨트 / 6화: 다크 차콜 롱코트",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "다크 차콜 롱코트(6화)",
-      "mine": "RECTO 다크 그레이 코트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "블랙 셔츠 넣어 입기",
-      "mine": "ART IF ACTS 워시드 블랙 셔츠",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "블랙 슬랙스",
-      "mine": "다크 차콜 투턱",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "블랙 구두",
-      "mine": "그레이 레더 스니커즈",
-      "status": "바꿈",
-      "why": "근무일이라 스니커즈"
-     }
-    ]
-   }
-  },
-  {
    "for": [
     "근무",
     "저녁 약속"
    ],
    "title": "퍼스트플로어 토프 코트 + 흰 셔츠 넣어 입기 + siiido 블랙 와이드 + 아이보리 레더 스니커즈",
    "why": "웹툰 20화 범태하 컷(흰 드레스 셔츠, 단추 두세 개 풀기)에 44화의 그레이시 토프 롱코트를 입혔어요. 셔츠는 바지 안에 넣어요. 토프 코트가 흑백 사이를 이어 줘서 '모나미룩'이 되지 않아요.",
-   "compare": true,
    "items": [
     {
      "id": "outer-004",
@@ -169,7 +103,73 @@
       "why": "근무일이라 스니커즈"
      }
     ]
-   }
+   },
+   "pick": true
+  },
+  {
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "퍼스트플로어 토프 코트 + 워시드 블랙 셔츠 넣어 입기 + 다크 차콜 투턱 + 그레이 레더 스니커즈",
+   "why": "웹툰 99화 범태하 컷(블랙 셔츠를 바지 안에 넣고 벨트)에 44화의 그레이시 토프 롱코트를 입혔어요. 안은 블랙 셔츠와 다크 차콜 바지로 어둡게 두고, 코트만 밝은 토프예요.",
+   "items": [
+    {
+     "id": "outer-004",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-042",
+     "note": "워시드 블랙 셔츠, 단추 하나 풀고 바지 안에 넣기"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱(넉넉한 핏)"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized greyish taupe (oatmeal grey with brown undertone) long wool cashmere coat with soutien collar worn OPEN; a washed faded black cotton button-up shirt with chest pocket, top button open, neatly TUCKED INTO the trousers with a thin black leather belt visible; near-black dark charcoal two-pleat relaxed straight-wide tailored trousers covering the ankle; light grey leather german trainer sneakers; a small silver square watch. No scarf.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 99화 범태하: 블랙 셔츠 넣어 입기 + 블랙 슬랙스 + 벨트 / 44화: 그레이시 토프 롱코트",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "토프 롱코트(44화)",
+      "mine": "퍼스트플로어 오트밀 그레이 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 셔츠 넣어 입기",
+      "mine": "ART IF ACTS 워시드 블랙 셔츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 슬랙스",
+      "mine": "다크 차콜 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 구두",
+      "mine": "그레이 레더 스니커즈",
+      "status": "바꿈",
+      "why": "근무일이라 스니커즈"
+     }
+    ]
+   },
+   "compare": true
   }
  ],
  "no_auto": true,
