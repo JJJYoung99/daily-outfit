@@ -2170,10 +2170,11 @@
     "formal": 3,
     "sleeve": "l",
     "warmth": 2,
-    "desc": "블랙 슬랙스. 사용자 확인 2026-12-24: 그림처럼 붙지 않는 슬림 스트레이트, 기장은 복숭아뼈를 덮음",
+    "desc": "블랙 슬랙스. 사용자 확인 2026-12-24: 그림처럼 붙지 않는 슬림 스트레이트, 기장은 복숭아뼈를 덮음 — 2026-12-30 사용자: 딱 붙는 핏 금지",
     "brand": "SOLID HOMME",
     "acloset_cat": "정장바지",
-    "detail": "black wool trousers, slim-straight (gently tapered, NOT skinny or tight), full length: hem covers the ankle bone and rests on the shoe"
+    "detail": "black wool trousers, slim-straight (gently tapered, NOT skinny or tight), full length: hem covers the ankle bone and rests on the shoe",
+    "exclude": "tight_fit"
   },
   {
     "id": "bottom-043",
