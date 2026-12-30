@@ -2683,10 +2683,10 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "다크 네이비 숏 다운 재킷(셔츠 칼라, 지퍼)",
+    "desc": "다크 네이비 숏 다운 재킷(셔츠 칼라, 지퍼) — 2026-12-30 사용자: 그림의 밝은 네이비 X, 거의 검정에 가까운 다크 네이비",
     "brand": "TIME HOMME",
     "acloset_cat": "패딩",
-    "detail": "very dark NAVY blue (around #2a3142, clearly navy, NOT black) matte short down jacket with a shirt-style collar and front zip, softly quilted, boxy and cropped at the waist"
+    "detail": "very dark navy almost black (#1a1f2b), matte nylon short down jacket, shirt collar, hip length"
   },
   {
     "id": "outer-023",
@@ -3867,10 +3867,11 @@
     "name": "타임옴므 캐시미어 프린지 머플러 다크 그레이",
     "color": "charcoal",
     "warmth": 2,
-    "desc": "2026-12-23 도착(더한섬). 캐시미어 100% 무지 다크 그레이, 192×32cm, 끝 술 장식, 작은 블랙 TIME 라벨. 목에 걸쳐 길게 늘어뜨리는 용도",
+    "desc": "2026-12-23 도착(더한섬). 캐시미어 100% 무지 다크 그레이, 192×32cm, 끝 술 장식, 작은 블랙 TIME 라벨. 목에 걸쳐 길게 늘어뜨리는 용도 — 2026-12-30 사용자: 잃어버림(지금 없음)",
     "brand": "TIME HOMME",
     "detail": "plain solid dark charcoal grey 100% cashmere scarf, 192cm long, soft brushed surface, fringe at both ends, tiny black label",
-    "photo": "더한섬 공식 상품 사진(TH2G9AMF294M)"
+    "photo": "더한섬 공식 상품 사진(TH2G9AMF294M)",
+    "exclude": "lost"
   },
   {
     "id": "acc-012",

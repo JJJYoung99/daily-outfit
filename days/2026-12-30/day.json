@@ -47,20 +47,16 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "RECTO 그레이 코트 + 네이비 브이넥 + 흰 셔츠 넣어 입기 + 다크 차콜 투턱 + 그레이 레더 스니커즈 + 머플러",
-   "why": "웹툰 94화 범태하 컷(차콜 조끼 + 흰 셔츠 + 네이비 타이 + 블랙 슬랙스)을 겨울용으로 옮겼어요. 조끼 자리에 짙은 네이비 브이넥을 넣어서, 브이 사이로 흰 셔츠 깃이 보여요. 셔츠는 바지 안에 넣어요. 바지는 넉넉한 투턱 스트레이트라 붙지 않아요. 네이비·흰색·차콜·그레이로 쿨톤과 무채색만 써서 톤이 섞이지 않아요.",
+   "title": "RECTO 그레이 코트 + 워시드 블랙 셔츠 넣어 입기 + 다크 차콜 투턱 + 그레이 레더 스니커즈",
+   "why": "웹툰 99화 범태하 컷(블랙 셔츠를 바지 안에 넣어 입기 + 블랙 슬랙스)에 6화의 다크 차콜 롱코트를 입혔어요. 니트 없이 셔츠 한 장이라 실내에서 깔끔하고, 블랙 셔츠와 다크 차콜 바지가 무채색 톤온톤이에요. 바지가 코트보다 어두워서 순서도 맞아요.",
    "items": [
     {
      "id": "outer-024",
      "note": "앞을 열고"
     },
     {
-     "id": "top-033",
-     "note": "아주 짙은 네이비 브이넥"
-    },
-    {
-     "id": "top-010",
-     "note": "흰 셔츠, 깃만 브이넥 밖으로, 바지 안에 넣기"
+     "id": "top-042",
+     "note": "워시드 블랙 셔츠, 단추 하나 풀고 바지 안에 넣기"
     },
     {
      "id": "bottom-019",
@@ -71,29 +67,25 @@
      "note": "그레이 레더 스니커즈"
     },
     {
-     "id": "acc-011",
-     "note": "다크그레이 머플러"
-    },
-    {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "an oversized dark melange grey long wool coat worn OPEN; a very dark navy V-neck knit sweater, relaxed fit (not tight); a crisp white button-up shirt underneath with the collar showing inside the V, shirt tucked in; near-black dark charcoal two-pleat relaxed straight-wide tailored trousers covering the ankle; light grey leather german trainer sneakers; a dark grey cashmere fringe muffler; a small silver square watch.",
+   "draw": "an oversized dark melange grey long wool coat worn OPEN; a washed faded black cotton button-up shirt with chest pocket, top button open, neatly TUCKED INTO the trousers with a thin black leather belt visible; near-black dark charcoal two-pleat relaxed straight-wide tailored trousers covering the ankle; light grey leather german trainer sneakers; a small silver square watch. No scarf.",
    "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 94화 범태하: 차콜 조끼 + 흰 셔츠 + 네이비 타이 + 블랙 슬랙스",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 99화 범태하: 블랙 셔츠 넣어 입기 + 블랙 슬랙스 + 벨트 / 6화: 다크 차콜 롱코트",
     "map": [
      {
-      "part": "상의",
-      "ref": "차콜 조끼",
-      "mine": "네이비 브이넥 니트",
-      "status": "바꿈",
-      "why": "겨울이라 조끼 대신 니트, 타이의 네이비를 니트 색으로"
+      "part": "아우터",
+      "ref": "다크 차콜 롱코트(6화)",
+      "mine": "RECTO 다크 그레이 코트",
+      "status": "같음",
+      "why": ""
      },
      {
-      "part": "셔츠",
-      "ref": "흰 셔츠",
-      "mine": "POTTERY 흰 셔츠(넣어 입기)",
+      "part": "상의",
+      "ref": "블랙 셔츠 넣어 입기",
+      "mine": "ART IF ACTS 워시드 블랙 셔츠",
       "status": "같음",
       "why": ""
      },
@@ -103,13 +95,6 @@
       "mine": "다크 차콜 투턱",
       "status": "같음",
       "why": ""
-     },
-     {
-      "part": "아우터",
-      "ref": "없음(실내 컷)",
-      "mine": "RECTO 그레이 코트",
-      "status": "바꿈",
-      "why": "겨울 출근용으로 더함"
      },
      {
       "part": "신발",
@@ -126,135 +111,62 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "퍼스트플로어 토프 코트 + 블랙 브이넥 + 흰 셔츠 넣어 입기 + 다크 차콜 투턱 + 아이보리 레더 스니커즈 + 머플러",
-   "why": "웹툰 44화 범태하의 토프 롱코트에 94화의 흰 셔츠 레이어드를 합쳤어요. 블랙 브이넥 사이로 흰 셔츠 깃만 보이게 입어요. 코트가 따뜻한 토프라 흑백만 남는 '모나미룩'이 되지 않아요.",
+   "title": "퍼스트플로어 토프 코트 + 흰 셔츠 넣어 입기 + siiido 블랙 와이드 + 아이보리 레더 스니커즈",
+   "why": "웹툰 20화 범태하 컷(흰 드레스 셔츠, 단추 두세 개 풀기)에 44화의 그레이시 토프 롱코트를 입혔어요. 셔츠는 바지 안에 넣어요. 토프 코트가 흑백 사이를 이어 줘서 '모나미룩'이 되지 않아요.",
+   "compare": true,
    "items": [
     {
      "id": "outer-004",
      "note": "앞을 열고"
     },
     {
-     "id": "top-032",
-     "note": "블랙 브이넥"
-    },
-    {
      "id": "top-010",
-     "note": "흰 셔츠, 깃만 보이게, 바지 안에 넣기"
+     "note": "흰 셔츠, 단추 두 개 풀고 바지 안에 넣기"
     },
     {
-     "id": "bottom-019",
-     "note": "다크 차콜 투턱(넉넉한 핏)"
+     "id": "bottom-047",
+     "note": "블랙 코튼 와이드"
     },
     {
      "id": "shoes-015",
      "note": "아이보리 레더 스니커즈"
     },
     {
-     "id": "acc-011",
-     "note": "다크그레이 머플러"
+     "id": "acc-008",
+     "note": "실버 시계"
     }
    ],
-   "compare": true,
-   "draw": "an oversized greyish taupe (oatmeal grey with brown undertone) long wool cashmere coat with soutien collar worn OPEN; a black V-neck knit sweater, relaxed fit; a crisp white button-up shirt underneath with collar showing inside the V, tucked in; near-black dark charcoal two-pleat relaxed straight-wide tailored trousers covering the ankle; ivory leather german trainer sneakers; a dark grey cashmere fringe muffler.",
+   "draw": "an oversized greyish taupe (oatmeal grey with brown undertone) long wool cashmere coat with soutien collar worn OPEN; a crisp white cotton dress shirt with two top buttons open, neatly TUCKED INTO the trousers with a thin black leather belt visible; black cotton wide-leg trousers with slight curve covering the ankle; ivory leather german trainer sneakers; a small silver square watch. No scarf.",
    "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 44화 범태하 토프 롱코트 + 94화 흰 셔츠",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 20화 범태하: 흰 드레스 셔츠 오픈 칼라 / 44화: 그레이시 토프 롱코트",
     "map": [
      {
       "part": "아우터",
-      "ref": "토프 롱코트",
+      "ref": "토프 롱코트(44화)",
       "mine": "퍼스트플로어 오트밀 그레이 코트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
-      "ref": "블랙 터틀넥",
-      "mine": "블랙 브이넥 + 흰 셔츠",
-      "status": "바꿈",
-      "why": "니트만 입지 말고 셔츠 레이어드(사용자 요청)"
+      "ref": "흰 드레스 셔츠(20화)",
+      "mine": "POTTERY 흰 셔츠 넣어 입기",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "하의",
-      "ref": "블랙 스트레이트",
-      "mine": "다크 차콜 투턱",
+      "ref": "블랙 팬츠",
+      "mine": "siiido 블랙 와이드",
       "status": "같음",
       "why": ""
      },
      {
       "part": "신발",
-      "ref": "블랙 더비",
+      "ref": "블랙 구두",
       "mine": "아이보리 레더 스니커즈",
       "status": "바꿈",
       "why": "근무일이라 스니커즈"
-     }
-    ]
-   }
-  },
-  {
-   "for": [
-    "근무",
-    "저녁 약속"
-   ],
-   "title": "TIME HOMME 네이비 숏 패딩 + 블랙 브이넥 + 흰 긴팔 티 + GLW 블랙 와이드 데님 + 그레이 레더 스니커즈",
-   "why": "유튜브 YOUIS Look 7(브이넥 니트 안에 흰 티 목선만 살짝)을 따랐어요. 짧은 패딩에 넓은 블랙 데님으로 비율을 맞췄어요. 셋 중 가장 따뜻하고 편해요.",
-   "items": [
-    {
-     "id": "outer-022",
-     "note": "지퍼 열고"
-    },
-    {
-     "id": "top-032",
-     "note": "블랙 브이넥"
-    },
-    {
-     "id": "top-080",
-     "note": "흰 긴팔 티, 브이 사이로 목선만"
-    },
-    {
-     "id": "bottom-038",
-     "note": "블랙 와이드 데님"
-    },
-    {
-     "id": "shoes-023",
-     "note": "그레이 레더 스니커즈"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
-    }
-   ],
-   "compare": true,
-   "draw": "a dark navy short down jacket with shirt collar, hip length, zip open; a black V-neck knit sweater, relaxed fit; a white long-sleeve crew-neck tee underneath showing only at the V neckline; black wide-leg jeans covering the ankle; light grey leather german trainer sneakers; a small silver square watch.",
-   "ref": {
-    "src": "유튜브 YOUIS Look 7: 브이넥 니트 + 흰 티 목선(style/youis_study.md)",
-    "map": [
-     {
-      "part": "상의",
-      "ref": "브이넥 니트 + 흰 티",
-      "mine": "ART IF ACTS 블랙 브이넥 + 흰 긴팔 티",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "아우터",
-      "ref": "롱코트",
-      "mine": "TIME HOMME 네이비 숏 패딩",
-      "status": "바꿈",
-      "why": "출근길 체감 -6°라 따뜻한 패딩"
-     },
-     {
-      "part": "하의",
-      "ref": "와이드",
-      "mine": "GLW 블랙 와이드 데님",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "저먼 트레이너",
-      "mine": "그레이 레더 스니커즈",
-      "status": "같음",
-      "why": ""
      }
     ]
    }

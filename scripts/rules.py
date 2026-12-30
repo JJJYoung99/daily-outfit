@@ -33,6 +33,13 @@ GATE_FROM = "2026-12-28"  # 이 날짜부터 모든 규칙을 강제한다(그 �
 BROWNS = {"brown", "darkbrown", "camel", "beige", "khaki", "taupe"}
 LIGHTS = {"ivory", "cream", "white", "beige"}
 THIN_SUBS = {"tee", "longsleeve", "tank"}
+# 나중에 생긴 사유(잃어버림·남 줌 등)는 지난 날짜 코디까지 막지 않는다.
+AFTER_THE_FACT = {"lost", "given_away", "removed", "tight_fit"}
+
+
+def _today():
+    import datetime as _d
+    return (_d.datetime.utcnow() + _d.timedelta(hours=9)).strftime("%Y-%m-%d")
 # 웜·쿨 톤(2026-12-21·12-30 사용자: "웜톤 쿨톤 맞춰야지"). 블랙·화이트·그레이·차콜은 중립이라 어디에나 된다.
 WARM = {"brown", "darkbrown", "camel", "beige", "khaki", "taupe", "ivory", "cream", "oatmeal", "olive", "red", "pink"}
 COOL = {"navy", "blue", "lightblue", "skyblue", "bluegray", "near-black indigo", "muted teal blue", "teal", "darkgreen", "greengray"}
@@ -190,7 +197,7 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
             c = closet.get(it["id"])
             if not c:
                 bad.append(f'{tag}: 옷장에 없는 옷 {it["id"]}')
-            elif c.get("exclude"):
+            elif c.get("exclude") and not (c["exclude"] in AFTER_THE_FACT and d["date"] < _today()):
                 bad.append(f'{tag}: 빼 둔 옷 {c["name"]}({c["exclude"]})')
             else:
                 items.append(c)
