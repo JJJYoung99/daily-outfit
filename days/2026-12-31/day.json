@@ -1,0 +1,442 @@
+{
+ "date": "2026-12-31",
+ "weekday": "목",
+ "weather": {
+  "place": "서울",
+  "summary": "오후 비·눈 가능, 밤 한파",
+  "low": -8,
+  "high": 3,
+  "rain": 65,
+  "note": "낮 최고 3°에 오후 3~6시 강수확률 57~65%, 밤 9시 이후 체감 -9~-12°로 뚝 떨어져요. 가죽 신발에 두꺼운 아우터로 골랐고, 저녁 실내에서 벗어도 니트 한 겹이면 돼요."
+ },
+ "tpo": {
+  "label": "근무(11~19시) → 저녁 약속",
+  "source": "Google 캘린더 근무 캘린더에서 11~19시 근무(OT), 개인 캘린더에서 20:30 저녁 약속(장소 미정, 끝나는 시간 임시) 확인. 실내라 아우터를 벗으니 니트 한 겹으로도 춥지 않게 고름",
+  "checked": "Google 캘린더(근무·개인·중요·기본) 12/30 19:50 확인",
+  "events": [
+   {
+    "time": "11:00~19:00",
+    "kind": "근무",
+    "ages": "확인 못 함",
+    "dress": "근무(실내, 단정하고 편하게)",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본)",
+     "at": "2026-12-31 10:00~19:00 출퇴근",
+     "feels": -1,
+     "precip": 65
+    }
+   },
+   {
+    "time": "20:30~22:30",
+    "kind": "저녁 약속",
+    "ages": "확인 못 함",
+    "dress": "실내, 아우터 벗음, 단정한 차림 (장소 미정)",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본)",
+     "at": "2026-12-31 20:00~23:00 이동·귀가",
+     "feels": -6,
+     "precip": 21
+    }
+   }
+  ]
+ },
+ "no_auto": true,
+ "outfits": [
+  {
+   "pick": true,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "RECTO 블랙 발마칸 코트 + 브라운야드 블랙 니트 + 시도 다크브라운 투턱 + 그레이 레더 스니커즈",
+   "why": "웹툰 30화 범태하 컷(블랙 롱코트 + 블랙 라운드 니트)에서 하의만 다크브라운 투턱으로 바꿔 포인트를 하의 한 군데로 뒀어요. 저녁엔 코트를 벗어도 니트 한 겹이라 춥지 않고, 신발은 가죽 스니커즈라 오후 비에도 괜찮아요.",
+   "items": [
+    {
+     "id": "outer-026",
+     "note": "앞을 잠그지 않고 열어서"
+    },
+    {
+     "id": "top-029",
+     "note": "블랙 크루넥 니트"
+    },
+    {
+     "id": "bottom-006",
+     "note": "다크브라운 투턱, 포인트는 하의 하나"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a black balmacaan long wool coat worn open; a black crew neck knit sweater; dark chocolate brown two-pleat balloon trousers covering the ankle; light grey leather german trainer sneakers; a small silver square watch.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 30화 범태하: 블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠 + 블랙 더비",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "RECTO 블랙 발마칸 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 라운드 니트",
+      "mine": "브라운야드 블랙 니트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 팬츠",
+      "mine": "시도 다크브라운 투턱",
+      "status": "바꿈",
+      "why": "하의 한 군데 포인트"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "그레이 레더 스니커즈",
+      "status": "바꿈",
+      "why": "비 오는 근무일이라 가죽 스니커즈"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "지오송지오 블랙 롱패딩 + 더니트컴퍼니 블랙 캐시미어 모크넥 + SONGZIO 블랙 와이드 + 킨치 블랙 더비",
+   "why": "6화 범태하 컷의 차콜 롱코트 + 블랙 터틀넥 + 블랙 팬츠를 가장 추운 날에 맞게 롱패딩으로 바꿨어요. 올블랙이라 실버 시계로만 끊어요.",
+   "items": [
+    {
+     "id": "outer-005",
+     "note": "롱패딩, 종아리 기장"
+    },
+    {
+     "id": "top-116",
+     "note": "블랙 캐시미어 모크넥"
+    },
+    {
+     "id": "bottom-027",
+     "note": "블랙 와이드, 발목 덮기"
+    },
+    {
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a black oversized hooded long puffer parka down to the calves; a thin black cashmere mock neck knit; black wide-leg trousers covering the ankle; black leather derby shoes, a small silver square watch.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 6화 범태하: 차콜 롱코트 + 블랙 터틀넥 + 블랙 팬츠 + 카멜 머플러",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "차콜 롱코트",
+      "mine": "지오송지오 블랙 롱패딩",
+      "status": "바꿈",
+      "why": "영하 체감 -10°라 패딩"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 터틀넥",
+      "mine": "더니트컴퍼니 블랙 캐시미어 모크넥",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 팬츠",
+      "mine": "SONGZIO 블랙 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 구두",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "K2 차콜 후드 패딩 + 더니트컴퍼니 그레이 캐시미어 모크넥 + 어나더 오피스 차콜 핀스트라이프 + 그레이 레더 스니커즈",
+   "why": "35화 범태하 컷의 차콜 코트 + 다크 팬츠 톤을 차콜 패딩과 그레이 이너로 옮겼어요. 전부 무채색 안에서 명도만 달라요.",
+   "items": [
+    {
+     "id": "outer-019",
+     "note": "차콜 후드 다운 파카"
+    },
+    {
+     "id": "top-115",
+     "note": "그레이 캐시미어 모크넥"
+    },
+    {
+     "id": "bottom-058",
+     "note": "차콜 핀스트라이프 와이드"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a charcoal grey down parka with hood; a thin grey cashmere mock neck knit; dark charcoal pinstripe wide-leg tailored trousers covering the ankle; light grey leather german trainer sneakers; a small silver square watch.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 35화 범태하: 차콜 코트 + 블랙 청키 골지 터틀넥 + 다크 팬츠",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "차콜 코트",
+      "mine": "K2 차콜 후드 패딩",
+      "status": "바꿈",
+      "why": "추위"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 청키 터틀넥",
+      "mine": "더니트컴퍼니 그레이 캐시미어 모크넥",
+      "status": "바꿈",
+      "why": "톤 한 단계 밝게"
+     },
+     {
+      "part": "하의",
+      "ref": "다크 팬츠",
+      "mine": "ADER ERROR 차콜 핀스트라이프 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "없음",
+      "mine": "그레이 레더 스니커즈",
+      "status": "바꿈",
+      "why": "컷에 신발 없음"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "MASION MARGIELA 네이비 퀼팅 코트 + 그레이 터틀넥 + BEGIN 차콜 스트라이프 팬츠 + 블랙 페니 로퍼",
+   "why": "네이비 한 색만 아우터에 두고 안은 무채색으로 맞췄어요. 35화 컷의 코트 + 터틀넥 + 다크 팬츠 구성을 따랐어요.",
+   "items": [
+    {
+     "id": "outer-021",
+     "note": "네이비 퀼팅 롱코트"
+    },
+    {
+     "id": "top-028",
+     "note": "그레이 터틀넥 니트"
+    },
+    {
+     "id": "bottom-043",
+     "note": "차콜 스트라이프 팬츠"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a dark navy quilted long down coat; a grey turtleneck knit; charcoal striped relaxed trousers covering the ankle; black penny loafers; a small silver square watch.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 35화 범태하: 차콜 코트 + 블랙 청키 골지 터틀넥 + 다크 팬츠",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "차콜 코트",
+      "mine": "MASION MARGIELA 네이비 퀼팅 코트",
+      "status": "바꿈",
+      "why": "포인트 색 한 가지"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 터틀넥",
+      "mine": "그레이 터틀넥",
+      "status": "바꿈",
+      "why": "톤"
+     },
+     {
+      "part": "하의",
+      "ref": "다크 팬츠",
+      "mine": "BEGIN 차콜 스트라이프 팬츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "없음",
+      "mine": "블랙 페니 로퍼",
+      "status": "바꿈",
+      "why": "컷에 신발 없음"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "PRADA 블랙 숏 패딩 + 더니트컴퍼니 블랙 캐시미어 모크넥 + ART IF ACTS 블랙 벌룬 데님 + DR. MARTENS 블랙 구두",
+   "why": "30화 범태하 컷의 올블랙에 숏 패딩을 얹은 가벼운 버전이에요. 숏 패딩 안엔 얇은 모크넥만 입었어요.",
+   "items": [
+    {
+     "id": "outer-007",
+     "note": "경량 숏 패딩"
+    },
+    {
+     "id": "top-116",
+     "note": "블랙 캐시미어 모크넥"
+    },
+    {
+     "id": "bottom-021",
+     "note": "블랙 벌룬 데님"
+    },
+    {
+     "id": "shoes-022",
+     "note": "닥터마틴 블랙 구두"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a black lightweight short puffer jacket; a thin black cashmere mock neck knit; black balloon denim jeans covering the ankle; black leather derby shoes; a small silver square watch.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 30화 범태하: 블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠 + 블랙 더비",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "PRADA 블랙 숏 패딩",
+      "status": "바꿈",
+      "why": "가벼운 날"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 라운드 니트",
+      "mine": "블랙 캐시미어 모크넥",
+      "status": "바꿈",
+      "why": "얇은 이너"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 팬츠",
+      "mine": "블랙 벌룬 데님",
+      "status": "바꿈",
+      "why": "데님"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "DR. MARTENS 블랙 구두",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "DISCOVERY 블랙 롱패딩 + ART IF ACTS 블랙 브이넥 니트 + siiido 블랙 커브드 + 아이보리 레더 스니커즈",
+   "why": "30화 올블랙 구성에 신발만 아이보리로 힘을 뺐어요. 패딩은 퍼 후드라 따뜻하고 저녁 체감 -10°에도 버텨요.",
+   "items": [
+    {
+     "id": "outer-020",
+     "note": "퍼 후드 롱패딩"
+    },
+    {
+     "id": "top-032",
+     "note": "블랙 브이넥 니트"
+    },
+    {
+     "id": "bottom-036",
+     "note": "블랙 커브드 데님"
+    },
+    {
+     "id": "shoes-015",
+     "note": "아이보리 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a black long puffer parka with faux fur hood; a black v-neck knit sweater; black curved denim jeans covering the ankle; ivory leather trainer sneakers; a small silver square watch.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 30화 범태하: 블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠 + 블랙 더비",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "DISCOVERY 블랙 롱패딩",
+      "status": "바꿈",
+      "why": "추위"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 라운드 니트",
+      "mine": "ART IF ACTS 블랙 브이넥 니트",
+      "status": "바꿈",
+      "why": "브이넥"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 팬츠",
+      "mine": "siiido 블랙 커브드 데님",
+      "status": "바꿈",
+      "why": "데님"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "아이보리 레더 스니커즈",
+      "status": "바꿈",
+      "why": "힘 빼기"
+     }
+    ]
+   }
+  }
+ ],
+ "refs": [
+  {
+   "label": "W Korea · 블랙 코트로 일주일 나기",
+   "url": "https://www.wkorea.com/2026/11/30/블랙-코트로-일주일-나기-시크한-출근-룩에서-우아한/"
+  }
+ ]
+}
