@@ -47,8 +47,8 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "RECTO 그레이 코트 + 밀리토라 아이보리 골지 니트 + 다크그린 벨벳 와이드 + 그레이 레더 스니커즈 + 머플러",
-   "why": "웹툰 범태하 공식(롱코트 + 니트 한 장 + 와이드, 포인트 하나)을 따랐어요. 니트는 12/23에 새로 산 밀리토라 아이보리 헤비 골지예요. 두툼하고 형태가 잡혀 몸 선이 안 드러나고, 밝은 색이 얼굴을 환하게 해요. 포인트는 한 번도 안 입은 다크그린 벨벳 와이드 하나만 줬어요. 벨벳 광택이 그레이 울 코트와 소재 대비가 돼요. 근무가 끝나고 바로 저녁 약속에 가도 단정해요.",
+   "title": "RECTO 그레이 코트 + 밀리토라 아이보리 골지 니트 + SOLID HOMME 블랙 슬랙스 + 그레이 레더 스니커즈 + 머플러",
+   "why": "웹툰 6화 범태하 컷(다크 차콜 코트 + 아이보리 청키 골지 터틀넥 + 블랙 팬츠)을 옮겼어요. 아이보리 골지는 12/23에 산 밀리토라 헤비 골지라 두툼하고 형태가 잡혀요. 하의는 블랙, 코트는 다크 그레이로 무채색이라 아이보리와 톤이 부딪히지 않아요. 웹툰의 블랙 구두는 근무일이라 그레이 레더 스니커즈로 바꿨어요.",
    "items": [
     {
      "id": "outer-024",
@@ -59,8 +59,8 @@
      "note": "새 옷: 아이보리 헤비 골지 크루넥"
     },
     {
-     "id": "bottom-012",
-     "note": "안 입던 옷: 다크그린 벨벳 와이드"
+     "id": "bottom-042",
+     "note": "블랙 슬림 스트레이트 슬랙스"
     },
     {
      "id": "shoes-023",
@@ -75,37 +75,37 @@
      "note": "실버 시계"
     }
    ],
-   "draw": "an oversized dark melange grey long wool coat worn OPEN; a thick ivory heavy ribbed cotton crew-neck sweater; dark forest-green velvet wide-leg trousers with soft sheen, full length; light grey leather german trainer sneakers; a dark grey cashmere fringe muffler; a small silver square watch.",
+   "draw": "an oversized dark melange grey long wool coat worn OPEN; a thick ivory heavy ribbed cotton crew-neck sweater; black slim straight tailored trousers covering the ankle; light grey leather german trainer sneakers; a dark grey cashmere fringe muffler; a small silver square watch.",
    "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」 범태하 공식(롱코트+니트+와이드, 포인트 하나), 유튜브 YOUIS 밝은 이너로 얼굴 대비(style/youis_study.md)",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판 Tears on a Withered Flower) 6화 범태하: 다크 차콜 코트 + 아이보리 청키 골지 터틀넥 + 블랙 팬츠",
     "map": [
      {
       "part": "아우터",
-      "ref": "롱코트",
-      "mine": "RECTO 그레이 코트",
+      "ref": "다크 차콜 코트",
+      "mine": "RECTO 다크 멜란지 그레이 코트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
-      "ref": "밝은 니트(얼굴 대비)",
-      "mine": "밀리토라 아이보리 골지",
-      "status": "같음",
-      "why": ""
+      "ref": "아이보리 청키 골지 터틀넥",
+      "mine": "밀리토라 아이보리 골지 크루넥",
+      "status": "바꿈",
+      "why": "터틀넥이 아니라 크루넥"
      },
      {
       "part": "하의",
-      "ref": "와이드, 포인트 색 하나",
-      "mine": "다크그린 벨벳 와이드",
+      "ref": "블랙 팬츠",
+      "mine": "SOLID HOMME 블랙 슬랙스",
       "status": "같음",
       "why": ""
      },
      {
       "part": "신발",
-      "ref": "저스니커즈",
+      "ref": "블랙 구두",
       "mine": "그레이 레더 스니커즈",
-      "status": "같음",
-      "why": ""
+      "status": "바꿈",
+      "why": "근무일이라 스니커즈"
      }
     ]
    }
@@ -115,125 +115,125 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "TIME HOMME 네이비 숏 패딩 + siiido 오트밀 모크넥 + siiido 딥인디고 커브드 데님 + 아이보리 레더 스니커즈",
-   "why": "짧은 아우터에 넓은 커브드 데님으로 비율을 맞추는 YOUIS 방식이에요. 네이비 패딩과 딥인디고 생지를 같은 짙은 청색 계열로 잇고, 오트밀 모크넥으로 얼굴 쪽만 밝혔어요. 패딩이 두꺼워 셋 중 가장 따뜻하고 편해요.",
-   "items": [
-    {
-     "id": "outer-022",
-     "note": "지퍼 열고"
-    },
-    {
-     "id": "top-117",
-     "note": "오트밀 리브 모크넥(도톰)"
-    },
-    {
-     "id": "bottom-022",
-     "note": "딥인디고 생지 커브드"
-    },
-    {
-     "id": "shoes-015",
-     "note": "아이보리 레더 스니커즈"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
-    }
-   ],
-   "draw": "a dark navy short down jacket with shirt collar, hip length, zip open; an oatmeal grey-beige thick ribbed mock-neck sweater, relaxed fit; deep indigo raw denim curved wide-leg jeans, full length; ivory leather low-top german trainer sneakers; a small silver square watch.",
-   "ref": {
-    "src": "유튜브 YOUIS 크롭 아우터+와이드 비율 보정, 톤온톤(style/youis_study.md)",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "짧은 아우터",
-      "mine": "TIME HOMME 숏 패딩",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "상의",
-      "ref": "오트밀 니트",
-      "mine": "siiido 오트밀 모크넥",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "하의",
-      "ref": "넓은 데님",
-      "mine": "siiido 딥인디고 커브드",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "흰/아이보리 저스니커즈",
-      "mine": "아이보리 레더 스니커즈",
-      "status": "같음",
-      "why": ""
-     }
-    ]
-   }
-  },
-  {
-   "for": [
-    "근무",
-    "저녁 약속"
-   ],
-   "title": "RECTO 블랙 발마칸 + 밀리토라 네이비 골지 니트 + 노이어 네이비 투턱 + 뉴발란스 그레이 + 머플러",
-   "why": "블랙과 네이비로 톤을 맞춘 코디예요. 니트는 12/23에 새로 산 밀리토라 네이비 헤비 골지이고, 바지는 한 번도 안 입은 노이어 네이비 투턱이에요. 니트와 바지를 같은 네이비로 이어 세로선이 길어 보여요. 신발은 YOUIS처럼 회색 뉴발란스로 캐주얼하게 내렸어요.",
+   "title": "RECTO 블랙 발마칸 + 브라운야드 블랙 니트 + 시도 다크브라운 투턱 + 그레이 레더 스니커즈 + 머플러",
+   "why": "직접 정하신 공식(블랙 아우터 + 블랙 니트, 포인트는 하의 하나, 레더 스니커즈)이에요. 웹툰 35화 범태하 컷(어두운 롱코트 + 블랙 니트 + 어두운 팬츠)과 같은 틀이에요. 포인트는 다크브라운 투턱 하나이고, 나머지는 무채색이라 톤이 섞이지 않아요.",
    "items": [
     {
      "id": "outer-026",
      "note": "앞을 열고"
     },
     {
-     "id": "top-123",
-     "note": "새 옷: 네이비 헤비 골지 크루넥"
+     "id": "top-029",
+     "note": "블랙 크루넥 니트"
     },
     {
-     "id": "bottom-020",
-     "note": "안 입던 옷: 네이비 투턱"
+     "id": "bottom-006",
+     "note": "다크브라운 투턱"
     },
     {
-     "id": "shoes-026",
-     "note": "뉴발란스 2002 그레이"
+     "id": "shoes-023",
+     "note": "그레이 레더 스니커즈"
     },
     {
      "id": "acc-011",
      "note": "다크그레이 머플러"
     }
    ],
-   "draw": "a black balmacaan long wool coat with stand collar worn OPEN; a thick navy heavy ribbed cotton crew-neck sweater; navy two-pleat wide tailored trousers, full length; grey New Balance 2002-style sneakers; a dark grey cashmere fringe muffler.",
+   "draw": "a black balmacaan long wool coat with stand collar worn OPEN; a black crew-neck knit sweater; dark chocolate-brown cotton two-pleat balloon wide trousers covering the ankle; light grey leather german trainer sneakers; a dark grey cashmere fringe muffler.",
    "ref": {
-    "src": "유튜브 YOUIS 톤온톤 롱코트(style/youis_study.md), 네이버 웹툰 범태하 롱코트 공식",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판 Tears on a Withered Flower) 35화 범태하: 차콜 롱코트 + 블랙 골지 터틀넥 + 다크 팬츠 / 사용자 공식(12/17)",
     "map": [
      {
       "part": "아우터",
-      "ref": "블랙 롱코트",
+      "ref": "차콜 롱코트",
       "mine": "RECTO 블랙 발마칸",
+      "status": "바꿈",
+      "why": "차콜 대신 블랙(사용자 공식)"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 골지 터틀넥",
+      "mine": "브라운야드 블랙 크루넥",
+      "status": "바꿈",
+      "why": "터틀넥 아님"
+     },
+     {
+      "part": "하의",
+      "ref": "다크 팬츠",
+      "mine": "시도 다크브라운 투턱",
+      "status": "바꿈",
+      "why": "사용자 공식: 포인트는 하의 하나"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 구두",
+      "mine": "그레이 레더 스니커즈",
+      "status": "바꿈",
+      "why": "근무일이라 스니커즈"
+     }
+    ]
+   }
+  },
+  {
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "퍼스트플로어 토프 코트 + 포터리 차콜 캐시미어 니트 + 어나더 오피스 다크 차콜 투턱 + 아이보리 레더 스니커즈 + 머플러",
+   "why": "웹툰 44화 범태하 컷(그레이시 토프 롱코트 + 블랙 터틀넥 + 블랙 팬츠 + 블랙 머플러)을 옮겼어요. 퍼스트플로어 오트밀 그레이 코트가 웹툰의 토프 색과 가장 가까워요. 안은 차콜 니트와 거의 블랙인 다크 차콜 슬랙스로 무채색만 썼어요.",
+   "items": [
+    {
+     "id": "outer-004",
+     "note": "앞을 열고"
+    },
+    {
+     "id": "top-120",
+     "note": "차콜 캐시미어 크루넥"
+    },
+    {
+     "id": "bottom-019",
+     "note": "다크 차콜 투턱"
+    },
+    {
+     "id": "shoes-015",
+     "note": "아이보리 레더 스니커즈"
+    },
+    {
+     "id": "acc-011",
+     "note": "다크그레이 머플러, 두 번 감기"
+    }
+   ],
+   "draw": "an oversized greyish taupe (oatmeal grey with brown undertone) long wool cashmere coat with soutien collar worn OPEN; a charcoal fine cashmere crew-neck sweater; near-black dark charcoal two-pleat straight tailored trousers covering the ankle; ivory leather german trainer sneakers; a dark grey cashmere fringe muffler wrapped twice around the neck.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판 Tears on a Withered Flower) 44화 범태하: 그레이시 토프 롱코트 + 블랙 터틀넥 + 블랙 스트레이트 팬츠 + 블랙 머플러",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "토프 롱코트",
+      "mine": "퍼스트플로어 오트밀 그레이 코트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
-      "ref": "니트 한 장",
-      "mine": "밀리토라 네이비 골지",
-      "status": "같음",
-      "why": ""
+      "ref": "블랙 터틀넥",
+      "mine": "포터리 차콜 크루넥",
+      "status": "바꿈",
+      "why": "블랙 터틀넥이 3일 안에 입었거나 목이 따가움"
      },
      {
       "part": "하의",
-      "ref": "투턱 와이드",
-      "mine": "노이어 네이비 투턱",
+      "ref": "블랙 스트레이트",
+      "mine": "어나더 오피스 다크 차콜 투턱",
       "status": "같음",
       "why": ""
      },
      {
       "part": "신발",
-      "ref": "회색 러닝 스니커즈",
-      "mine": "뉴발란스 2002 그레이",
-      "status": "같음",
-      "why": ""
+      "ref": "블랙 더비",
+      "mine": "아이보리 레더 스니커즈",
+      "status": "바꿈",
+      "why": "근무일이라 스니커즈"
      }
     ]
    }

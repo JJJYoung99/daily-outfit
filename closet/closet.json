@@ -1762,10 +1762,11 @@
     "formal": 2,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "다크그린 벨벳 와이드 팬츠",
+    "desc": "다크그린 벨벳 와이드 팬츠 — 2026-12-30 사용자: 코디에서 빼라",
     "brand": "MASION MINED",
     "acloset_cat": "긴바지",
-    "detail": "very dark bottle-green velvet/corduroy trousers, almost black-green with a soft sheen, wide straight leg, full length"
+    "detail": "very dark bottle-green velvet/corduroy trousers, almost black-green with a soft sheen, wide straight leg, full length",
+    "exclude": "removed"
   },
   {
     "id": "bottom-013",

@@ -33,6 +33,9 @@ GATE_FROM = "2026-12-28"  # 이 날짜부터 모든 규칙을 강제한다(그 �
 BROWNS = {"brown", "darkbrown", "camel", "beige", "khaki", "taupe"}
 LIGHTS = {"ivory", "cream", "white", "beige"}
 THIN_SUBS = {"tee", "longsleeve", "tank"}
+# 웜·쿨 톤(2026-12-21·12-30 사용자: "웜톤 쿨톤 맞춰야지"). 블랙·화이트·그레이·차콜은 중립이라 어디에나 된다.
+WARM = {"brown", "darkbrown", "camel", "beige", "khaki", "taupe", "ivory", "cream", "oatmeal", "olive", "red", "pink"}
+COOL = {"navy", "blue", "lightblue", "skyblue", "bluegray", "near-black indigo", "muted teal blue", "teal", "darkgreen", "greengray"}
 CASUAL_INNER = {"hoodie", "sweat"}
 REF_KINDS = ("유튜브", "youtube", "인스타", "instagram", "웹툰", "룩북", "lookbook", "핀터레스트", "pinterest",
              "블로그", "무신사", "29cm", "매거진", "http")
@@ -128,6 +131,11 @@ def combo_problems(items):
         peek = light and all(t["sub"] in THIN_SUBS for t in light) and any(t["color"] not in LIGHTS and t["sub"] == "knit" for t in tops)
         if o["color"] == "black" and light and not peek:
             bad.append(f'블랙 아우터 안에 밝은 이너 X(차콜·그레이 아우터로): {o["name"]}')
+    body = tops + ([bottom] if bottom else [])
+    warm = [i["name"] for i in body if i["color"] in WARM]
+    cool = [i["name"] for i in body if i["color"] in COOL]
+    if warm and cool:
+        bad.append(f'웜·쿨 톤 섞임 X(상의·하의 톤을 맞춘다): 웜 {", ".join(warm)} + 쿨 {", ".join(cool)}')
     for t in tops:
         if t.get("no_layer_inside") and len(tops) > 1:
             bad.append(f'{t["name"]}은 핏이 붙어 다른 상의와 겹쳐 입지 않아요')
