@@ -7,12 +7,12 @@
   "low": -8,
   "high": 3,
   "rain": 65,
-  "note": "낮 최고 3°에 오후 3~6시 강수확률 57~65%, 밤 9시 이후 체감 -9~-12°로 뚝 떨어져요. 가죽 신발에 두꺼운 아우터로 골랐고, 저녁 실내에서 벗어도 니트 한 겹이면 돼요."
+  "note": "낮 최고 3°에 오후 3~6시 강수확률 57~65%, 밤 9시 이후 체감 -9~-12°로 뚝 떨어져요. 퇴근 후 바로 약속에 가니 롱코트 한 벌로 끝까지 버티고, 실내에서 벗어도 캐시미어 니트 한 겹이면 돼요."
  },
  "tpo": {
-  "label": "근무(11~19시) → 저녁 약속",
+  "label": "근무(11~19시, OT) → 집에 들르지 않고 바로 20:30 저녁 약속",
   "source": "Google 캘린더 근무 캘린더에서 11~19시 근무(OT), 개인 캘린더에서 20:30 저녁 약속(장소 미정, 끝나는 시간 임시) 확인. 실내라 아우터를 벗으니 니트 한 겹으로도 춥지 않게 고름",
-  "checked": "Google 캘린더(근무·개인·중요·기본) 12/30 19:50 확인",
+  "checked": "Google 캘린더(근무·개인·기본) 12/30 20:30 다시 확인",
   "events": [
    {
     "time": "11:00~19:00",
@@ -48,61 +48,61 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "RECTO 블랙 발마칸 코트 + 브라운야드 블랙 니트 + 시도 다크브라운 투턱 + 그레이 레더 스니커즈",
-   "why": "웹툰 30화 범태하 컷(블랙 롱코트 + 블랙 라운드 니트)에서 하의만 다크브라운 투턱으로 바꿔 포인트를 하의 한 군데로 뒀어요. 저녁엔 코트를 벗어도 니트 한 겹이라 춥지 않고, 신발은 가죽 스니커즈라 오후 비에도 괜찮아요.",
+   "title": "MASION MARGIELA 네이비 퀼팅 롱코트 + 포터리 차콜 캐시미어 크루넥 + 어나더 오피스 다크 차콜 투턱 + HARUTA 블랙 페니 로퍼",
+   "why": "퇴근하고 집에 들르지 않고 바로 가는 날이라 한 벌로 근무와 저녁 자리를 다 소화하게 짰어요. 웹툰 6화 범태하 컷(다크 롱코트 + 다크 니트 + 블랙 팬츠)의 틀에서 색은 바깥 코트(네이비) 한 군데에만 두고, 안은 차콜 니트와 거의 블랙인 차콜 슬랙스로 맞춰 코트를 벗어도 올블랙이 아니에요. 밤 체감 -10° 안팎이라 다운 롱코트, 근무일이라 신발은 끈 없는 로퍼예요. 블랙 울 롱코트들은 최근 3일 안에 입었거나 빼 달라고 한 옷이라 넣지 않았어요.",
    "items": [
     {
-     "id": "outer-026",
-     "note": "앞을 잠그지 않고 열어서"
+     "id": "outer-021",
+     "note": "네이비 퀼팅 롱 다운코트, 색은 여기 한 군데만"
     },
     {
-     "id": "top-029",
-     "note": "블랙 크루넥 니트"
+     "id": "top-120",
+     "note": "차콜 캐시미어 크루넥, 코트 벗어도 한 겹으로 충분"
     },
     {
-     "id": "bottom-006",
-     "note": "다크브라운 투턱, 포인트는 하의 하나"
+     "id": "bottom-019",
+     "note": "거의 블랙인 다크 차콜 투턱, 발목 덮기"
     },
     {
-     "id": "shoes-023",
-     "note": "그레이 레더 스니커즈"
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼, 도톰한 블랙 양말"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a black balmacaan long wool coat worn open; a black crew neck knit sweater; dark chocolate brown two-pleat balloon trousers covering the ankle; light grey leather german trainer sneakers; a small silver square watch.",
+   "draw": "a dark navy quilted long down coat worn open; a charcoal grey heather cashmere crew neck sweater, relaxed fit; very dark charcoal almost black two-pleat wide straight trousers covering the ankle; black penny loafers with black socks; a small silver square watch.",
    "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 30화 범태하: 블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠 + 블랙 더비",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 6화 범태하: 차콜 롱코트 + 블랙 터틀넥 + 블랙 팬츠 + 카멜 머플러",
     "map": [
      {
       "part": "아우터",
-      "ref": "블랙 롱코트",
-      "mine": "RECTO 블랙 발마칸 코트",
-      "status": "같음",
-      "why": ""
+      "ref": "차콜 롱코트",
+      "mine": "MASION MARGIELA 네이비 퀼팅 롱코트",
+      "status": "바꿈",
+      "why": "밤 체감 -10°, 울 롱코트는 최근 3일 안에 입음"
      },
      {
       "part": "상의",
-      "ref": "블랙 라운드 니트",
-      "mine": "브라운야드 블랙 니트",
-      "status": "같음",
-      "why": ""
+      "ref": "블랙 터틀넥",
+      "mine": "포터리 차콜 캐시미어 크루넥",
+      "status": "바꿈",
+      "why": "코트를 벗는 자리라 한 단계 밝게"
      },
      {
       "part": "하의",
       "ref": "블랙 팬츠",
-      "mine": "시도 다크브라운 투턱",
+      "mine": "어나더 오피스 다크 차콜 투턱",
       "status": "바꿈",
-      "why": "하의 한 군데 포인트"
+      "why": "거의 블랙인 차콜"
      },
      {
-      "part": "신발",
-      "ref": "블랙 더비",
-      "mine": "그레이 레더 스니커즈",
+      "part": "소품",
+      "ref": "카멜 머플러",
+      "mine": "없음",
       "status": "바꿈",
-      "why": "비 오는 근무일이라 가죽 스니커즈"
+      "why": "머플러 없음"
      }
     ]
    }
