@@ -127,8 +127,8 @@ def strict_combo_problems(items):
     inner = tops + ([bottom] if bottom else [])
     if inner and all(i["color"] == "black" for i in inner):
         bad.append("코트 벗으면 올블랙 X(실내): 상의나 하의 하나는 차콜·그레이 등으로(12/9)")
-    if len(tops) > 2:
-        bad.append("레이어드는 코디당 하나까지(상의 2겹까지, 12/19)")
+    if len(tops) > 1:  # 2026-12-31 사용자: "전부 레이어드네, 태하가 그렇게 입나?" → 상의는 한 장
+        bad.append("레이어드 X: 상의는 한 장만(태하처럼 셔츠 한 장 또는 니트 한 장, 12/31)")
     if any(t["sub"] == "knit" and "브이넥" in t["name"] for t in tops) and any(t["sub"] == "shirt" for t in tops):
         bad.append("브이넥 + 셔츠 깃 레이어드 X(태하 룩 아님, 12/30)")
     if any(t["id"] == "top-117" for t in tops) and any(o["color"] in {"black", "gray", "charcoal", "darkgray"} for o in outers):
@@ -287,9 +287,9 @@ def strict_day_problems(d, closet, days_by_date=None):
     knit_only = [o for o in outs if tops_of(o) and all(t["sub"] in {"knit", "polo"} for t in tops_of(o))]
     def shirt_or_v(o):  # 12/30 사용자: "셔츠 레이어드나 브이넥 활용"
         ts = tops_of(o)
-        return any(t["sub"] == "shirt" for t in ts) or (any("브이넥" in t["name"] for t in ts) and any(t["sub"] in THIN_SUBS for t in ts))
+        return any(t["sub"] == "shirt" or "브이넥" in t["name"] for t in ts)
     if outs and not any(shirt_or_v(o) for o in outs):
-        bad.append("셔츠나 브이넥+티 코디가 하나도 없음(니트만 계속 X, 12/30)")
+        bad.append("셔츠나 브이넥 코디가 하나도 없음(니트만 계속 X, 12/30)")
     if len(knit_only) * 2 > len(outs):
         bad.append(f"니트만 입은 코디가 {len(knit_only)}/{len(outs)}개: 절반 이하로(12/30)")
     from collections import Counter

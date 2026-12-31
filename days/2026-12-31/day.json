@@ -49,62 +49,58 @@
     "저녁 약속"
    ],
    "repeat_ok": "출근에 입을 롱코트가 퍼스트플로어 하나뿐(렉토 2벌 금지, AMI는 출근용 X)이라 어제 추천 코트를 다시 씀",
-   "title": "퍼스트플로어 토프 코트 + 블랙 브이넥 + V 사이 흰 티 + 쿠어 크림 와이드 + 킨치 블랙 더비",
-   "why": "12/28에 말씀하신 공식(롱코트 + 브이넥 + V 사이 흰 티 + 와이드 + 블랙 더비)을 그대로 옮겼어요. 토프 코트는 브라운빛이라 바지를 크림 와이드로 맞춰 웜·뉴트럴 톤으로 정리했어요. 코트를 벗으면 블랙 브이넥 + 크림 바지라 모나미·올블랙이 아니에요. 비 예보라 비브람 밑창 더비예요. 출근용 롱코트가 이것 하나뿐이라 어제 코트를 다시 썼어요.",
+   "title": "[남자남자] 퍼스트플로어 토프 코트 + 블랙 캐시미어 모크넥 한 장 + 다크 차콜 투턱 + 킨치 블랙 더비",
+   "why": "웹툰 44화 범태하(토프 롱코트 + 블랙 터틀넥 + 블랙 스트레이트)를 그대로 옮겼어요. 안에는 니트 한 장만 입어요. 바지만 다크 차콜로 바꿔 코트를 벗어도 올블랙이 아니에요. 비 예보라 비브람 밑창 더비예요.",
    "items": [
     {
      "id": "outer-004",
-     "note": "앞 열고"
+     "note": "오버핏, 앞 열고"
     },
     {
-     "id": "top-032",
-     "note": "블랙 브이넥 니트"
+     "id": "top-116",
+     "note": "블랙 캐시미어 모크넥 한 장"
     },
     {
-     "id": "top-079",
-     "note": "V 사이로 살짝 보이는 흰 티"
-    },
-    {
-     "id": "bottom-018",
-     "note": "크림 와이드, 발목 덮기"
+     "id": "bottom-019",
+     "note": "거의 블랙인 다크 차콜 투턱"
     },
     {
      "id": "shoes-029",
-     "note": "블랙 더비, 블랙 양말"
+     "note": "블랙 더비"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a taupe oatmeal-grey (brownish grey) wool long coat with soutien collar worn open, below the knee; a black V-neck knit sweater, relaxed fit, with a white t-shirt slightly visible in the V; cream wide-leg chino trousers covering the ankle; black leather derby shoes with chunky rubber soles; a small silver square watch. No scarf, no shirt collar.",
+   "draw": "a clearly OVERSIZED warm taupe oatmeal-grey wool balmacaan long coat with soutien collar, dropped wide shoulders and roomy A-line body, worn open, below the knee; a single black cashmere low mock-neck sweater (no shirt, no t-shirt visible); very dark charcoal almost black two-pleat wide straight trousers covering the ankle; black leather derby shoes with chunky rubber soles; a small silver square watch. Masculine, minimal. No scarf.",
    "ref": {
-    "src": "사용자 지정 공식(12/28) + 웹툰 「시든 꽃에 눈물을」 44화 범태하 토프 롱코트",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」 44화 범태하: 토프 롱코트 + 블랙 터틀넥 + 블랙 스트레이트",
     "map": [
      {
       "part": "아우터",
-      "ref": "토프 롱코트(44화)",
+      "ref": "토프 롱코트",
       "mine": "퍼스트플로어 토프 코트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
-      "ref": "브이넥 + V 사이 흰 티",
-      "mine": "ART IF ACTS 블랙 브이넥 + 흰 티",
+      "ref": "블랙 터틀넥 한 장",
+      "mine": "더니트컴퍼니 블랙 캐시미어 모크넥",
       "status": "같음",
       "why": ""
      },
      {
       "part": "하의",
-      "ref": "블랙 와이드나 연청 와이드",
-      "mine": "쿠어 크림 와이드",
+      "ref": "블랙 스트레이트",
+      "mine": "어나더오피스 다크 차콜 투턱",
       "status": "바꿈",
-      "why": "토프 코트와 웜톤 맞춤"
+      "why": "실내 올블랙 피함"
      },
      {
       "part": "신발",
-      "ref": "블랙 더비",
+      "ref": "블랙 구두",
       "mine": "킨치 블랙 더비",
       "status": "같음",
       "why": ""
@@ -118,65 +114,61 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "마르지엘라 네이비 롱 다운코트 + 네이비 브이넥 + V 사이 흰 티 + 우영미 연청 와이드 + 블랙 레더 스니커즈",
-   "why": "같은 공식을 쿨톤으로 옮겼어요. 네이비 브이넥 + 흰 티 + 연청 와이드는 12/28에 고르신 방향이에요. 롱 다운이라 비·영하에 가장 따뜻해요. 신발은 비에 괜찮은 블랙 레더 스니커즈예요.",
+   "title": "[남자남자] 마르지엘라 네이비 롱 다운코트 + 차콜 셔츠 한 장(넣어 입기) + 블랭크룸 블랙 초콜릿 투턱 + 하루타 블랙 로퍼",
+   "why": "웹툰 99화 범태하(셔츠 한 장을 바지에 넣고 슬랙스 + 벨트)를 옮겼어요. 셔츠는 실내 올블랙을 피하려고 차콜로 했어요. 아주 오버핏인 네이비 롱 다운이 비·영하를 막아 줘요. 다크 톤만 써서 남자다운 무드예요.",
    "items": [
     {
      "id": "outer-021",
-     "note": "앞 열고"
+     "note": "아주 오버핏, 앞 열고"
     },
     {
-     "id": "top-033",
-     "note": "아주 짙은 네이비 브이넥"
+     "id": "top-064",
+     "note": "차콜 셔츠 한 장, 바지에 넣고 단추 하나 풀기"
     },
     {
-     "id": "top-012",
-     "note": "V 사이로 살짝 보이는 흰 티"
+     "id": "bottom-040",
+     "note": "블랙에 가까운 투턱 + 블랙 벨트"
     },
     {
-     "id": "bottom-025",
-     "note": "아주 와이드한 연청"
-    },
-    {
-     "id": "shoes-003",
-     "note": "블랙 레더 저먼 트레이너"
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a navy quilted long down coat below the knee worn open; a very dark navy V-neck knit sweater, relaxed fit, with a white t-shirt slightly visible in the V; very wide light-wash blue straight jeans covering the shoes partly; black leather low-top trainers; a small silver square watch. No scarf, no shirt collar.",
+   "draw": "a VERY OVERSIZED dark navy quilted long down coat with huge cocoon-like volume, dropped shoulders far past the shoulder line, very wide sleeves, nearly ankle length, worn open; a single charcoal relaxed button-up shirt with the top button open, TUCKED INTO the trousers with a thin black leather belt visible (no t-shirt, no knit); near-black two-pleat semi-wide straight trousers covering the ankle; black penny loafers; a small silver square watch. Masculine, minimal. No scarf.",
    "ref": {
-    "src": "사용자 지정 공식(12/28: 롱코트 + 브이넥 + V 사이 흰 티 + 연청 와이드) — 인스타 느좋남 레퍼런스",
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」 99화 범태하: 셔츠 한 장 넣어 입기 + 블랙 슬랙스 + 벨트",
     "map": [
      {
       "part": "아우터",
-      "ref": "블랙·회색 롱코트",
-      "mine": "마르지엘라 네이비 롱 다운코트",
-      "status": "바꿈",
-      "why": "비·영하, 쿨톤"
+      "ref": "(실내 컷)",
+      "mine": "마르지엘라 네이비 롱 다운",
+      "status": "없음",
+      "why": "비·영하 출퇴근"
      },
      {
       "part": "상의",
-      "ref": "네이비 브이넥 + 흰 티",
-      "mine": "ART IF ACTS 네이비 브이넥 + 흰 티",
-      "status": "같음",
-      "why": ""
+      "ref": "블랙 셔츠 한 장, 넣어 입기",
+      "mine": "YOUTH 차콜 셔츠, 넣어 입기",
+      "status": "바꿈",
+      "why": "실내 올블랙 피함"
      },
      {
       "part": "하의",
-      "ref": "연청 와이드",
-      "mine": "우영미 연청 와이드",
+      "ref": "블랙 슬랙스 + 벨트",
+      "mine": "블랭크룸 블랙 초콜릿 투턱 + 벨트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "신발",
-      "ref": "블랙 더비",
-      "mine": "블랙 레더 스니커즈",
-      "status": "바꿈",
-      "why": "비 예보"
+      "ref": "블랙 구두",
+      "mine": "하루타 블랙 로퍼",
+      "status": "같음",
+      "why": ""
      }
     ]
    }
@@ -187,61 +179,65 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "노아르라르메스 브라운 무스탕 + 흰 긴팔 티 + 쿠어 아이보리 와이드 + 아이보리 레더 스니커즈",
-   "why": "고르셨던 무스탕 레퍼런스(브라운 시어링 + 밝은 이너 + 에크루 와이드)를 옮겼어요. 무스탕은 핏이 붙어 안에 얇은 티만 돼요. 브라운·아이보리 웜톤 톤온톤이에요.",
+   "title": "[센스] 노아르라르메스 브라운 무스탕 + 흰 긴팔 티 한 장 + 시도 생지 커브드 + 투스페이스 블랙 스니커즈 + 모스콧 안경",
+   "why": "고르셨던 인스타 무스탕 레퍼런스(브라운 무스탕 + 진청 벌룬 커브드)를 옮겼어요. 오버핏 무스탕에 거의 블랙인 생지 커브드로 실루엣을 잡았어요. 한 번도 안 쓴 모스콧 렘토쉬 안경으로 포인트를 줬어요. 무스탕은 핏이 붙어 안에 얇은 티 한 장만 입어요.",
    "items": [
     {
      "id": "outer-029",
-     "note": "앞 열고"
+     "note": "오버핏, 앞 열고"
     },
     {
      "id": "top-070",
-     "note": "흰 긴팔 티"
+     "note": "흰 긴팔 티 한 장"
     },
     {
-     "id": "bottom-003",
-     "note": "아이보리 와이드"
+     "id": "bottom-022",
+     "note": "생지 커브드, 밑단 살짝 쌓이게"
     },
     {
-     "id": "shoes-015",
-     "note": "아이보리 레더 스니커즈"
+     "id": "shoes-003",
+     "note": "블랙 레더 저먼 트레이너"
+    },
+    {
+     "id": "acc-012",
+     "note": "모스콧 렘토쉬 매트 블랙"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a brown suede shearling jacket with cream fleece collar worn open, hip length; a plain white long-sleeve t-shirt; ivory wide-leg chino trousers covering the ankle; ivory leather low-top trainers; a small silver square watch. No scarf.",
+   "draw": "an OVERSIZED boxy dark brown shearling leather jacket with big cream shearling collar and trim, dropped shoulders, wide body, hip length, worn open; a single plain white long-sleeve t-shirt; raw unwashed charcoal-black curved balloon-leg jeans with a slight stack at the hem; black leather low-top trainers; matte black thick panto acetate glasses; a small silver square watch. Off-duty idol style. No scarf.",
    "ref": {
-    "src": "유튜브 쇼츠 @fashionnam 「무스탕 코디 모음」(12/19 사용자가 고른 레퍼런스)",
+    "src": "인스타그램 outfitnotes 무스탕 컷(12/19 사용자가 고른 레퍼런스: 브라운 무스탕 + 진청 벌룬 커브드)",
     "map": [
      {
       "part": "아우터",
-      "ref": "브라운 시어링",
+      "ref": "브라운 무스탕",
       "mine": "노아르라르메스 브라운 무스탕",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
-      "ref": "라이트그레이 니트",
-      "mine": "흰 긴팔 티",
-      "status": "바꿈",
-      "why": "무스탕 안에 얇은 이너만"
+      "ref": "밝은 이너",
+      "mine": "흰 긴팔 티 한 장",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "하의",
-      "ref": "에크루 와이드",
-      "mine": "쿠어 아이보리 와이드",
+      "ref": "진청 벌룬 커브드",
+      "mine": "시도 생지 커브드",
       "status": "같음",
       "why": ""
      },
      {
       "part": "신발",
-      "ref": "브라운 신발",
-      "mine": "아이보리 레더 스니커즈",
-      "status": "바꿈",
-      "why": "비 예보"
+      "ref": "(확인 못 함)",
+      "mine": "투스페이스 블랙 스니커즈",
+      "status": "확인 못 함",
+      "why": "비 예보라 레더 스니커즈"
      }
     ]
    }
