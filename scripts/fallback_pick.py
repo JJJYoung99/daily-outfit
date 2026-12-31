@@ -11,7 +11,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CLOSET = [i for i in json.loads((ROOT / "closet" / "closet.json").read_text(encoding="utf-8")) if not i.get("exclude")]
 import sys; sys.path.insert(0, str(ROOT / "scripts"))
 from usage import history, tier  # noqa: E402
-from rules import combo_problems as rules_combo  # noqa: E402
+from rules import combo_problems, strict_combo_problems  # noqa: E402
+rules_combo = lambda c: combo_problems(c) + strict_combo_problems(c)  # noqa: E731
 USED, _ = history()
 TIER_W = {"premium": 2.0, "designer": 1.8, "core": 1.4, "basic": 0.6}
 
