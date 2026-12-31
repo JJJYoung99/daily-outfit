@@ -1,0 +1,305 @@
+{
+ "date": "2027-01-01",
+ "weekday": "금",
+ "weather": {
+  "place": "서울",
+  "summary": "맑음, 종일 강추위",
+  "low": -13,
+  "high": -7,
+  "rain": 2,
+  "note": "출근길 10~11시 체감 -16~-18°, 퇴근 19시 체감 -12°예요. 눈·비는 없어요. 롱패딩이나 퀼팅 코트처럼 두꺼운 아우터만 골랐고, 실내에서는 벗고 상의 한 장으로 지내요."
+ },
+ "tpo": {
+  "label": "근무(11~19시) → 바로 귀가",
+  "source": "Google 캘린더 근무 캘린더 1/1 11~19시, 개인·기본 캘린더 1/1 일정 없음",
+  "checked": "2026-12-31 12:30 Google 캘린더(근무·개인·기본) 1/1~1/2 확인",
+  "events": [
+   {
+    "time": "11:00~19:00",
+    "kind": "근무",
+    "ages": "확인 못 함",
+    "dress": "근무(실내, 단정하고 편하게)",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본, 12/31 02:53)",
+     "at": "2027-01-01 10:00~11:00 출근, 19:00~20:00 퇴근",
+     "feels": -18,
+     "precip": 0
+    }
+   }
+  ]
+ },
+ "no_auto": true,
+ "outfits": [
+  {
+   "pick": true,
+   "for": [
+    "근무"
+   ],
+   "title": "[태하 코트 룩] 마르지엘라 네이비 퀼팅 코트 + 블랙 모크넥 한 장 + 차콜 스트라이프 팬츠 + 브라운 스웨이드 스니커즈",
+   "why": "45·66화 범태하처럼 긴 코트 안에 블랙 터틀넥 한 장만 입어요. 코트는 가장 따뜻한 퀼팅 롱코트로 골랐어요. 바지를 차콜로 해서 실내에서 코트를 벗어도 올블랙이 아니에요. 머플러는 지금 없어서 뺐어요.",
+   "items": [
+    {
+     "id": "outer-021",
+     "note": "오버핏 퀼팅 롱코트, 앞 닫고"
+    },
+    {
+     "id": "top-027",
+     "note": "블랙 모크넥 니트 한 장"
+    },
+    {
+     "id": "bottom-043",
+     "note": "차콜 스트라이프"
+    },
+    {
+     "id": "shoes-002",
+     "note": "브라운 스웨이드 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an OVERSIZED dark navy quilted long coat below the knee with dropped shoulders, worn closed; a single black mock-neck knit sweater (no shirt, no t-shirt visible); charcoal grey pinstripe straight trousers covering the ankle; brown suede leather sneakers; small silver watch. Masculine, minimal, all dark. No scarf.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」 45·66화 범태하(066화 095·099): 차콜 롱코트 + 블랙 터틀넥 + 블랙 팬츠 + 블랙 머플러",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "차콜 롱코트",
+      "mine": "마르지엘라 네이비 퀼팅 코트",
+      "status": "바꿈",
+      "why": "체감 -18°라 가장 따뜻한 롱코트, 렉토 코트 금지"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 터틀넥 한 장",
+      "mine": "블랙 모크넥 니트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 슬림 팬츠",
+      "mine": "차콜 스트라이프 팬츠",
+      "status": "바꿈",
+      "why": "실내 올블랙 피함"
+     },
+     {
+      "part": "신발",
+      "ref": "브라운 구두",
+      "mine": "위더로드 브라운 스웨이드 스니커즈",
+      "status": "같음",
+      "why": "웹툰처럼 브라운, 근무일이라 구두 대신 스니커즈"
+     },
+     {
+      "part": "머플러",
+      "ref": "두꺼운 블랙 머플러",
+      "mine": "없음",
+      "status": "없음",
+      "why": "잃어버려서 지금 없음"
+     }
+    ]
+   }
+  },
+  {
+   "for": [
+    "근무"
+   ],
+   "title": "[태하 블랙 셔츠] 블랙 롱패딩 + 블랙 셔츠 한 장(넣어 입기) + 차콜 핀스트라이프 와이드 + 블랙 레더 스니커즈",
+   "why": "80·93·99화 범태하의 블랙 셔츠 한 장 룩이에요. 단추 하나를 풀고 소매를 살짝 걷고 시계를 차요. 99화처럼 위에는 블랙 롱아우터를 입고, 바지는 차콜이라 올블랙이 아니에요.",
+   "items": [
+    {
+     "id": "outer-020",
+     "note": "블랙 롱패딩"
+    },
+    {
+     "id": "top-042",
+     "note": "워시드 블랙 셔츠, 넣어 입기, 단추 하나 풀기"
+    },
+    {
+     "id": "bottom-058",
+     "note": "차콜 핀스트라이프 와이드"
+    },
+    {
+     "id": "shoes-003",
+     "note": "블랙 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a black long down parka below the knee, worn open; a single washed black button-up shirt neatly tucked into the trousers, top button open, sleeves slightly rolled; charcoal pinstripe wide trousers; black minimal leather sneakers; small silver watch on the wrist. Masculine, clean.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」 80·93·99화 범태하(080화 073, 093화 080, 099화 053·073): 블랙 셔츠 한 장 + 블랙 슬랙스 + 시계, 위에 블랙 롱코트",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트(99화)",
+      "mine": "블랙 롱패딩",
+      "status": "바꿈",
+      "why": "체감 -18°, 블랙 롱코트는 금지라 패딩"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 셔츠 한 장, 소매 걷음",
+      "mine": "워시드 블랙 셔츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 슬랙스",
+      "mine": "차콜 핀스트라이프 와이드",
+      "status": "바꿈",
+      "why": "실내 올블랙 피함"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 구두",
+      "mine": "투스페이스 블랙 레더 스니커즈",
+      "status": "바꿈",
+      "why": "근무일은 구두 X → 블랙 레더 스니커즈"
+     },
+     {
+      "part": "시계",
+      "ref": "시계",
+      "mine": "까르띠에 탱크",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "for": [
+    "근무"
+   ],
+   "title": "[태하 크루넥] 프라다 블랙 숏패딩 + 차콜 캐시미어 크루넥 한 장 + 블랙 투턱 + 그레이 레더 스니커즈",
+   "why": "100·101화 범태하의 블랙 크루넥 니트 한 장 + 블랙 슬랙스 룩이에요. 니트를 차콜로 바꿔 올블랙을 피했어요. 아우터는 짧고 따뜻한 숏패딩이에요.",
+   "items": [
+    {
+     "id": "outer-007",
+     "note": "블랙 숏패딩"
+    },
+    {
+     "id": "top-120",
+     "note": "차콜 캐시미어 크루넥 한 장"
+    },
+    {
+     "id": "bottom-040",
+     "note": "블랙 투턱"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 레더 스니커즈"
+    }
+   ],
+   "draw": "a black short down puffer jacket, worn open; a single charcoal cashmere crew-neck sweater (no shirt visible); black two-pleat straight trousers; grey minimal leather sneakers. Masculine, minimal.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」 100·101화 범태하(101화 000·007, 100화 105): 블랙 크루넥 니트 한 장 + 블랙 슬랙스 + 블랙 구두",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "없음(밤 거리, 니트만)",
+      "mine": "프라다 블랙 숏패딩",
+      "status": "바꿈",
+      "why": "체감 -18°라 아우터 필요"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 크루넥 니트 한 장",
+      "mine": "포터리 차콜 캐시미어 크루넥",
+      "status": "바꿈",
+      "why": "실내 올블랙 피함"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 슬랙스",
+      "mine": "블랭크룸 블랙 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 구두",
+      "mine": "그레이 레더 스니커즈",
+      "status": "바꿈",
+      "why": "근무일은 구두 X"
+     }
+    ]
+   }
+  },
+  {
+   "for": [
+    "근무"
+   ],
+   "title": "[태하 사무실] 퍼스트플로어 토프 코트 + 차콜 셔츠 한 장(넣어 입기) + 블랙 투턱 정장바지 + 브라운 스웨이드 스니커즈",
+   "why": "80화 사무실 범태하의 다크 그레이 셔츠 + 블랙 슬랙스 + 시계예요. 넥타이와 조끼는 옷장에 없어 셔츠 한 장으로 갔어요. 출근용 롱코트를 걸쳐요.",
+   "items": [
+    {
+     "id": "outer-004",
+     "note": "토프 코트"
+    },
+    {
+     "id": "top-064",
+     "note": "차콜 셔츠, 넣어 입기"
+    },
+    {
+     "id": "bottom-002",
+     "note": "블랙 투턱"
+    },
+    {
+     "id": "shoes-013",
+     "note": "브라운 스웨이드 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized taupe oatmeal-grey wool long coat, worn open; a single charcoal button-up shirt neatly tucked into the trousers; black two-pleat straight dress trousers; brown suede sneakers; small silver watch. Masculine, office-like.",
+   "ref": {
+    "src": "네이버 웹툰 「시든 꽃에 눈물을」 80화 범태하(080화 002~018): 다크 그레이 셔츠 + 블랙 넥타이 + 블랙 슬랙스 + 시계",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "자켓은 들고 다님",
+      "mine": "퍼스트플로어 토프 코트",
+      "status": "바꿈",
+      "why": "체감 -18° 출근"
+     },
+     {
+      "part": "상의",
+      "ref": "다크 그레이 셔츠",
+      "mine": "유스 차콜 셔츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "넥타이",
+      "ref": "블랙 넥타이",
+      "mine": "없음",
+      "status": "없음",
+      "why": "옷장에 넥타이 없음"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 슬랙스",
+      "mine": "유스 블랙 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 구두",
+      "mine": "PEMONT 브라운 스웨이드 스니커즈",
+      "status": "바꿈",
+      "why": "근무일은 구두 X, 토프 코트와 톤 맞춤"
+     }
+    ]
+   }
+  }
+ ],
+ "refs": []
+}
