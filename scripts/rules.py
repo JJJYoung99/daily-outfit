@@ -34,7 +34,16 @@ BROWNS = {"brown", "darkbrown", "camel", "beige", "khaki", "taupe"}
 LIGHTS = {"ivory", "cream", "white", "beige"}
 THIN_SUBS = {"tee", "longsleeve", "tank"}
 # 나중에 생긴 사유(잃어버림·남 줌 등)는 지난 날짜 코디까지 막지 않는다.
-AFTER_THE_FACT = {"lost", "given_away", "removed", "tight_fit"}
+AFTER_THE_FACT = {"lost", "given_away", "removed", "tight_fit", "banned", "fit"}
+# 2026-12-31 사용자: "이 규칙들 항상 있잖아" — 말로만 하던 조합 규칙을 이 날짜부터 강제한다(지난 날짜는 그대로 둔다).
+STRICT_FROM = "2026-12-31"
+MAX_OUTFITS = 4          # 하루 코디는 3개 안팎(쌓지 말고 바꾼다)
+MAX_SAME_PER_DAY = 2     # 같은 아우터·상의·하의·신발은 하루 코디 2개까지(compare 코디 제외)
+SHOE_PICK_GAP = 2        # 추천 신발은 직전 2일 추천과 다르게
+BAD_PAIRS = {  # 사용자가 직접 '안 어울린다'고 한 짝
+    ("top-117", "outer-black/gray"): "오트밀 골지 모크넥 + 블랙·그레이 코트 X(12/19)",
+}
+TOP036_BAD_OUTERS = {"outer-021", "outer-004", "outer-039", "outer-025"}  # 블루그레이 셔츠와 안 어울림(12/21)
 
 
 def _today():
@@ -103,6 +112,32 @@ def load_closet():
 def load_events():
     f = ROOT / "schedule" / "events.json"
     return json.loads(f.read_text(encoding="utf-8")).get("events", {}) if f.exists() else {}
+
+
+def strict_combo_problems(items):
+    """2026-12-31부터: 사용자가 말로 금지한 조합(메모리에만 있던 것)을 코드로."""
+    bad = []
+    outers = [i for i in items if i["cat"] == "outer"]
+    tops = [i for i in items if i["cat"] == "top"]
+    bottom = next((i for i in items if i["cat"] == "bottom"), None)
+    body = outers + tops + ([bottom] if bottom else [])
+    cols = {i["color"] for i in body}
+    if cols and cols <= {"black", "white"} and "white" in cols:
+        bad.append("모나미룩 X(블랙+화이트만): 그레이·차콜·브라운·네이비 중간 톤을 섞기(12/9)")
+    inner = tops + ([bottom] if bottom else [])
+    if inner and all(i["color"] == "black" for i in inner):
+        bad.append("코트 벗으면 올블랙 X(실내): 상의나 하의 하나는 차콜·그레이 등으로(12/9)")
+    if len(tops) > 2:
+        bad.append("레이어드는 코디당 하나까지(상의 2겹까지, 12/19)")
+    if any(t["sub"] == "knit" and "브이넥" in t["name"] for t in tops) and any(t["sub"] == "shirt" for t in tops):
+        bad.append("브이넥 + 셔츠 깃 레이어드 X(태하 룩 아님, 12/30)")
+    if any(t["id"] == "top-117" for t in tops) and any(o["color"] in {"black", "gray", "charcoal", "darkgray"} for o in outers):
+        bad.append("오트밀 골지 모크넥 + 블랙·그레이 아우터 X(12/19)")
+    if any(t["id"] == "top-036" for t in tops) and any(o["id"] in TOP036_BAD_OUTERS for o in outers):
+        bad.append("블루그레이 셔츠 + 네이비 퀼팅·그레이 코트·렉토 레더·블랙 싱글 X(12/21)")
+    if any(t["color"] in {"cream", "ivory"} and t["sub"] == "knit" for t in tops) and any(o["color"] == "black" and o["sub"] in {"blazer", "jacket"} for o in outers):
+        bad.append("크림·아이보리 니트 + 블랙 재킷 X(11/26)")
+    return bad
 
 
 def combo_problems(items):
@@ -202,6 +237,14 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
             else:
                 items.append(c)
         bad += [f"{tag}: {p}" for p in combo_problems(items)]
+        if date >= STRICT_FROM:
+            bad += [f"{tag}: {p}" for p in strict_combo_problems(items)]
+            if any(c["sub"] == "shirt" for c in items if c["cat"] == "top") and "tuck" not in str(o.get("draw", "")).lower():
+                bad.append(f"{tag}: 셔츠는 바지 안에 넣어 입기(draw에 tucked 명시, 12/19)")
+            if date[5:7] in ("10", "11", "12", "01", "02", "03", "04"):
+                bad += [f'{tag}: 얇은 여름 밴딩 바지 겨울 X: {c["name"]}' for c in items if c.get("summer_only")]
+            if evs and all(e.get("kind") == "근무" for e in evs):
+                bad += [f'{tag}: 약속 없는 근무일엔 {c["name"]} X(no_work)' for c in items if c.get("no_work")]
         for e in evs:  # 이 코디가 가는 자리마다 그 시각 날씨로 옷을 검사
             if e.get("kind") in fr or "전체" in fr:
                 # 사용자가 직접 요청한 얇은 아우터 코디는 cold_note(추위 대책)를 적으면 warmth 3 검사만 건너뛴다(2026-12-28 레더 재킷 요청)
@@ -225,6 +268,41 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
                         again = {it["id"] for it in po["items"]} & {c["id"] for c in items if c["cat"] in ("outer", "top", "bottom")}
                         for a in sorted(again):
                             bad.append(f'{tag}: {closet[a]["name"]}를 {back}일 전 추천에도 씀')
+    if date >= STRICT_FROM:
+        bad += strict_day_problems(d, closet, days_by_date)
+    return bad
+
+
+def strict_day_problems(d, closet, days_by_date=None):
+    """하루 단위 규칙(2026-12-31~): 개수, 니트만 X, 같은 옷 반복, 신발 돌려 쓰기."""
+    bad, outs = [], d.get("outfits", [])
+    if len(outs) > MAX_OUTFITS:
+        bad.append(f"코디가 {len(outs)}개: 하루 {MAX_OUTFITS}개까지(쌓지 말고 바꾸기)")
+    def tops_of(o):
+        return [closet[i["id"]] for i in o.get("items", []) if i["id"] in closet and closet[i["id"]]["cat"] == "top"]
+    knit_only = [o for o in outs if tops_of(o) and all(t["sub"] in {"knit", "polo"} for t in tops_of(o))]
+    if outs and not any(any(t["sub"] == "shirt" for t in tops_of(o)) for o in outs):
+        bad.append("셔츠 코디가 하나도 없음(니트만 계속 X, 12/30)")
+    if len(knit_only) * 2 > len(outs):
+        bad.append(f"니트만 입은 코디가 {len(knit_only)}/{len(outs)}개: 절반 이하로(12/30)")
+    from collections import Counter
+    cnt = Counter(i["id"] for o in outs if not o.get("compare") for i in o.get("items", [])
+                  if i["id"] in closet and closet[i["id"]]["cat"] in ("outer", "top", "bottom", "shoes"))
+    bad += [f'{closet[x]["name"]}가 하루 코디 {n}개에 반복(최대 {MAX_SAME_PER_DAY})' for x, n in cnt.items() if n > MAX_SAME_PER_DAY]
+    if days_by_date:
+        base = dt.date.fromisoformat(d["date"])
+        for o in outs:
+            if not o.get("pick"):
+                continue
+            mine = {i["id"] for i in o["items"] if closet.get(i["id"], {}).get("cat") == "shoes"}
+            for back in range(1, SHOE_PICK_GAP + 1):
+                p = days_by_date.get((base - dt.timedelta(days=back)).isoformat()) or {}
+                for po in p.get("outfits", []):
+                    if po.get("pick"):
+                        for x in mine & {i["id"] for i in po["items"]}:
+                            bad.append(f'추천 신발 {closet[x]["name"]}를 {back}일 전 추천에도 씀')
+    if outs and not any(o.get("pick") for o in outs):
+        bad.append("추천(pick) 코디가 없음")
     return bad
 
 
@@ -267,7 +345,7 @@ if __name__ == "__main__":
                                                  ("ref", "어디서 뭘 보고 짰는지")) if not getattr(o, f).strip()]
         if o.ref.strip() and not any(k in o.ref.lower() for k in REF_KINDS):
             probs.append("--ref에 출처 종류(유튜브·인스타그램·웹툰·룩북·링크)가 없음")
-        probs += combo_problems(items)
+        probs += combo_problems(items) + strict_combo_problems(items)
         probs += weather_problems({"src": o.src, "at": o.at, "feels": o.feels, "precip": o.precip}, items)
     elif a:
         d = json.loads(pathlib.Path(a[0]).read_text(encoding="utf-8"))

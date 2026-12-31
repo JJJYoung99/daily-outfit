@@ -54,7 +54,8 @@
     "warmth": 2,
     "desc": "라이트그레이 크루넥 니트. 얇고 몸에 붙어 촤르르 흘러내리는 핏이라 단독 착용은 안 어울림(사용자 확인 2026-12-17) — 쓸 때는 셔츠·재킷 안 이너로만",
     "brand": "더니트컴퍼니",
-    "acloset_cat": "니트"
+    "acloset_cat": "니트",
+    "exclude": "fit"
   },
   {
     "id": "top-005",
@@ -157,7 +158,8 @@
     "desc": "블랙 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "plain black tee"
+    "detail": "plain black tee",
+    "exclude": "fit"
   },
   {
     "id": "top-012",
@@ -283,7 +285,8 @@
     "desc": "블랙 케이블 니트 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "니트",
-    "no_layer_inside": true
+    "no_layer_inside": true,
+    "exclude": "fit"
   },
   {
     "id": "top-021",
@@ -312,7 +315,8 @@
     "brand": "TONYWACK",
     "acloset_cat": "가디건",
     "no_layer_inside": true,
-    "detail": "burnt olive (khaki-olive) crew-neck cardigan in baby alpaca-merino blend, short length, ribbed edges, off-center boutonniere button at upper chest, dark buttons"
+    "detail": "burnt olive (khaki-olive) crew-neck cardigan in baby alpaca-merino blend, short length, ribbed edges, off-center boutonniere button at upper chest, dark buttons",
+    "exclude": "fit"
   },
   {
     "id": "top-023",
@@ -413,7 +417,8 @@
     "desc": "블랙 크루넥 니트",
     "brand": "브라운야드",
     "acloset_cat": "니트",
-    "detail": "plain black crewneck knit sweater, relaxed fit, dropped shoulders, ribbed hem at the hip"
+    "detail": "plain black crewneck knit sweater, relaxed fit, dropped shoulders, ribbed hem at the hip",
+    "exclude": "banned"
   },
   {
     "id": "top-030",
@@ -426,7 +431,8 @@
     "warmth": 2,
     "desc": "차콜 폴로 니트, 사이즈 3이라 몸에 붙는 핏(사용자 확인 12/8·12/17). 입으면 출근룩 느낌 — 약속·주력 코디 메인 X",
     "brand": "POTTERY",
-    "acloset_cat": "니트"
+    "acloset_cat": "니트",
+    "exclude": "fit"
   },
   {
     "id": "top-031",
@@ -483,7 +489,8 @@
     "desc": "그레이 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "medium grey tee"
+    "detail": "medium grey tee",
+    "exclude": "fit"
   },
   {
     "id": "top-035",
@@ -537,7 +544,8 @@
     "warmth": 1,
     "desc": "아이보리(베이지 기운) 셔츠 (히든버튼). 핏이 많이 붙어 지금은 쉬는 옷",
     "brand": "LEARVE",
-    "acloset_cat": "셔츠"
+    "acloset_cat": "셔츠",
+    "exclude": "fit"
   },
   {
     "id": "top-039",
@@ -1069,7 +1077,8 @@
     "desc": "차콜 그래픽 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "charcoal tee with white smudged photo graphic"
+    "detail": "charcoal tee with white smudged photo graphic",
+    "exclude": "fit"
   },
   {
     "id": "top-077",
@@ -1083,7 +1092,8 @@
     "desc": "블루그레이 그래픽 반팔티 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "반팔 티셔츠",
-    "detail": "blue-grey tee with dark face graphic"
+    "detail": "blue-grey tee with dark face graphic",
+    "exclude": "fit"
   },
   {
     "id": "top-078",
@@ -1602,7 +1612,8 @@
     "brand": "더니트컴퍼니",
     "acloset_cat": "니트",
     "photo": "공식 제품 사진(더니트컴퍼니 파인 캐시미어 100 모크넥 크림)",
-    "detail": "off-white, almost pure white (very faint ivory, not beige) ultra-fine 100% cashmere sweater with a low mock neck, very thin, soft and drapey, regular fit"
+    "detail": "off-white, almost pure white (very faint ivory, not beige) ultra-fine 100% cashmere sweater with a low mock neck, very thin, soft and drapey, regular fit",
+    "exclude": "fit"
   },
   {
     "id": "bottom-001",
@@ -1806,7 +1817,8 @@
     "warmth": 2,
     "desc": "블랙 스트레이트 데님. 골반 쪽이 타이트함(사용자 확인)",
     "brand": "JUNNE",
-    "acloset_cat": "청바지"
+    "acloset_cat": "청바지",
+    "exclude": "fit"
   },
   {
     "id": "bottom-016",
@@ -2159,7 +2171,8 @@
     "desc": "그레이 밴딩 슬랙스",
     "brand": "쿠어",
     "acloset_cat": "정장바지",
-    "season": "summer"
+    "season": "summer",
+    "summer_only": true
   },
   {
     "id": "bottom-042",
@@ -2203,7 +2216,8 @@
     "brand": "ADER ERROR",
     "acloset_cat": "정장바지",
     "season": "summer",
-    "detail": "black elastic-waist relaxed wide wool trousers"
+    "detail": "black elastic-waist relaxed wide wool trousers",
+    "summer_only": true
   },
   {
     "id": "bottom-045",
@@ -2231,7 +2245,8 @@
     "desc": "차콜 밴딩 슬랙스",
     "brand": "",
     "acloset_cat": "정장바지",
-    "season": "summer"
+    "season": "summer",
+    "summer_only": true
   },
   {
     "id": "bottom-047",
@@ -2260,7 +2275,8 @@
     "desc": "블랙 밴딩 테이퍼드 슬랙스",
     "brand": "ZARA",
     "acloset_cat": "정장바지",
-    "season": "summer"
+    "season": "summer",
+    "summer_only": true
   },
   {
     "id": "bottom-049",
@@ -2369,7 +2385,8 @@
     "desc": "차콜 밴딩 팬츠 — 와이드 아님, 얇은 여름용(사용자 확인 12/7)",
     "brand": "쿠어",
     "acloset_cat": "긴바지",
-    "season": "summer"
+    "season": "summer",
+    "summer_only": true
   },
   {
     "id": "bottom-057",
@@ -2700,7 +2717,8 @@
     "desc": "카멜 더블 롱코트",
     "brand": "쿠어",
     "acloset_cat": "코트",
-    "detail": "rich camel brown (around #a8703a, warm medium-deep, not light beige) wool DOUBLE-BREASTED long coat with peak lapels and dark brown buttons, knee-length or slightly below, relaxed fit"
+    "detail": "rich camel brown (around #a8703a, warm medium-deep, not light beige) wool DOUBLE-BREASTED long coat with peak lapels and dark brown buttons, knee-length or slightly below, relaxed fit",
+    "exclude": "fit"
   },
   {
     "id": "outer-024",
@@ -2715,7 +2733,8 @@
     "brand": "RECTO",
     "acloset_cat": "코트",
     "detail": "dark melange charcoal-grey (black and white yarns mixed, reads dark grey, not light grey) brushed handmade wool-alpaca coat, DOUBLE-BREASTED with notched lapels, maxi length below the knee, extremely oversized roomy body, dropped padded shoulders, soft heavy drape",
-    "fits_hood_inner": true
+    "fits_hood_inner": true,
+    "exclude": "banned"
   },
   {
     "id": "outer-025",
@@ -2746,7 +2765,8 @@
     "desc": "블랙 발마칸 코트. 세미오버 정도(사용자 12/21) — 올리브 같은 웜톤 이너를 넣으면 어깨가 좁고 답답해 보임",
     "brand": "RECTO",
     "acloset_cat": "코트",
-    "detail": "black wool balmacaan long coat: small pointed turn-down collar (NO lapels), concealed button placket, flap hip pockets, below-the-knee length, roomy straight body, matte brushed wool"
+    "detail": "black wool balmacaan long coat: small pointed turn-down collar (NO lapels), concealed button placket, flap hip pockets, below-the-knee length, roomy straight body, matte brushed wool",
+    "exclude": "banned"
   },
   {
     "id": "outer-027",
@@ -2850,7 +2870,8 @@
     "brand": "TONYWACK",
     "acloset_cat": "블레이저",
     "no_work": true,
-    "no_layer_inside": true
+    "no_layer_inside": true,
+    "exclude": "fit"
   },
   {
     "id": "outer-034",
@@ -2865,7 +2886,8 @@
     "brand": "TONYWACK",
     "acloset_cat": "블레이저",
     "no_work": true,
-    "no_layer_inside": true
+    "no_layer_inside": true,
+    "exclude": "fit"
   },
   {
     "id": "outer-035",
@@ -3163,7 +3185,8 @@
     "desc": "그레이 라운드 가디건 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "가디건",
-    "no_layer_inside": true
+    "no_layer_inside": true,
+    "exclude": "fit"
   },
   {
     "id": "outer-057",
@@ -3191,7 +3214,8 @@
     "desc": "그레이 멜란지 가디건. 안에 다른 옷을 받쳐 입지 않고 단추를 잠가 단독으로 입음 — 몸에 붙는 핏(사용자 확인 2026-12-17), 주력 코디 X",
     "brand": "RECTO",
     "acloset_cat": "가디건",
-    "no_inner": true
+    "no_inner": true,
+    "exclude": "fit"
   },
   {
     "id": "outer-059",
@@ -3205,7 +3229,8 @@
     "desc": "네이비 노르딕 니트 집업 — TONYWACK은 전부 몸에 붙는 핏(사용자 확인 12/6·12/17): 몸 라인이 드러나 주력 코디로는 피함",
     "brand": "TONYWACK",
     "acloset_cat": "니트 집업",
-    "no_layer_inside": true
+    "no_layer_inside": true,
+    "exclude": "fit"
   },
   {
     "id": "outer-060",
