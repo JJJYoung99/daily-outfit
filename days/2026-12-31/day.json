@@ -48,184 +48,59 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "지오송지오 블랙 롱패딩 + 파브레가 그레이 셔츠(넣어 입기) + 블랭크룸 블랙 초콜릿 투턱 + 그레이 레더 스니커즈",
-   "why": "웹툰 99화 범태하(블랙 셔츠를 바지에 넣고 블랙 슬랙스 + 벨트)를 옮겼어요. 실내에서 코트를 벗으니 셔츠를 그레이로 바꿔 올블랙을 피했어요. 블랙·그레이 무채색이라 톤이 섞이지 않아요. 아침 강수확률 65%, 밤 체감 -6°라 종아리 기장 롱패딩, 신발은 비에 괜찮은 레더 스니커즈예요. 렉토 코트 2벌은 빼 뒀고, AMI(12/28)·퍼스트플로어(12/30)는 최근 3일 추천에 써서 추천에서 쉬어요.",
+   "repeat_ok": "출근에 입을 롱코트가 퍼스트플로어 하나뿐(렉토 2벌 금지, AMI는 출근용 X)이라 어제 추천 코트를 다시 씀",
+   "title": "퍼스트플로어 토프 코트 + 블랙 브이넥 + V 사이 흰 티 + 쿠어 크림 와이드 + 킨치 블랙 더비",
+   "why": "12/28에 말씀하신 공식(롱코트 + 브이넥 + V 사이 흰 티 + 와이드 + 블랙 더비)을 그대로 옮겼어요. 토프 코트는 브라운빛이라 바지를 크림 와이드로 맞춰 웜·뉴트럴 톤으로 정리했어요. 코트를 벗으면 블랙 브이넥 + 크림 바지라 모나미·올블랙이 아니에요. 비 예보라 비브람 밑창 더비예요. 출근용 롱코트가 이것 하나뿐이라 어제 코트를 다시 썼어요.",
    "items": [
     {
-     "id": "outer-005",
-     "note": "종아리까지 오는 롱패딩, 지퍼 열고"
+     "id": "outer-004",
+     "note": "앞 열고"
     },
     {
-     "id": "top-037",
-     "note": "그레이 셔츠, 바지에 넣고 단추 하나 풀기"
+     "id": "top-032",
+     "note": "블랙 브이넥 니트"
     },
     {
-     "id": "bottom-040",
-     "note": "블랙에 가까운 투턱, 얇은 블랙 벨트"
+     "id": "top-079",
+     "note": "V 사이로 살짝 보이는 흰 티"
     },
     {
-     "id": "shoes-023",
-     "note": "라이트그레이 레더 스니커즈"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
-    }
-   ],
-   "draw": "an oversized black hooded long down parka reaching mid-calf, worn open; a plain medium grey button-up dress shirt with the top button open, TUCKED INTO the trousers with a thin black leather belt visible; near-black (black chocolate) two-pleat wide straight trousers covering the ankle; light grey leather low-top trainers; a small silver square watch. No scarf, no knit.",
-   "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」 99화 범태하: 블랙 셔츠 넣어 입기 + 블랙 슬랙스 + 벨트",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "(실내 컷이라 없음)",
-      "mine": "지오송지오 블랙 롱패딩",
-      "status": "없음",
-      "why": "비·영하 출퇴근용"
-     },
-     {
-      "part": "상의",
-      "ref": "블랙 셔츠, 바지에 넣음",
-      "mine": "파브레가 그레이 셔츠, 넣어 입기",
-      "status": "바꿈",
-      "why": "코트 벗는 자리라 올블랙 피함"
-     },
-     {
-      "part": "하의",
-      "ref": "블랙 슬랙스 + 벨트",
-      "mine": "블랭크룸 블랙 초콜릿 투턱 + 블랙 벨트",
-      "status": "같음",
-      "why": ""
-     },
-     {
-      "part": "신발",
-      "ref": "블랙 구두",
-      "mine": "그레이 레더 스니커즈",
-      "status": "바꿈",
-      "why": "비 예보·근무일이라 스니커즈"
-     }
-    ]
-   }
-  },
-  {
-   "pick": false,
-   "for": [
-    "근무",
-    "저녁 약속"
-   ],
-   "title": "타임옴므 다크 네이비 숏패딩 + 노이어 다크 네이비 셔츠(넣어 입기) + 노이어 네이비 투턱 + HARUTA 블랙 페니 로퍼",
-   "why": "한 번도 코디에 안 나온 노이어 다크 네이비 셔츠와 노이어 네이비 투턱을 꺼냈어요. 웹툰 20화 범태하처럼 셔츠 한 장을 바지에 넣어 입고, 네이비 톤온톤으로 쿨톤만 맞췄어요. 숏패딩은 거의 검정에 가까운 다크 네이비예요. 저녁 약속이 있어 로퍼(비 OK)로 했어요.",
-   "items": [
-    {
-     "id": "outer-022",
-     "note": "거의 검정에 가까운 다크 네이비 숏패딩"
-    },
-    {
-     "id": "top-058",
-     "note": "다크 네이비 셔츠 한 장, 바지에 넣기"
-    },
-    {
-     "id": "bottom-020",
-     "note": "네이비 투턱 와이드, 블랙 벨트"
-    },
-    {
-     "id": "shoes-018",
-     "note": "블랙 페니 로퍼, 블랙 양말"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
-    }
-   ],
-   "draw": "a very dark navy almost black (#1a1f2b) matte short down jacket with shirt collar, hip length, worn open; a dark navy button-up shirt with the top button open, TUCKED INTO the trousers with a thin black leather belt visible; navy two-pleat wide trousers covering the ankle; black penny loafers with black socks; a small silver square watch. No scarf, no knit.",
-   "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」 20화 범태하: 셔츠 한 장 넣어 입기 + 와이드 + 벨트",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "블랙 롱코트",
-      "mine": "타임옴므 다크 네이비 숏패딩",
-      "status": "바꿈",
-      "why": "롱코트가 최근 3일 추천에 쓰였거나 금지라서"
-     },
-     {
-      "part": "상의",
-      "ref": "흰 셔츠, 넣어 입기",
-      "mine": "노이어 다크 네이비 셔츠, 넣어 입기",
-      "status": "바꿈",
-      "why": "네이비 톤온톤, 안 입던 옷"
-     },
-     {
-      "part": "하의",
-      "ref": "블랙 와이드 + 벨트",
-      "mine": "노이어 네이비 투턱 + 블랙 벨트",
-      "status": "바꿈",
-      "why": "네이비 톤온톤, 안 입던 옷"
-     },
-     {
-      "part": "신발",
-      "ref": "블랙 더비",
-      "mine": "HARUTA 블랙 페니 로퍼",
-      "status": "바꿈",
-      "why": "끈 없는 구두, 비 OK"
-     }
-    ]
-   }
-  },
-  {
-   "pick": false,
-   "for": [
-    "근무",
-    "저녁 약속"
-   ],
-   "title": "AMI 블랙 더블 롱코트 + 포터리 차콜 캐시미어 크루넥 + 어나더 오피스 다크 차콜 투턱 + 킨치 블랙 더비",
-   "why": "니트 코디는 하루 하나만 둬요. 웹툰 30화 범태하(블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠 + 블랙 더비)를 옮기고 니트만 차콜로 밝혀 코트를 벗어도 올블랙이 아니에요. AMI 코트는 12/28 추천에 썼던 거라 오늘은 추천이 아닌 대안으로 뒀어요.",
-   "items": [
-    {
-     "id": "outer-066",
-     "note": "앞을 열어 입고, 밤에 추우면 잠그기"
-    },
-    {
-     "id": "top-120",
-     "note": "차콜 캐시미어 크루넥, 블랙 사이를 한 단계 밝게 끊기"
-    },
-    {
-     "id": "bottom-019",
-     "note": "거의 블랙인 다크 차콜 투턱, 발목 덮기"
+     "id": "bottom-018",
+     "note": "크림 와이드, 발목 덮기"
     },
     {
      "id": "shoes-029",
-     "note": "블랙 더비, 비 와도 되는 비브람 밑창"
+     "note": "블랙 더비, 블랙 양말"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a black double-breasted very oversized maxi wool coat with wide peaked lapels worn open, mid-calf length; a charcoal grey heather cashmere crew neck sweater, relaxed fit, no t-shirt visible at the neck; very dark charcoal almost black two-pleat wide straight trousers covering the ankle; black leather derby shoes with chunky rubber soles and black socks; a small silver square watch.",
+   "draw": "a taupe oatmeal-grey (brownish grey) wool long coat with soutien collar worn open, below the knee; a black V-neck knit sweater, relaxed fit, with a white t-shirt slightly visible in the V; cream wide-leg chino trousers covering the ankle; black leather derby shoes with chunky rubber soles; a small silver square watch. No scarf, no shirt collar.",
    "ref": {
-    "src": "네이버 웹툰 「시든 꽃에 눈물을」(영문판) 30화 범태하: 블랙 롱코트 + 블랙 라운드 니트 + 블랙 팬츠 + 블랙 더비",
+    "src": "사용자 지정 공식(12/28) + 웹툰 「시든 꽃에 눈물을」 44화 범태하 토프 롱코트",
     "map": [
      {
       "part": "아우터",
-      "ref": "블랙 롱코트",
-      "mine": "AMI 블랙 더블 롱코트",
+      "ref": "토프 롱코트(44화)",
+      "mine": "퍼스트플로어 토프 코트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
-      "ref": "블랙 라운드 니트",
-      "mine": "포터리 차콜 캐시미어 크루넥",
-      "status": "바꿈",
-      "why": "코트를 벗는 자리라 올블랙을 피해 한 단계 밝게"
+      "ref": "브이넥 + V 사이 흰 티",
+      "mine": "ART IF ACTS 블랙 브이넥 + 흰 티",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "하의",
-      "ref": "블랙 팬츠",
-      "mine": "어나더 오피스 다크 차콜 투턱",
-      "status": "같음",
-      "why": ""
+      "ref": "블랙 와이드나 연청 와이드",
+      "mine": "쿠어 크림 와이드",
+      "status": "바꿈",
+      "why": "토프 코트와 웜톤 맞춤"
      },
      {
       "part": "신발",
@@ -233,6 +108,140 @@
       "mine": "킨치 블랙 더비",
       "status": "같음",
       "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "마르지엘라 네이비 롱 다운코트 + 네이비 브이넥 + V 사이 흰 티 + 우영미 연청 와이드 + 블랙 레더 스니커즈",
+   "why": "같은 공식을 쿨톤으로 옮겼어요. 네이비 브이넥 + 흰 티 + 연청 와이드는 12/28에 고르신 방향이에요. 롱 다운이라 비·영하에 가장 따뜻해요. 신발은 비에 괜찮은 블랙 레더 스니커즈예요.",
+   "items": [
+    {
+     "id": "outer-021",
+     "note": "앞 열고"
+    },
+    {
+     "id": "top-033",
+     "note": "아주 짙은 네이비 브이넥"
+    },
+    {
+     "id": "top-012",
+     "note": "V 사이로 살짝 보이는 흰 티"
+    },
+    {
+     "id": "bottom-025",
+     "note": "아주 와이드한 연청"
+    },
+    {
+     "id": "shoes-003",
+     "note": "블랙 레더 저먼 트레이너"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a navy quilted long down coat below the knee worn open; a very dark navy V-neck knit sweater, relaxed fit, with a white t-shirt slightly visible in the V; very wide light-wash blue straight jeans covering the shoes partly; black leather low-top trainers; a small silver square watch. No scarf, no shirt collar.",
+   "ref": {
+    "src": "사용자 지정 공식(12/28: 롱코트 + 브이넥 + V 사이 흰 티 + 연청 와이드) — 인스타 느좋남 레퍼런스",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙·회색 롱코트",
+      "mine": "마르지엘라 네이비 롱 다운코트",
+      "status": "바꿈",
+      "why": "비·영하, 쿨톤"
+     },
+     {
+      "part": "상의",
+      "ref": "네이비 브이넥 + 흰 티",
+      "mine": "ART IF ACTS 네이비 브이넥 + 흰 티",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "연청 와이드",
+      "mine": "우영미 연청 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "블랙 레더 스니커즈",
+      "status": "바꿈",
+      "why": "비 예보"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무",
+    "저녁 약속"
+   ],
+   "title": "노아르라르메스 브라운 무스탕 + 흰 긴팔 티 + 쿠어 아이보리 와이드 + 아이보리 레더 스니커즈",
+   "why": "고르셨던 무스탕 레퍼런스(브라운 시어링 + 밝은 이너 + 에크루 와이드)를 옮겼어요. 무스탕은 핏이 붙어 안에 얇은 티만 돼요. 브라운·아이보리 웜톤 톤온톤이에요.",
+   "items": [
+    {
+     "id": "outer-029",
+     "note": "앞 열고"
+    },
+    {
+     "id": "top-070",
+     "note": "흰 긴팔 티"
+    },
+    {
+     "id": "bottom-003",
+     "note": "아이보리 와이드"
+    },
+    {
+     "id": "shoes-015",
+     "note": "아이보리 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a brown suede shearling jacket with cream fleece collar worn open, hip length; a plain white long-sleeve t-shirt; ivory wide-leg chino trousers covering the ankle; ivory leather low-top trainers; a small silver square watch. No scarf.",
+   "ref": {
+    "src": "유튜브 쇼츠 @fashionnam 「무스탕 코디 모음」(12/19 사용자가 고른 레퍼런스)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "브라운 시어링",
+      "mine": "노아르라르메스 브라운 무스탕",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "라이트그레이 니트",
+      "mine": "흰 긴팔 티",
+      "status": "바꿈",
+      "why": "무스탕 안에 얇은 이너만"
+     },
+     {
+      "part": "하의",
+      "ref": "에크루 와이드",
+      "mine": "쿠어 아이보리 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "브라운 신발",
+      "mine": "아이보리 레더 스니커즈",
+      "status": "바꿈",
+      "why": "비 예보"
      }
     ]
    }

@@ -243,6 +243,8 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
                 bad.append(f"{tag}: 셔츠는 바지 안에 넣어 입기(draw에 tucked 명시, 12/19)")
             if date[5:7] in ("10", "11", "12", "01", "02", "03", "04"):
                 bad += [f'{tag}: 얇은 여름 밴딩 바지 겨울 X: {c["name"]}' for c in items if c.get("summer_only")]
+            if "근무" in fr:  # 2026-12-31 사용자: AMI 코트는 출근할 때 너무 커서 입기 힘듦
+                bad += [f'{tag}: {c["name"]}은 출근용 X(no_commute)' for c in items if c.get("no_commute")]
             if evs and all(e.get("kind") == "근무" for e in evs):
                 bad += [f'{tag}: 약속 없는 근무일엔 {c["name"]} X(no_work)' for c in items if c.get("no_work")]
         for e in evs:  # 이 코디가 가는 자리마다 그 시각 날씨로 옷을 검사
@@ -265,7 +267,9 @@ def day_problems(d, closet=None, events=None, days_by_date=None):
                 p = days_by_date.get((base - dt.timedelta(days=back)).isoformat())
                 for po in (p or {}).get("outfits", []):
                     if po.get("pick"):
-                        again = {it["id"] for it in po["items"]} & {c["id"] for c in items if c["cat"] in ("outer", "top", "bottom")}
+                        # 아우터가 모자랄 때(긴 코트가 하나뿐 등) repeat_ok에 이유를 적으면 아우터만 다시 쓸 수 있다
+                        cats = ("top", "bottom") if (o.get("repeat_ok") and date >= STRICT_FROM) else ("outer", "top", "bottom")
+                        again = {it["id"] for it in po["items"]} & {c["id"] for c in items if c["cat"] in cats}
                         for a in sorted(again):
                             bad.append(f'{tag}: {closet[a]["name"]}를 {back}일 전 추천에도 씀')
     if date >= STRICT_FROM:
@@ -281,8 +285,11 @@ def strict_day_problems(d, closet, days_by_date=None):
     def tops_of(o):
         return [closet[i["id"]] for i in o.get("items", []) if i["id"] in closet and closet[i["id"]]["cat"] == "top"]
     knit_only = [o for o in outs if tops_of(o) and all(t["sub"] in {"knit", "polo"} for t in tops_of(o))]
-    if outs and not any(any(t["sub"] == "shirt" for t in tops_of(o)) for o in outs):
-        bad.append("셔츠 코디가 하나도 없음(니트만 계속 X, 12/30)")
+    def shirt_or_v(o):  # 12/30 사용자: "셔츠 레이어드나 브이넥 활용"
+        ts = tops_of(o)
+        return any(t["sub"] == "shirt" for t in ts) or (any("브이넥" in t["name"] for t in ts) and any(t["sub"] in THIN_SUBS for t in ts))
+    if outs and not any(shirt_or_v(o) for o in outs):
+        bad.append("셔츠나 브이넥+티 코디가 하나도 없음(니트만 계속 X, 12/30)")
     if len(knit_only) * 2 > len(outs):
         bad.append(f"니트만 입은 코디가 {len(knit_only)}/{len(outs)}개: 절반 이하로(12/30)")
     from collections import Counter
