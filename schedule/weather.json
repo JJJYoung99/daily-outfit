@@ -1,308 +1,156 @@
 {
  "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본)",
- "saved_at": "2027-01-01 03:00 KST",
+ "saved_at": "2027-01-02 01:29 KST",
  "place": "서울(용산)",
  "note": "weather_code는 WMO 코드(0 맑음, 1-3 구름, 45/48 안개, 51-55 이슬비, 61-65 비, 71-77 눈, 80-82 소나기, 95 뇌우)",
  "days": {
-  "2027-01-01": {
-   "low": -13,
-   "high": -6,
-   "rain": 0,
-   "code": 2,
-   "hours": {
-    "00:00": {
-     "temp": -7.2,
-     "feels": -13.2,
-     "precip": 0,
-     "code": 0
-    },
-    "01:00": {
-     "temp": -8.4,
-     "feels": -14.4,
-     "precip": 0,
-     "code": 0
-    },
-    "02:00": {
-     "temp": -9.5,
-     "feels": -15.5,
-     "precip": 0,
-     "code": 0
-    },
-    "03:00": {
-     "temp": -10.5,
-     "feels": -16.5,
-     "precip": 0,
-     "code": 0
-    },
-    "04:00": {
-     "temp": -11.3,
-     "feels": -17.3,
-     "precip": 0,
-     "code": 0
-    },
-    "05:00": {
-     "temp": -12.0,
-     "feels": -18.0,
-     "precip": 0,
-     "code": 0
-    },
-    "06:00": {
-     "temp": -12.4,
-     "feels": -18.4,
-     "precip": 0,
-     "code": 0
-    },
-    "07:00": {
-     "temp": -12.8,
-     "feels": -18.6,
-     "precip": 0,
-     "code": 0
-    },
-    "08:00": {
-     "temp": -13.1,
-     "feels": -18.8,
-     "precip": 0,
-     "code": 0
-    },
-    "09:00": {
-     "temp": -12.9,
-     "feels": -18.4,
-     "precip": 0,
-     "code": 0
-    },
-    "10:00": {
-     "temp": -12.0,
-     "feels": -17.4,
-     "precip": 0,
-     "code": 0
-    },
-    "11:00": {
-     "temp": -10.8,
-     "feels": -16.2,
-     "precip": 0,
-     "code": 0
-    },
-    "12:00": {
-     "temp": -9.4,
-     "feels": -14.9,
-     "precip": 0,
-     "code": 0
-    },
-    "13:00": {
-     "temp": -8.3,
-     "feels": -13.8,
-     "precip": 0,
-     "code": 0
-    },
-    "14:00": {
-     "temp": -7.5,
-     "feels": -13.0,
-     "precip": 0,
-     "code": 0
-    },
-    "15:00": {
-     "temp": -6.9,
-     "feels": -12.2,
-     "precip": 0,
-     "code": 0
-    },
-    "16:00": {
-     "temp": -6.6,
-     "feels": -11.6,
-     "precip": 0,
-     "code": 0
-    },
-    "17:00": {
-     "temp": -6.3,
-     "feels": -11.2,
-     "precip": 0,
-     "code": 1
-    },
-    "18:00": {
-     "temp": -6.4,
-     "feels": -11.2,
-     "precip": 0,
-     "code": 1
-    },
-    "19:00": {
-     "temp": -6.5,
-     "feels": -11.1,
-     "precip": 0,
-     "code": 1
-    },
-    "20:00": {
-     "temp": -6.8,
-     "feels": -10.8,
-     "precip": 0,
-     "code": 1
-    },
-    "21:00": {
-     "temp": -6.9,
-     "feels": -11.0,
-     "precip": 0,
-     "code": 2
-    },
-    "22:00": {
-     "temp": -6.8,
-     "feels": -10.7,
-     "precip": 0,
-     "code": 2
-    },
-    "23:00": {
-     "temp": -6.9,
-     "feels": -10.8,
-     "precip": 0,
-     "code": 2
-    }
-   }
-  },
   "2027-01-02": {
    "low": -9,
    "high": -4,
    "rain": 0,
-   "code": 3,
+   "code": 2,
    "hours": {
     "00:00": {
-     "temp": -7.2,
+     "temp": -7.1,
      "feels": -10.8,
-     "precip": 0,
-     "code": 3
-    },
-    "01:00": {
-     "temp": -6.8,
-     "feels": -10.6,
      "precip": 0,
      "code": 1
     },
+    "01:00": {
+     "temp": -7.3,
+     "feels": -10.9,
+     "precip": 0,
+     "code": 2
+    },
     "02:00": {
-     "temp": -6.2,
-     "feels": -10.2,
+     "temp": -7.4,
+     "feels": -11.2,
      "precip": 0,
      "code": 1
     },
     "03:00": {
-     "temp": -6.7,
-     "feels": -10.8,
+     "temp": -7.5,
+     "feels": -11.5,
      "precip": 0,
-     "code": 0
+     "code": 1
     },
     "04:00": {
-     "temp": -7.6,
-     "feels": -11.8,
+     "temp": -7.8,
+     "feels": -11.9,
      "precip": 0,
      "code": 0
     },
     "05:00": {
-     "temp": -7.8,
-     "feels": -11.8,
+     "temp": -8.1,
+     "feels": -12.3,
      "precip": 0,
      "code": 1
     },
     "06:00": {
-     "temp": -7.9,
-     "feels": -11.9,
+     "temp": -8.0,
+     "feels": -12.5,
      "precip": 0,
      "code": 1
     },
     "07:00": {
-     "temp": -7.9,
-     "feels": -12.1,
+     "temp": -8.2,
+     "feels": -12.8,
      "precip": 0,
      "code": 1
     },
     "08:00": {
-     "temp": -8.2,
-     "feels": -12.3,
+     "temp": -8.4,
+     "feels": -13.0,
      "precip": 0,
-     "code": 0
+     "code": 1
     },
     "09:00": {
-     "temp": -7.7,
-     "feels": -12.0,
+     "temp": -8.0,
+     "feels": -12.8,
      "precip": 0,
      "code": 1
     },
     "10:00": {
-     "temp": -6.6,
-     "feels": -11.1,
+     "temp": -7.1,
+     "feels": -11.9,
      "precip": 0,
      "code": 1
     },
     "11:00": {
-     "temp": -5.5,
-     "feels": -10.3,
+     "temp": -6.0,
+     "feels": -11.1,
      "precip": 0,
      "code": 1
     },
     "12:00": {
-     "temp": -4.7,
-     "feels": -9.8,
+     "temp": -5.3,
+     "feels": -10.4,
      "precip": 0,
-     "code": 1
+     "code": 0
     },
     "13:00": {
-     "temp": -4.1,
-     "feels": -9.2,
+     "temp": -4.6,
+     "feels": -9.9,
      "precip": 0,
-     "code": 1
+     "code": 0
     },
     "14:00": {
-     "temp": -3.8,
-     "feels": -8.8,
+     "temp": -4.4,
+     "feels": -9.6,
      "precip": 0,
-     "code": 1
+     "code": 0
     },
     "15:00": {
-     "temp": -3.6,
-     "feels": -8.5,
+     "temp": -4.4,
+     "feels": -9.5,
      "precip": 0,
-     "code": 1
+     "code": 0
     },
     "16:00": {
-     "temp": -4.0,
-     "feels": -8.9,
-     "precip": 0,
-     "code": 1
-    },
-    "17:00": {
      "temp": -4.8,
      "feels": -9.9,
      "precip": 0,
      "code": 0
     },
+    "17:00": {
+     "temp": -5.5,
+     "feels": -10.5,
+     "precip": 0,
+     "code": 0
+    },
     "18:00": {
-     "temp": -5.9,
-     "feels": -10.9,
+     "temp": -6.3,
+     "feels": -11.2,
      "precip": 0,
      "code": 0
     },
     "19:00": {
-     "temp": -6.7,
-     "feels": -11.6,
+     "temp": -6.9,
+     "feels": -11.9,
      "precip": 0,
      "code": 0
     },
     "20:00": {
-     "temp": -7.4,
-     "feels": -12.3,
+     "temp": -7.5,
+     "feels": -12.4,
      "precip": 0,
      "code": 0
     },
     "21:00": {
-     "temp": -7.9,
-     "feels": -12.7,
+     "temp": -8.0,
+     "feels": -12.9,
      "precip": 0,
      "code": 0
     },
     "22:00": {
-     "temp": -8.2,
-     "feels": -13.0,
+     "temp": -8.4,
+     "feels": -13.2,
      "precip": 0,
      "code": 0
     },
     "23:00": {
-     "temp": -8.5,
-     "feels": -13.1,
+     "temp": -8.6,
+     "feels": -13.3,
      "precip": 0,
      "code": 0
     }
@@ -310,153 +158,305 @@
   },
   "2027-01-03": {
    "low": -10,
-   "high": -1,
-   "rain": 18,
-   "code": 3,
+   "high": -2,
+   "rain": 20,
+   "code": 71,
    "hours": {
     "00:00": {
-     "temp": -8.6,
-     "feels": -13.2,
-     "precip": 0,
-     "code": 0
-    },
-    "01:00": {
      "temp": -8.8,
-     "feels": -13.2,
-     "precip": 0,
-     "code": 0
-    },
-    "02:00": {
-     "temp": -8.9,
      "feels": -13.3,
      "precip": 0,
      "code": 0
     },
-    "03:00": {
-     "temp": -9.1,
+    "01:00": {
+     "temp": -9.0,
      "feels": -13.5,
      "precip": 0,
      "code": 0
     },
-    "04:00": {
-     "temp": -9.3,
+    "02:00": {
+     "temp": -9.2,
      "feels": -13.7,
      "precip": 0,
      "code": 0
     },
-    "05:00": {
+    "03:00": {
      "temp": -9.5,
-     "feels": -13.8,
-     "precip": 0,
-     "code": 0
-    },
-    "06:00": {
-     "temp": -9.6,
      "feels": -13.9,
      "precip": 0,
      "code": 0
     },
-    "07:00": {
-     "temp": -9.8,
+    "04:00": {
+     "temp": -9.7,
      "feels": -14.0,
      "precip": 0,
      "code": 0
     },
+    "05:00": {
+     "temp": -9.8,
+     "feels": -14.2,
+     "precip": 0,
+     "code": 0
+    },
+    "06:00": {
+     "temp": -10.0,
+     "feels": -14.3,
+     "precip": 0,
+     "code": 0
+    },
+    "07:00": {
+     "temp": -10.1,
+     "feels": -14.3,
+     "precip": 0,
+     "code": 0
+    },
     "08:00": {
-     "temp": -9.9,
-     "feels": -14.1,
+     "temp": -10.2,
+     "feels": -14.4,
      "precip": 0,
      "code": 0
     },
     "09:00": {
-     "temp": -9.3,
-     "feels": -13.5,
+     "temp": -9.6,
+     "feels": -13.7,
      "precip": 0,
      "code": 0
     },
     "10:00": {
-     "temp": -8.1,
-     "feels": -12.2,
+     "temp": -7.8,
+     "feels": -11.9,
      "precip": 0,
      "code": 0
     },
     "11:00": {
-     "temp": -6.7,
+     "temp": -6.4,
      "feels": -10.6,
      "precip": 0,
      "code": 0
     },
     "12:00": {
-     "temp": -5.2,
-     "feels": -9.1,
+     "temp": -5.1,
+     "feels": -9.3,
+     "precip": 0,
+     "code": 1
+    },
+    "13:00": {
+     "temp": -3.9,
+     "feels": -7.9,
+     "precip": 0,
+     "code": 1
+    },
+    "14:00": {
+     "temp": -2.8,
+     "feels": -6.8,
+     "precip": 0,
+     "code": 2
+    },
+    "15:00": {
+     "temp": -2.2,
+     "feels": -6.0,
+     "precip": 0,
+     "code": 3
+    },
+    "16:00": {
+     "temp": -1.6,
+     "feels": -5.5,
+     "precip": 3,
+     "code": 2
+    },
+    "17:00": {
+     "temp": -1.5,
+     "feels": -5.4,
+     "precip": 8,
+     "code": 1
+    },
+    "18:00": {
+     "temp": -2.0,
+     "feels": -5.8,
+     "precip": 12,
+     "code": 1
+    },
+    "19:00": {
+     "temp": -2.3,
+     "feels": -6.0,
+     "precip": 16,
+     "code": 1
+    },
+    "20:00": {
+     "temp": -2.2,
+     "feels": -5.8,
+     "precip": 19,
+     "code": 2
+    },
+    "21:00": {
+     "temp": -1.8,
+     "feels": -5.2,
+     "precip": 20,
+     "code": 3
+    },
+    "22:00": {
+     "temp": -1.9,
+     "feels": -5.1,
+     "precip": 18,
+     "code": 71
+    },
+    "23:00": {
+     "temp": -2.1,
+     "feels": -5.1,
+     "precip": 14,
+     "code": 1
+    }
+   }
+  },
+  "2027-01-04": {
+   "low": -6,
+   "high": 0,
+   "rain": 10,
+   "code": 71,
+   "hours": {
+    "00:00": {
+     "temp": -2.4,
+     "feels": -5.4,
+     "precip": 10,
+     "code": 1
+    },
+    "01:00": {
+     "temp": -2.3,
+     "feels": -5.0,
+     "precip": 7,
+     "code": 2
+    },
+    "02:00": {
+     "temp": -2.5,
+     "feels": -5.7,
+     "precip": 4,
+     "code": 2
+    },
+    "03:00": {
+     "temp": -2.5,
+     "feels": -5.8,
+     "precip": 2,
+     "code": 3
+    },
+    "04:00": {
+     "temp": -2.6,
+     "feels": -6.2,
+     "precip": 1,
+     "code": 71
+    },
+    "05:00": {
+     "temp": -3.6,
+     "feels": -7.4,
+     "precip": 0,
+     "code": 1
+    },
+    "06:00": {
+     "temp": -4.6,
+     "feels": -8.6,
+     "precip": 0,
+     "code": 0
+    },
+    "07:00": {
+     "temp": -5.4,
+     "feels": -9.5,
+     "precip": 0,
+     "code": 0
+    },
+    "08:00": {
+     "temp": -6.1,
+     "feels": -10.2,
+     "precip": 0,
+     "code": 0
+    },
+    "09:00": {
+     "temp": -5.9,
+     "feels": -10.1,
+     "precip": 0,
+     "code": 0
+    },
+    "10:00": {
+     "temp": -4.9,
+     "feels": -9.2,
+     "precip": 0,
+     "code": 0
+    },
+    "11:00": {
+     "temp": -3.8,
+     "feels": -8.3,
+     "precip": 0,
+     "code": 0
+    },
+    "12:00": {
+     "temp": -2.8,
+     "feels": -7.4,
      "precip": 0,
      "code": 0
     },
     "13:00": {
-     "temp": -3.9,
-     "feels": -7.7,
+     "temp": -1.7,
+     "feels": -6.3,
      "precip": 0,
      "code": 0
     },
     "14:00": {
-     "temp": -2.6,
-     "feels": -6.8,
+     "temp": -0.9,
+     "feels": -5.5,
      "precip": 0,
      "code": 0
     },
     "15:00": {
-     "temp": -1.9,
-     "feels": -5.9,
+     "temp": -0.3,
+     "feels": -4.9,
      "precip": 0,
-     "code": 2
-    },
-    "16:00": {
-     "temp": -1.5,
-     "feels": -5.4,
-     "precip": 5,
-     "code": 2
-    },
-    "17:00": {
-     "temp": -1.4,
-     "feels": -5.3,
-     "precip": 13,
-     "code": 2
-    },
-    "18:00": {
-     "temp": -2.0,
-     "feels": -5.9,
-     "precip": 18,
-     "code": 1
-    },
-    "19:00": {
-     "temp": -2.4,
-     "feels": -6.5,
-     "precip": 18,
      "code": 0
     },
-    "20:00": {
+    "16:00": {
+     "temp": -0.3,
+     "feels": -4.7,
+     "precip": 0,
+     "code": 0
+    },
+    "17:00": {
+     "temp": -1.5,
+     "feels": -5.8,
+     "precip": 1,
+     "code": 0
+    },
+    "18:00": {
      "temp": -2.8,
+     "feels": -7.0,
+     "precip": 2,
+     "code": 3
+    },
+    "19:00": {
+     "temp": -2.3,
+     "feels": -6.4,
+     "precip": 3,
+     "code": 3
+    },
+    "20:00": {
+     "temp": -2.4,
      "feels": -6.8,
-     "precip": 16,
-     "code": 1
+     "precip": 5,
+     "code": 3
     },
     "21:00": {
-     "temp": -2.7,
-     "feels": -6.7,
-     "precip": 14,
+     "temp": -2.3,
+     "feels": -6.9,
+     "precip": 6,
      "code": 3
     },
     "22:00": {
-     "temp": -2.4,
-     "feels": -6.4,
-     "precip": 12,
+     "temp": -2.6,
+     "feels": -6.9,
+     "precip": 6,
      "code": 3
     },
     "23:00": {
-     "temp": -2.2,
-     "feels": -6.1,
-     "precip": 10,
-     "code": 3
+     "temp": -2.8,
+     "feels": -7.0,
+     "precip": 6,
+     "code": 2
     }
    }
   }
