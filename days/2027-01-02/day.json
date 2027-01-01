@@ -1,0 +1,312 @@
+{
+ "date": "2027-01-02",
+ "weekday": "토",
+ "weather": {
+  "place": "서울",
+  "summary": "맑음, 종일 한파",
+  "low": -9,
+  "high": -4,
+  "rain": 0,
+  "note": "낮 13~15시 체감 -9°, 저녁 18시 체감 -11°예요. 눈·비는 없고 바람이 찬 편이라 두꺼운 아우터는 필수예요. 낮 약속 자리에서 코트를 벗어도 춥지 않게 단단한 셔츠·니트로 짰어요."
+ },
+ "tpo": {
+  "label": "낮 약속 → 저녁 외출(휴일)",
+  "source": "근무 일정표상 휴일, Google 캘린더 개인 캘린더 1/2 13~15시 낮 약속(임시), 18시 지인 만난 뒤 물건 찾으러 들름",
+  "checked": "2027-01-01 19:50 Google 캘린더(개인·기본·근무·여행·중요·병원) 1/2 확인, work.json·events.json 확인",
+  "events": [
+   {
+    "time": "13:00~15:00",
+    "kind": "낮 약속",
+    "ages": "확인 못 함",
+    "dress": "실내, 아우터 벗음, 단정한 차림(장소 미정)",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본, 2027-01-01 03:00 KST)",
+     "at": "2027-01-02 13:00~15:00",
+     "feels": -9,
+     "precip": 0
+    }
+   },
+   {
+    "time": "18:00~18:20",
+    "kind": "외출",
+    "ages": "확인 못 함",
+    "dress": "지인 만난 뒤 물건 찾으러 들름(실내, 짧게)",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본, 2027-01-01 03:00 KST)",
+     "at": "2027-01-02 18:00~19:00",
+     "feels": -11,
+     "precip": 0
+    }
+   }
+  ]
+ },
+ "no_auto": true,
+ "outfits": [
+  {
+   "pick": true,
+   "for": [
+    "전체"
+   ],
+   "title": "[블랙 롱코트+그레이 셔츠] AMI PARIS 블랙 더블 롱 코지 코트 + 파브레가 그레이 셔츠(넣어 입기) + 블랭크룸 블랙 초콜릿 투턱 + 하루타 블랙 페니 로퍼",
+   "why": "체감 -9~-11°라 종아리 기장 블랙 롱코트로 막고, 낮 약속에서 코트를 벗어도 그레이 셔츠 한 장으로 단정하게 떨어져요. 올블랙이 되지 않게 상의만 그레이로 끊고, 투턱 바지에 로퍼로 힘을 뺐어요. 머플러 찾으러 가는 저녁엔 코트 깃을 세워 입으세요.",
+   "items": [
+    {
+     "id": "outer-066",
+     "note": "블랙 롱코트, 앞 열고 깃 세워 입기"
+    },
+    {
+     "id": "top-037",
+     "note": "그레이 셔츠, 바지에 넣고 단추 하나 풀기"
+    },
+    {
+     "id": "bottom-040",
+     "note": "블랙 투턱, 밑단이 신발에 살짝 쌓이게"
+    },
+    {
+     "id": "shoes-018",
+     "note": "블랙 페니 로퍼"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a calf-length black double-breasted long coat worn open with the collar up; a single medium grey button-up shirt TUCKED into the trousers, top button undone; black two-tuck wide trousers pooling slightly on the shoes; black leather penny loafers; small silver watch. Modern, clean, effortless Korean style.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 30화 범태하: 블랙 롱코트 + 블랙 상의 + 블랙 팬츠 + 블랙 더비 / GQ Korea 롱코트 기사(하이넥·깃 세우기)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "AMI 블랙 더블 롱 코지 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 라운드 니트",
+      "mine": "그레이 셔츠(넣어 입기)",
+      "status": "바꿈",
+      "why": "실내에서 코트 벗어도 단정, 올블랙 피함"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 팬츠",
+      "mine": "블랭크룸 블랙 투턱",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 더비",
+      "mine": "블랙 페니 로퍼",
+      "status": "바꿈",
+      "why": "편하게 신고 벗는 로퍼"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "전체"
+   ],
+   "title": "[차콜 패딩+블랙 브이넥] K2 차콜 후드 패딩 + ART IF ACTS 블랙 브이넥 니트 + siiido 인디고 커브드 + 그레이 레더 스니커즈",
+   "why": "가장 따뜻한 편한 버전이에요. 패딩 안에 블랙 브이넥 한 장이라 벗어도 깔끔하고, 딥 인디고 커브드로 하의에만 약하게 톤을 줬어요.",
+   "items": [
+    {
+     "id": "outer-019",
+     "note": "차콜 후드 패딩, 후드는 내리고"
+    },
+    {
+     "id": "top-032",
+     "note": "블랙 브이넥 니트 한 장"
+    },
+    {
+     "id": "bottom-022",
+     "note": "딥 인디고 커브드"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a charcoal grey hooded puffer jacket worn open with the hood down; a single black V-neck knit sweater; deep dark indigo raw-denim curved wide jeans covering the ankles; grey leather sneakers; small silver watch. Relaxed modern Korean style.",
+   "ref": {
+    "src": "인스타그램 owncolor.kr 류 코디(저장한 참고 공식): 짧은 다크 아우터 + 니트 + 와이드 데님",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "다크 숏 아우터",
+      "mine": "K2 차콜 후드 패딩",
+      "status": "바꿈",
+      "why": "한파라 패딩"
+     },
+     {
+      "part": "상의",
+      "ref": "니트",
+      "mine": "블랙 브이넥 니트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "와이드 데님",
+      "mine": "인디고 커브드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "스니커즈",
+      "mine": "그레이 레더 스니커즈",
+      "status": "같음",
+      "why": ""
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "전체"
+   ],
+   "title": "[네이비 코트+화이트 셔츠] MASION MARGIELA 네이비 퀼팅 코트 + POTTERY 화이트 스트라이프 셔츠(넣어 입기) + 노이어 그레이 와이드 청바지 + ADIDAS 화이트 스니커즈",
+   "why": "네이비 코트 하나만 색으로 두고 나머지는 화이트·그레이로 맞췄어요. 스트라이프 셔츠를 청바지에 넣어 입으면 낮 약속에 깔끔하고 편해요.",
+   "items": [
+    {
+     "id": "outer-021",
+     "note": "오버핏 롱코트, 앞 열고"
+    },
+    {
+     "id": "top-040",
+     "note": "화이트 스트라이프 셔츠, 바지에 넣기"
+    },
+    {
+     "id": "bottom-004",
+     "note": "그레이 와이드 청바지, 발등 덮게"
+    },
+    {
+     "id": "shoes-012",
+     "note": "화이트 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an oversized navy quilted long coat below the knee worn open; a single white striped button-up shirt TUCKED into the trousers; light grey wide-leg denim covering the ankles; clean white sneakers; small silver watch.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 범태하 롱코트 + 셔츠 한 장 공식 / Vogue Korea 롱코트 연출 기사",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "롱코트",
+      "mine": "마르지엘라 네이비 퀼팅 코트",
+      "status": "바꿈",
+      "why": "블랙 대신 네이비"
+     },
+     {
+      "part": "상의",
+      "ref": "셔츠 한 장",
+      "mine": "화이트 스트라이프 셔츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "하의",
+      "ref": "슬랙스",
+      "mine": "그레이 와이드 청바지",
+      "status": "바꿈",
+      "why": "휴일이라 편하게"
+     },
+     {
+      "part": "신발",
+      "ref": "구두",
+      "mine": "화이트 스니커즈",
+      "status": "바꿈",
+      "why": "휴일"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "전체"
+   ],
+   "title": "[토프 코트+그레이 셔츠] 퍼스트플로어 토프 수티앵 코트 + WAVINESS 그레이 스트라이프 셔츠(넣어 입기) + 시도 다크브라운 투턱 + NEW BALANCE 그레이 스니커즈",
+   "why": "포인트는 하의 다크브라운 한 군데예요. 토프 코트와 톤온톤이라 차분하고, 그레이 스니커즈로 힘을 뺐어요.",
+   "items": [
+    {
+     "id": "outer-004",
+     "note": "토프 롱코트, 앞 열고"
+    },
+    {
+     "id": "top-054",
+     "note": "그레이 스트라이프 셔츠, 바지에 넣기"
+    },
+    {
+     "id": "bottom-006",
+     "note": "다크브라운 투턱, 밑단 신발에 쌓이게"
+    },
+    {
+     "id": "shoes-026",
+     "note": "그레이 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a taupe oatmeal-grey long wool coat worn open; a single grey striped button-up shirt TUCKED into the trousers; dark brown two-tuck wide trousers pooling on the shoes; grey sneakers; small silver watch.",
+   "ref": {
+    "src": "유튜브·웹툰 참고: 사용자 공식(하의 한 군데만 브라운 포인트 + 레더/그레이 스니커즈), 웹툰 44화 그레이시 토프 롱코트",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "그레이시 토프 롱코트",
+      "mine": "퍼스트플로어 토프 코트",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "상의",
+      "ref": "상의 한 장",
+      "mine": "그레이 스트라이프 셔츠",
+      "status": "바꿈",
+      "why": "터틀넥 대신 셔츠"
+     },
+     {
+      "part": "하의",
+      "ref": "다크 팬츠",
+      "mine": "다크브라운 투턱",
+      "status": "바꿈",
+      "why": "포인트 한 군데"
+     },
+     {
+      "part": "신발",
+      "ref": "스니커즈",
+      "mine": "그레이 스니커즈",
+      "status": "바꿈",
+      "why": "휴일이라 편하게"
+     }
+    ]
+   }
+  }
+ ],
+ "refs": [
+  {
+   "label": "GQ Korea · 코트 사기 전 필독 핏별로 달라지는 남자 롱코트",
+   "url": "https://www.gqkorea.co.kr/2025/11/10/%ec%bd%94%ed%8a%b8-%ec%82%ac%ea%b8%b0-%ec%a0%84-%ed%95%84%eb%8f%85-%ed%95%8f%eb%b3%84%eb%a1%9c-%eb%8b%ac%eb%9d%bc%ec%a7%80%eb%8a%94-%eb%82%a8%ec%9e%90-%eb%a1%b1%ec%bd%94%ed%8a%b8-%ec%98%ac%ea%b2%a8/"
+  },
+  {
+   "label": "Vogue Korea · 길면 길수록 좋은 이번 시즌 롱 코트 연출 공식",
+   "url": "https://www.vogue.co.kr/2025/10/21/%ea%b8%b8%eb%a9%b4-%ea%b8%b8%ec%88%98%eb%a1%9d-%ec%a2%8b%ec%9d%80-%ec%9d%b4%eb%b2%88-%ec%8b%9c%ec%a6%8c-%eb%a1%b1-%ec%bd%94%ed%8a%b8-%ec%97%b0%ec%b6%9c-%ea%b3%b5%ec%8b%9d/"
+  }
+ ]
+}
