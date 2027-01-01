@@ -48,59 +48,59 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "[네이비 브이넥] 마르지엘라 네이비 코트 + 네이비 브이넥 + 그레이 스트레이트 청바지 + 블랙 스웨이드 구두",
-   "why": "12/29 만남 때 입은 카멜 코트·크림 모크넥·블랙 투턱·페니 로퍼는 모두 뺐어요. 네이비 코트와 네이비 브이넥으로 위를 한 톤으로 묶고, 그레이 청바지와 스웨이드 구두로 너무 딱딱하지 않게 했어요. 코트를 벗어도 브이넥 한 장이라 단정해요.",
+   "title": "[코트+브이넥] 마르지엘라 네이비 코트 + 그레이 캐시미어 브이넥 + 차콜 핀스트라이프 와이드 + 블랙 로퍼",
+   "why": "패딩 없이 롱코트로만, 슬랙스와 로퍼로 단정하게 짰어요. 핀스트라이프 와이드가 실루엣을 젊게 잡아 줘서 정장처럼 딱딱하지 않아요. 코트를 벗으면 그레이 브이넥 한 장이라 부드러워 보여요.",
    "items": [
     {
      "id": "outer-021",
-     "note": "오버핏 퀼팅 롱코트, 앞 열고"
+     "note": "오버핏 롱코트, 앞 열고"
     },
     {
-     "id": "top-033",
-     "note": "네이비 브이넥 니트 한 장"
+     "id": "top-124",
+     "note": "그레이 캐시미어 브이넥 한 장"
     },
     {
-     "id": "bottom-030",
-     "note": "그레이 스트레이트 청바지"
+     "id": "bottom-058",
+     "note": "차콜 핀스트라이프 와이드, 발등 덮게"
     },
     {
-     "id": "shoes-004",
-     "note": "블랙 스웨이드 구두"
+     "id": "shoes-005",
+     "note": "블랙 로퍼"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "an OVERSIZED dark navy quilted long coat below the knee with dropped shoulders, worn open; a single navy V-neck knit sweater with nothing visible underneath; mid-grey straight-leg jeans covering the ankle; black suede derby shoes; small silver watch. Tonal navy, relaxed smart-casual.",
+   "draw": "an OVERSIZED dark navy quilted long wool-look coat below the knee with dropped shoulders, worn open; a single melange grey cashmere V-neck sweater with nothing visible underneath; charcoal pinstripe WIDE-leg tailored trousers with a soft drape, pooling slightly on the shoe; black leather loafers; small silver watch. Young, modern, effortless Korean style, not stiff.",
    "ref": {
-    "src": "웹툰 「시든 꽃에 눈물을」 45·66화 범태하 '롱코트 + 니트 한 장'을 브이넥·청바지로 변형",
+    "src": "웹툰 「시든 꽃에 눈물을」 45·66화 범태하: 롱코트 + 상의 한 장 + 슬랙스",
     "map": [
      {
       "part": "아우터",
       "ref": "롱코트",
-      "mine": "마르지엘라 네이비 퀼팅 코트",
+      "mine": "마르지엘라 네이비 코트",
       "status": "같음",
       "why": ""
      },
      {
       "part": "상의",
       "ref": "니트 한 장",
-      "mine": "네이비 브이넥",
+      "mine": "그레이 브이넥",
       "status": "바꿈",
-      "why": "브이넥"
+      "why": "부드럽게"
      },
      {
       "part": "하의",
-      "ref": "블랙 팬츠",
-      "mine": "그레이 청바지",
-      "status": "바꿈",
-      "why": "12/29 블랙 투턱 피함"
+      "ref": "슬랙스",
+      "mine": "차콜 핀스트라이프 와이드",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "신발",
       "ref": "구두",
-      "mine": "블랙 스웨이드 구두",
+      "mine": "블랙 로퍼",
       "status": "같음",
       "why": ""
      }
@@ -112,61 +112,61 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "[캐주얼 센스] 프라다 숏패딩 + 차콜 헨리넥 긴팔 + 딥 인디고 생지 + 블랙 첼시 부츠",
-   "why": "숏패딩·생지 데님·첼시 부츠로 맞춘 아이돌 사복 느낌이에요. 프라다 패딩은 안에 얇은 것만 들어가서 차콜 헨리넥 한 장으로 했고, 단추를 하나 풀면 목선이 깔끔해요.",
+   "title": "[코트+블랙 셔츠] 마르지엘라 네이비 코트 + 워시드 블랙 셔츠(넣어 입기) + 차콜 스트라이프 + 킨치 블랙 더비",
+   "why": "태하가 제일 자주 입은 '블랙 셔츠 한 장'이에요. 워시드 원단이라 정장 셔츠보다 힘이 빠져 보이고, 단추 두 개 풀고 소매를 살짝 걷으면 젊어 보여요.",
    "items": [
     {
-     "id": "outer-007",
-     "note": "블랙 숏패딩, 앞 닫고"
+     "id": "outer-021",
+     "note": "오버핏 롱코트"
     },
     {
-     "id": "top-047",
-     "note": "차콜 헨리넥 긴팔 한 장"
+     "id": "top-042",
+     "note": "워시드 블랙 셔츠, 바지에 넣고 단추 두 개 풀기"
     },
     {
-     "id": "bottom-022",
-     "note": "딥 인디고 생지 커브드"
+     "id": "bottom-043",
+     "note": "차콜 스트라이프"
     },
     {
-     "id": "shoes-024",
-     "note": "블랙 첼시 부츠"
+     "id": "shoes-029",
+     "note": "킨치 블랙 더비"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a glossy black short puffer jacket, waist length, worn closed; a single charcoal henley long-sleeve top with one button open; deep indigo raw denim curved wide jeans covering the ankle; black leather chelsea boots; small silver watch. Stylish idol street-casual.",
+   "draw": "an OVERSIZED dark navy quilted long coat below the knee, worn open; a single washed BLACK button-up shirt tucked into the trousers, top two buttons undone, sleeves slightly pushed up; charcoal grey pinstripe relaxed straight trousers; chunky black leather derby shoes; small silver watch. Young, sharp, relaxed.",
    "ref": {
-    "src": "범태하 라이더 재킷 + 부츠 룩(웹툰 「시든 꽃에 눈물을」)의 한파 버전",
+    "src": "웹툰 「시든 꽃에 눈물을」 80·93·99화 범태하: 블랙 셔츠 한 장 + 시계",
     "map": [
      {
-      "part": "아우터",
-      "ref": "블랙 레더 라이더",
-      "mine": "프라다 숏패딩",
-      "status": "바꿈",
-      "why": "체감 -18°"
+      "part": "상의",
+      "ref": "블랙 셔츠",
+      "mine": "워시드 블랙 셔츠",
+      "status": "같음",
+      "why": ""
      },
      {
-      "part": "상의",
-      "ref": "블랙 이너",
-      "mine": "차콜 헨리넥",
+      "part": "하의",
+      "ref": "블랙 슬랙스",
+      "mine": "차콜 스트라이프",
       "status": "바꿈",
       "why": "올블랙 피함"
      },
      {
-      "part": "하의",
-      "ref": "다크 팬츠",
-      "mine": "인디고 생지",
+      "part": "아우터",
+      "ref": "블랙 롱코트",
+      "mine": "마르지엘라 네이비 코트",
       "status": "바꿈",
-      "why": "캐주얼"
+      "why": "렉토 금지"
      },
      {
       "part": "신발",
-      "ref": "브라운 부츠",
-      "mine": "블랙 첼시 부츠",
-      "status": "바꿈",
-      "why": "갖고 있는 부츠"
+      "ref": "구두",
+      "mine": "킨치 블랙 더비",
+      "status": "같음",
+      "why": ""
      }
     ]
    }
@@ -176,61 +176,61 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "[브라운 톤온톤] 블랙 롱패딩 + 브라운 하프집 니트 + 다크브라운 와이드 + 브라운 스웨이드 스니커즈",
-   "why": "브라운 하프집과 다크브라운 와이드로 안쪽을 웜톤 한 줄로 묶은 남자다운 룩이에요. 롱패딩은 출근길용이고, 벗으면 두꺼운 하프집 한 장이에요.",
+   "title": "[토프 코트+모크넥] 퍼스트플로어 토프 코트 + 그레이 캐시미어 모크넥 + 네이비 스트라이프 슬랙스 + 블랙 로퍼",
+   "why": "토프 코트에 그레이 모크넥과 네이비 스트라이프 슬랙스로 쿨한 톤을 맞췄어요. 모크넥이 낮아 답답하지 않고, 롱코트와 함께 깔끔하게 떨어져요.",
    "items": [
     {
-     "id": "outer-020",
-     "note": "블랙 롱패딩"
+     "id": "outer-004",
+     "note": "토프 오버핏 코트"
     },
     {
-     "id": "top-021",
-     "note": "브라운 하프집 니트 한 장, 지퍼 살짝 내리기"
+     "id": "top-115",
+     "note": "그레이 캐시미어 모크넥 한 장"
     },
     {
-     "id": "bottom-013",
-     "note": "다크브라운 와이드"
+     "id": "bottom-045",
+     "note": "네이비 스트라이프 슬랙스"
     },
     {
-     "id": "shoes-013",
-     "note": "브라운 스웨이드 스니커즈"
+     "id": "shoes-005",
+     "note": "블랙 로퍼"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a long black padded parka below the knee, worn open; a single brown half-zip knit sweater with the zip slightly open; dark brown wide-leg trousers covering the ankle; brown suede low sneakers; small silver watch. Warm-toned tonal brown, masculine.",
+   "draw": "an OVERSIZED warm taupe wool balmacaan coat below the knee with dropped shoulders, worn open; a single heather grey cashmere low mock-neck sweater; navy pinstripe relaxed tailored trousers; black leather loafers; small silver watch. Soft, modern, young.",
    "ref": {
-    "src": "웹툰 「시든 꽃에 눈물을」 45·66화 범태하 '아우터 + 하이넥 니트 한 장'의 웜톤 버전",
+    "src": "웹툰 「시든 꽃에 눈물을」 45·66화 범태하: 롱코트 + 상의 한 장 + 슬랙스",
     "map": [
      {
       "part": "아우터",
       "ref": "롱코트",
-      "mine": "블랙 롱패딩",
+      "mine": "토프 코트",
       "status": "바꿈",
-      "why": "한파"
+      "why": ""
      },
      {
       "part": "상의",
-      "ref": "블랙 터틀넥",
-      "mine": "브라운 하프집",
+      "ref": "터틀넥",
+      "mine": "그레이 모크넥",
       "status": "바꿈",
-      "why": "웜톤"
+      "why": "블랙 반복 피함"
      },
      {
       "part": "하의",
-      "ref": "블랙 팬츠",
-      "mine": "다크브라운 와이드",
-      "status": "바꿈",
-      "why": "웜톤"
+      "ref": "슬랙스",
+      "mine": "네이비 스트라이프 슬랙스",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "신발",
-      "ref": "브라운 구두",
-      "mine": "브라운 스웨이드 스니커즈",
-      "status": "바꿈",
-      "why": "편하게"
+      "ref": "구두",
+      "mine": "블랙 로퍼",
+      "status": "같음",
+      "why": ""
      }
     ]
    }
@@ -240,59 +240,59 @@
     "근무",
     "저녁 약속"
    ],
-   "title": "[셔츠 한 장] 타임옴므 네이비 숏패딩 + 화이트 핀스트라이프 셔츠(넣어 입기) + 네이비 투턱 + 블랙 캡토",
-   "why": "셔츠를 바지에 넣어 입고 캡토로 마무리한 단정한 룩이에요. 네이비 패딩·네이비 바지 사이에 흰 셔츠가 보여 산뜻해요.",
+   "title": "[토프 코트+화이트 셔츠] 퍼스트플로어 토프 코트 + 화이트 셔츠(넣어 입기) + 다크브라운 투턱 + 블랙 스웨이드 더비",
+   "why": "토프·다크브라운 웜톤 위에 흰 셔츠 한 장으로 얼굴을 밝혔어요. 단추 두 개 풀고 소매를 걷으면 젊고 깔끔해요.",
    "items": [
     {
-     "id": "outer-022",
-     "note": "네이비 숏패딩"
+     "id": "outer-004",
+     "note": "토프 오버핏 코트"
     },
     {
-     "id": "top-039",
-     "note": "화이트 핀스트라이프 셔츠, 넣고 단추 하나 풀기"
+     "id": "top-043",
+     "note": "화이트 셔츠, 넣고 단추 두 개 풀기"
     },
     {
-     "id": "bottom-020",
-     "note": "네이비 투턱"
+     "id": "bottom-053",
+     "note": "다크브라운 투턱"
     },
     {
-     "id": "shoes-017",
-     "note": "블랙 캡토"
+     "id": "shoes-004",
+     "note": "블랙 스웨이드 더비"
     },
     {
      "id": "acc-008",
      "note": "실버 시계"
     }
    ],
-   "draw": "a navy short puffer jacket, waist length, worn open; a single white pinstripe button-up shirt tucked into the trousers, top button undone; navy two-pleat tailored trousers covering the ankle; black leather cap-toe oxford shoes; small silver watch. Clean, fresh, neat.",
+   "draw": "an OVERSIZED warm taupe wool balmacaan coat below the knee, worn open; a single crisp white button-up shirt tucked into the trousers, top two buttons undone, sleeves slightly rolled; dark brown two-pleat wide tailored trousers; black suede derby shoes; small silver watch. Fresh, young, refined.",
    "ref": {
-    "src": "웹툰 「시든 꽃에 눈물을」 80화 범태하 '셔츠 넣어 입기 + 슬랙스'",
+    "src": "웹툰 「시든 꽃에 눈물을」 80화 범태하 사무실: 셔츠 넣어 입기 + 슬랙스",
     "map": [
      {
       "part": "상의",
-      "ref": "셔츠 + 조끼·넥타이",
-      "mine": "화이트 핀스트라이프 셔츠",
-      "status": "바꿈",
-      "why": "조끼·넥타이 없음"
+      "ref": "라이트 셔츠",
+      "mine": "화이트 셔츠",
+      "status": "같음",
+      "why": ""
      },
      {
       "part": "하의",
       "ref": "다크 슬랙스",
-      "mine": "네이비 투턱",
+      "mine": "다크브라운 투턱",
       "status": "같음",
       "why": ""
      },
      {
       "part": "아우터",
       "ref": "정장 재킷",
-      "mine": "네이비 숏패딩",
+      "mine": "토프 코트",
       "status": "바꿈",
       "why": "한파"
      },
      {
       "part": "신발",
       "ref": "구두",
-      "mine": "블랙 캡토",
+      "mine": "블랙 스웨이드 더비",
       "status": "같음",
       "why": ""
      }
