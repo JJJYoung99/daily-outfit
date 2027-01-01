@@ -127,7 +127,10 @@ def strict_combo_problems(items):
     inner = tops + ([bottom] if bottom else [])
     if inner and all(i["color"] == "black" for i in inner):
         bad.append("코트 벗으면 올블랙 X(실내): 상의나 하의 하나는 차콜·그레이 등으로(12/9)")
-    if len(tops) > 1:  # 2026-12-31 사용자: "전부 레이어드네, 태하가 그렇게 입나?" → 상의는 한 장
+    # 브이넥 니트 안에 V 사이로만 보이는 흰 티는 레이어드로 치지 않는다(2027-01-01 사용자: "안에 흰 티는 어디갔어 넣어야지")
+    vneck_peek = (len(tops) == 2 and any(t["sub"] == "knit" and "브이넥" in t["name"] for t in tops)
+                  and any(t["sub"] in THIN_SUBS and t["color"] == "white" for t in tops))
+    if len(tops) > 1 and not vneck_peek:  # 2026-12-31 사용자: "전부 레이어드네, 태하가 그렇게 입나?" → 상의는 한 장
         bad.append("레이어드 X: 상의는 한 장만(태하처럼 셔츠 한 장 또는 니트 한 장, 12/31)")
     if any(t["sub"] == "knit" and "브이넥" in t["name"] for t in tops) and any(t["sub"] == "shirt" for t in tops):
         bad.append("브이넥 + 셔츠 깃 레이어드 X(태하 룩 아님, 12/30)")
