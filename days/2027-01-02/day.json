@@ -174,73 +174,8 @@
   },
   {
    "pick": false,
-   "title": "[무스탕+화이트 셔츠] 브라운 무스탕 + 폴로 화이트 옥스퍼드(넣어 입기) + 비긴202 차콜 스트라이프 와이드 + 닥터마틴 블랙 더비",
-   "why": "12/19에 괜찮다고 하신 무스탕 조합이에요. 옥스퍼드는 힘이 있어 몸에 안 붙고, 실내에서 재킷을 벗었을 때 네 벌 중 가장 단정해요. 대신 상의가 얇아 가장 추워요.",
-   "items": [
-    {
-     "id": "outer-029",
-     "note": "오버핏, 실내에선 벗고 밖에선 지퍼 올리기"
-    },
-    {
-     "id": "top-043",
-     "note": "화이트 옥스퍼드, 단추 하나 풀고 바지에 넣기"
-    },
-    {
-     "id": "bottom-043",
-     "note": "차콜 스트라이프 와이드"
-    },
-    {
-     "id": "shoes-022",
-     "note": "블랙 레더 더비"
-    },
-    {
-     "id": "acc-008",
-     "note": "실버 시계"
-    }
-   ],
-   "draw": "an OVERSIZED boxy dark brown shearling leather jacket, hip length, dropped shoulders, wide body and sleeves, big cream shearling collar, cream shearling at cuffs and hem, worn open; a single crisp white oxford button-down shirt TUCKED into the trousers, top button undone; charcoal-grey pinstriped very wide double-pleated slacks covering the ankles; black leather derby shoes; small silver square watch. Smart, young, effortless. No scarf, no tie.",
-   "ref": {
-    "src": "유튜브 @happy_guy_jungho 무스탕 코디 3가지 중 룩 C(https://www.youtube.com/shorts/J7XE4ixcpPw): 브라운 무스탕 + 크림 체크 셔츠 + 그레이 와이드",
-    "map": [
-     {
-      "part": "아우터",
-      "ref": "브라운 스웨이드 무스탕",
-      "mine": "노아르라르메스 브라운 무스탕(레더)",
-      "status": "바꿈",
-      "why": "옷장 무스탕은 레더"
-     },
-     {
-      "part": "상의",
-      "ref": "크림 체크 셔츠",
-      "mine": "화이트 옥스퍼드",
-      "status": "바꿈",
-      "why": "무늬 없이 깔끔하게"
-     },
-     {
-      "part": "하의",
-      "ref": "그레이 카고 와이드",
-      "mine": "차콜 스트라이프 와이드 슬랙스",
-      "status": "바꿈",
-      "why": "약속이라 카고 대신 슬랙스"
-     },
-     {
-      "part": "신발",
-      "ref": "(확인 못 함)",
-      "mine": "블랙 레더 더비",
-      "status": "확인 못 함",
-      "why": "12/19에 괜찮다고 한 신발"
-     }
-    ]
-   },
-   "for": [
-    "전체"
-   ],
-   "compare": true
-  },
-  {
-   "pick": false,
-   "title": "[밝은 버전] 브라운 무스탕 + 유니온블루 그레이 브이넥·흰 티 + 쿠어 크림 와이드 + 다크브라운 스웨이드 슬립온",
-   "why": "무스탕의 크림 양털과 크림 바지를 맞춘 밝은 톤온톤이에요. 신발까지 브라운으로 이어서 색은 브라운 하나만 남아요. 네 벌 중 가장 부드러운 인상이에요.",
+   "title": "[4번 바지 교체 B] 브라운 무스탕 + 유니온블루 그레이 브이넥·흰 티 + 시도 벨포트 다크 데님 + 다크브라운 스웨이드 슬립온",
+   "why": "보내주신 LOOK4처럼 바지를 어두운 데님으로 눌렀어요. 블랙에 가까운 블루그레이라 A보다 차분하고 단정해요.",
    "items": [
     {
      "id": "outer-029",
@@ -255,8 +190,8 @@
      "note": "V 사이로 흰 티만 살짝"
     },
     {
-     "id": "bottom-018",
-     "note": "크림 와이드, 발등 덮게"
+     "id": "bottom-024",
+     "note": "아주 짙은 블루그레이, 살짝 커브드"
     },
     {
      "id": "shoes-001",
@@ -267,37 +202,106 @@
      "note": "실버 시계"
     }
    ],
-   "draw": "an OVERSIZED boxy dark brown shearling leather jacket, hip length, dropped shoulders, wide body and sleeves, big cream shearling collar, cream shearling at cuffs and hem, worn open; a light melange grey V-neck sweater with a plain white crewneck tee just visible inside the V (no tee hem showing); cream wide curved cotton chinos covering the ankles; dark brown suede slip-on loafers; small silver square watch. Soft neutral tonal look. No scarf.",
+   "draw": "an OVERSIZED boxy dark brown shearling leather jacket, hip length, dropped shoulders, wide body and sleeves, big cream shearling collar, cream shearling at cuffs and hem, worn open; a light melange grey V-neck sweater with a plain white crewneck tee just visible inside the V (NO white tee hem visible below the sweater); very dark blue-grey, almost charcoal, wide slightly curved denim jeans, clean with no strong fading, full length stacking on the shoes; dark brown suede slip-on loafers; small silver square watch. Relaxed masculine off-duty look. No scarf.",
    "ref": {
-    "src": "유튜브 @outfitnotesstyle 무스탕 모음(https://www.youtube.com/shorts/fJmUeFHP8zI): 브라운 B-3 + 라이트그레이 크루넥 + 오프화이트 팬츠",
+    "src": "유튜브 쇼츠 @daily.room_ 무스탕 LOOK4(사용자가 보낸 캡처)",
     "map": [
      {
       "part": "아우터",
-      "ref": "브라운 B-3, 크림 시어링",
-      "mine": "노아르라르메스 브라운 무스탕",
-      "status": "같음",
-      "why": ""
+      "ref": "다크브라운 레더, 브라운 털 칼라",
+      "mine": "노아르라르메스 브라운 무스탕(크림 양털)",
+      "status": "바꿈",
+      "why": "옷장 무스탕은 크림 양털"
      },
      {
       "part": "상의",
-      "ref": "라이트그레이 크루넥",
+      "ref": "블랙 상의(넣어 입고 벨트)",
       "mine": "그레이 브이넥 + 흰 티",
       "status": "바꿈",
-      "why": "새로 산 브이넥 활용"
+      "why": "4번 상의 유지"
      },
      {
       "part": "하의",
-      "ref": "오프화이트 팬츠",
-      "mine": "크림 와이드",
-      "status": "같음",
-      "why": ""
+      "ref": "워시드 블랙 커브드 와이드 데님",
+      "mine": "시도 벨포트 아주 짙은 블루그레이",
+      "status": "바꿈",
+      "why": "브라운 무스탕 + 블랙 하의 X"
      },
      {
       "part": "신발",
-      "ref": "(확인 못 함)",
+      "ref": "블랙 레더 구두",
       "mine": "다크브라운 스웨이드 슬립온",
-      "status": "확인 못 함",
-      "why": "저장한 무스탕 코디의 신발"
+      "status": "바꿈",
+      "why": "바지만 바꿔 달라고 해서 신발은 그대로"
+     }
+    ]
+   },
+   "for": [
+    "전체"
+   ],
+   "compare": true
+  },
+  {
+   "pick": false,
+   "title": "[4번 바지 교체 A] 브라운 무스탕 + 유니온블루 그레이 브이넥·흰 티 + 쿠어 블루 와이드 청바지 + 다크브라운 스웨이드 슬립온",
+   "why": "보내주신 LOOK3처럼 바지를 청바지로 바꿨어요. 누런 빈티지 워싱이 브라운 무스탕과 잘 이어지고, 크림 바지보다 편하고 힘이 빠져 보여요.",
+   "items": [
+    {
+     "id": "outer-029",
+     "note": "오버핏, 실내에선 벗고 밖에선 지퍼 올리기"
+    },
+    {
+     "id": "top-124",
+     "note": "그레이 브이넥"
+    },
+    {
+     "id": "top-070",
+     "note": "V 사이로 흰 티만 살짝"
+    },
+    {
+     "id": "bottom-011",
+     "note": "빈티지 블루 와이드, 밑단 쌓이게"
+    },
+    {
+     "id": "shoes-001",
+     "note": "다크브라운 스웨이드, 두꺼운 양말"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "an OVERSIZED boxy dark brown shearling leather jacket, hip length, dropped shoulders, wide body and sleeves, big cream shearling collar, cream shearling at cuffs and hem, worn open; a light melange grey V-neck sweater with a plain white crewneck tee just visible inside the V (NO white tee hem visible below the sweater); vintage-wash medium-dark BLUE denim jeans with slightly yellowish faded thighs, VERY WIDE straight leg, full length stacking on the shoes; dark brown suede slip-on loafers; small silver square watch. Relaxed masculine off-duty look. No scarf.",
+   "ref": {
+    "src": "유튜브 쇼츠 @daily.room_ 무스탕 LOOK3(사용자가 보낸 캡처)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "다크브라운 레더, 브라운 털 칼라",
+      "mine": "노아르라르메스 브라운 무스탕(크림 양털)",
+      "status": "바꿈",
+      "why": "옷장 무스탕은 크림 양털"
+     },
+     {
+      "part": "상의",
+      "ref": "베이지 브이넥 + 흰 티",
+      "mine": "그레이 브이넥 + 흰 티",
+      "status": "바꿈",
+      "why": "베이지 브이넥이 없어 그레이로"
+     },
+     {
+      "part": "하의",
+      "ref": "진청 커브드 와이드 데님",
+      "mine": "쿠어 빈티지 블루 와이드",
+      "status": "바꿈",
+      "why": "모양이 같은 시도 워시드 커브드는 청록빛이라 브라운 무스탕과 안 맞음"
+     },
+     {
+      "part": "신발",
+      "ref": "블랙 레더 구두",
+      "mine": "다크브라운 스웨이드 슬립온",
+      "status": "바꿈",
+      "why": "바지만 바꿔 달라고 해서 신발은 그대로"
      }
     ]
    },
