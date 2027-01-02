@@ -1,0 +1,300 @@
+{
+ "date": "2027-01-03",
+ "weekday": "일",
+ "weather": {
+  "place": "서울",
+  "summary": "구름 많음, 한파",
+  "low": -10,
+  "high": -2,
+  "rain": 20,
+  "note": "출근 11시 체감 -11°, 퇴근 19시 체감 -7°예요. 눈·비 소식은 낮지만 종일 영하라 목을 덮고 지퍼를 끝까지 올리세요."
+ },
+ "tpo": {
+  "label": "근무",
+  "source": "근무 일정표와 Google 캘린더(근무 11~19시)로 확인, 퇴근 후 약속 없이 바로 귀가(20시 전)",
+  "checked": "2027-01-02 19:50 KST Google 캘린더(개인·기본·근무·중요) 1/3 확인, events.json·work.json 확인",
+  "events": [
+   {
+    "time": "11:00~19:00",
+    "kind": "근무",
+    "ages": "확인 못 함",
+    "dress": "실내 근무, 아우터 벗음, 단정하고 편한 차림",
+    "weather": {
+     "src": "Open-Meteo 시간별 예보(GitHub Actions 저장본)",
+     "at": "2027-01-03 11:00~19:00",
+     "feels": -11,
+     "precip": 16
+    }
+   }
+  ]
+ },
+ "no_auto": true,
+ "outfits": [
+  {
+   "pick": true,
+   "for": [
+    "근무"
+   ],
+   "title": "[차콜 패딩+아이보리] K2 차콜 후드 패딩 + 밀리토라 아이보리 골지 크루넥 + 유스 블랙 투턱 + 그레이 레더 스니커즈",
+   "why": "체감 -11°라 차콜 후드 패딩에 780g 헤비 골지를 받쳤어요. 밝은 이너에는 블랙보다 차콜 아우터를 붙이는 규칙대로 했고, 근무 중 패딩을 벗어도 두툼한 아이보리 니트 한 장이라 춥지 않아요. 블랙 투턱 와이드와 그레이 스니커즈로 단정하게 눌렀어요.",
+   "items": [
+    {
+     "id": "outer-019",
+     "note": "차콜 후드 패딩, 후드 내리고 지퍼 올리기"
+    },
+    {
+     "id": "top-122",
+     "note": "아이보리 헤비 골지, 밑단은 밖으로"
+    },
+    {
+     "id": "bottom-002",
+     "note": "블랙 투턱 와이드, 복숭아뼈 덮게"
+    },
+    {
+     "id": "shoes-023",
+     "note": "그레이 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a charcoal grey hooded down parka, oversized, hood down, zipped; a thick heavy ivory ribbed cotton crew-neck sweater (ivory #EFE9DA) worn outside the trousers hem; black two-tuck WIDE-leg tailored trousers covering the ankles and pooling on the shoe; light grey leather German trainer sneakers; small silver watch. Modern, clean Korean style.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 6화 범태하: 다크 차콜 코트 + 아이보리 청키 골지 터틀넥 (패딩·크루넥으로 바꿈)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "다크 차콜 코트",
+      "mine": "K2 차콜 후드 패딩",
+      "status": "바꿈",
+      "why": "한파라서 패딩"
+     },
+     {
+      "part": "상의",
+      "ref": "아이보리 청키 골지 터틀넥",
+      "mine": "밀리토라 아이보리 골지 크루넥",
+      "status": "바꿈",
+      "why": "터틀넥 대신 크루넥"
+     },
+     {
+      "part": "하의",
+      "ref": "다크 팬츠",
+      "mine": "유스 블랙 투턱 와이드",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "(컷에 없음)",
+      "mine": "그레이 스니커즈",
+      "status": "바꿈",
+      "why": "근무일"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무"
+   ],
+   "title": "[네이비 숏 패딩+그레이 셔츠] TIME HOMME 네이비 숏 패딩 + 파브레가 그레이 셔츠 + GLW 블랙 와이드 데님 + 아이보리 레더 스니커즈",
+   "why": "패딩은 짧아 바람을 막고 안은 그레이 셔츠 한 장으로 가볍게 했어요. 블랙 와이드 데님으로 바지를 아우터보다 어둡게 잡았고, 아이보리 스니커즈가 발끝을 밝혀요. 패딩 안에 셔츠만 넣어 두께가 맞아요.",
+   "items": [
+    {
+     "id": "outer-022",
+     "note": "숏 패딩 지퍼 끝까지"
+    },
+    {
+     "id": "top-037",
+     "note": "그레이 셔츠, 바지 안에 넣기"
+    },
+    {
+     "id": "bottom-038",
+     "note": "블랙 와이드 데님, 발등 덮게"
+    },
+    {
+     "id": "shoes-015",
+     "note": "아이보리 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a very dark navy short down puffer jacket with a shirt collar, zipped; a plain medium grey shirt tucked into the trousers; black wide-leg denim jeans covering the ankles, slightly stacked on the shoe; ivory leather German trainer sneakers; small silver watch. Clean modern Korean style.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 35화 범태하: 다크 아우터 + 어두운 하의 (상의·신발은 바꿈)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "차콜 코트",
+      "mine": "네이비 숏 패딩",
+      "status": "바꿈",
+      "why": "체감 -11°라 패딩으로"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 터틀넥",
+      "mine": "그레이 셔츠",
+      "status": "바꿈",
+      "why": "셔츠 코디 자리"
+     },
+     {
+      "part": "하의",
+      "ref": "다크 팬츠",
+      "mine": "블랙 와이드 데님",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "(컷에 없음)",
+      "mine": "아이보리 스니커즈",
+      "status": "바꿈",
+      "why": "포인트 밝게"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무"
+   ],
+   "title": "[롱패딩+그레이 니트] 지오송지오 블랙 후드 롱패딩 + ZARA 그레이 니트 + siiido 블랙 커브드 + 투스페이스 블랙 스니커즈",
+   "why": "가장 따뜻한 조합이에요. 종아리까지 오는 롱패딩이라 퇴근길 바람도 막아요. 안은 그레이 멜란지 니트 하나, 하의는 블랙 커브드 데님으로 어둡게 붙였어요.",
+   "items": [
+    {
+     "id": "outer-005",
+     "note": "롱패딩, 후드는 내리고 지퍼 올리기"
+    },
+    {
+     "id": "top-031",
+     "note": "그레이 멜란지 크루넥 니트 한 장"
+    },
+    {
+     "id": "bottom-036",
+     "note": "워시드 블랙 커브드, 밑단 신발 위에 한 번 쌓이게"
+    },
+    {
+     "id": "shoes-003",
+     "note": "블랙 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a black oversized calf-length hooded long puffer parka, hood down, zipped; a thick melange grey crew-neck knit sweater; washed black curved-leg denim jeans covering the ankles; black leather German trainer sneakers; small silver watch. Modern Korean casual style.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 44화 범태하: 롱아우터 + 블랙 스트레이트 (롱패딩·그레이 니트로 바꿈)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "그레이시 토프 롱코트",
+      "mine": "블랙 롱패딩",
+      "status": "바꿈",
+      "why": "한파라서"
+     },
+     {
+      "part": "상의",
+      "ref": "블랙 터틀넥",
+      "mine": "그레이 멜란지 크루넥",
+      "status": "바꿈",
+      "why": "옷장·날씨(체감 -11°)에 맞춰"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙 스트레이트",
+      "mine": "블랙 커브드 데님",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "(컷에 없음)",
+      "mine": "블랙 스니커즈",
+      "status": "바꿈",
+      "why": "옷장·날씨(체감 -11°)에 맞춰"
+     }
+    ]
+   }
+  },
+  {
+   "pick": false,
+   "for": [
+    "근무"
+   ],
+   "title": "[차콜 패딩+스트라이프 셔츠] K2 차콜 후드 패딩 + POTTERY 화이트 스트라이프 셔츠 + siiido 블랙 웨인 + 블랙 레더 스니커즈",
+   "why": "차콜 패딩에 흰 스트라이프 셔츠로 얼굴을 밝히고 블랙 웨인 팬츠로 바닥을 눌렀어요. 셔츠는 바지 안에 넣고 패딩 지퍼를 올려 체감 -11°를 막아요.",
+   "items": [
+    {
+     "id": "outer-019",
+     "note": "차콜 후드 패딩, 후드 내리기"
+    },
+    {
+     "id": "top-040",
+     "note": "화이트 스트라이프 셔츠, 넣어 입기"
+    },
+    {
+     "id": "bottom-047",
+     "note": "블랙 웨인 팬츠, 와이드하게"
+    },
+    {
+     "id": "shoes-003",
+     "note": "블랙 레더 스니커즈"
+    },
+    {
+     "id": "acc-008",
+     "note": "실버 시계"
+    }
+   ],
+   "draw": "a charcoal hooded down parka, hood down, zipped; a white shirt with thin stripes tucked into the trousers; black wide-leg cotton trousers covering the ankles; black leather German trainer sneakers; small silver watch. Clean modern Korean style.",
+   "ref": {
+    "src": "웹툰 「시든 꽃에 눈물을」 58화 범태하: 어두운 아우터 + 밝은 이너 (셔츠·패딩으로 바꿈)",
+    "map": [
+     {
+      "part": "아우터",
+      "ref": "블랙 코트",
+      "mine": "차콜 후드 패딩",
+      "status": "바꿈",
+      "why": "옷장·날씨(체감 -11°)에 맞춰"
+     },
+     {
+      "part": "상의",
+      "ref": "아이보리",
+      "mine": "화이트 스트라이프 셔츠",
+      "status": "바꿈",
+      "why": "옷장·날씨(체감 -11°)에 맞춰"
+     },
+     {
+      "part": "하의",
+      "ref": "블랙",
+      "mine": "블랙 웨인 팬츠",
+      "status": "같음",
+      "why": ""
+     },
+     {
+      "part": "신발",
+      "ref": "(컷에 없음)",
+      "mine": "블랙 스니커즈",
+      "status": "바꿈",
+      "why": "옷장·날씨(체감 -11°)에 맞춰"
+     }
+    ]
+   }
+  }
+ ],
+ "refs": [
+  {
+   "label": "W Korea · 블랙 & 화이트로 깔끔한 출근룩 만들기",
+   "url": "https://www.wkorea.com/2025/12/29/%ec%83%88-%eb%a7%88%ec%9d%8c-%ec%83%88-%eb%9c%bb%ec%9d%84-%eb%8b%b4%ec%9d%80-%ed%81%b4%eb%a6%b0%ed%95%9c-%ec%83%88%ed%95%b4-%ec%b6%9c%ea%b7%bc%eb%a3%a9/"
+  },
+  {
+   "label": "Todd Snyder · Winter White Separates for Men",
+   "url": "https://www.toddsnyder.com/pages/shop-winter-white-separates-for-men"
+  }
+ ]
+}
