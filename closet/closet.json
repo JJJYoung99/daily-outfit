@@ -2805,11 +2805,11 @@
     "formal": 1,
     "sleeve": "l",
     "warmth": 3,
-    "desc": "브라운 무스탕 재킷",
+    "desc": "브라운 무스탕 재킷. 오버핏(사용자 확인 2026-12-31)이라 얇은 니트·셔츠 한 장까지 OK, 두꺼운 니트·후드 X",
     "brand": "NOIR LARMES",
     "acloset_cat": "무스탕",
-    "no_layer_inside": true,
-    "detail": "dark brown shearling leather jacket: big cream shearling collar, cream shearling trim at cuffs and hem, front zip, slanted zip pockets, short hip length, boxy — OVERSIZED boxy fit (2026-12-31 user): dropped shoulders, wide body and sleeves, roomier than a fitted aviator"
+    "detail": "dark brown shearling leather jacket: big cream shearling collar, cream shearling trim at cuffs and hem, front zip, slanted zip pockets, short hip length, boxy — OVERSIZED boxy fit (2026-12-31 user): dropped shoulders, wide body and sleeves, roomier than a fitted aviator",
+    "thin_inner_only": true
   },
   {
     "id": "outer-030",
