@@ -4086,5 +4086,33 @@
     "no_work": true,
     "photo": "사용자가 보낸 무신사 제품 화면 캡처에서 신발만 잘라냄(2026-12-27)",
     "detail": "black glossy waxed leather plain-toe derby with a soft, slightly wrinkled worn-in vintage look, rounded toe, thin waxed laces, chunky black stacked rubber (Vibram) sole with a low heel"
+  },
+  {
+    "id": "acc-015",
+    "name": "KROACH 블랙 크로스 체인 실버 팔찌",
+    "acloset_cat": "팔찌",
+    "desc": "BLACK KROSS CHAIN BRACELET. 작은 십자 각인이 들어간 타원 체인, 로고 잠금장치",
+    "detail": "chunky silver oval-link chain bracelet with tiny blackened cross engravings on the links and a hexagonal barrel clasp",
+    "cat": "acc",
+    "sub": "jewelry",
+    "color": "silver",
+    "formal": 2,
+    "rain_ok": true,
+    "brand": "KROACH",
+    "photo": "사용자가 보낸 제품 페이지 캡처(2027-01-02)"
+  },
+  {
+    "id": "acc-016",
+    "name": "KROACH 블랙 크로스 T 실버 반지",
+    "acloset_cat": "반지",
+    "desc": "BLACK KROSS T. 둥근 홈 안에 십자가가 이어진 앞트임 밴드 반지",
+    "detail": "wide polished silver open band ring with a row of blackened round recesses each holding a small cross",
+    "cat": "acc",
+    "sub": "jewelry",
+    "color": "silver",
+    "formal": 2,
+    "rain_ok": true,
+    "brand": "KROACH",
+    "photo": "사용자가 보낸 제품 페이지 캡처(2027-01-02)"
   }
 ]
